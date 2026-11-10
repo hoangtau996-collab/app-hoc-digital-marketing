@@ -17,6 +17,7 @@ import {
   Users,
 } from 'lucide-react';
 import { HomeNews, HomeGlossary, HomeToolkit } from './HomeLiveSections';
+import HomeCourseSection from './HomeCourseSection';
 import { HOME_PHOTOS } from '../data/homePhotos';
 
 /*
@@ -463,6 +464,11 @@ export default function HomeLanding({
             ))}
           </div>
         </section>
+
+        {/* GIỚI THIỆU KHOÁ HỌC + CHỨNG NHẬN — đặt ngay sau hệ sinh thái: trang
+            đã nói xong vì sao cần Digital Marketing, đây là chỗ trả lời "học
+            ở đâu, học gì, được gì". */}
+        <HomeCourseSection onOpenCourse={onOpenCourse} onStartLearning={onStartLearning} startLabel={startLabel} />
 
         <HomeGlossary onOpenTerm={onOpenTerm} onOpenGlossary={onOpenGlossary} />
 

@@ -3,6 +3,7 @@ import Header from './components/Header';
 import Sidebar from './components/Sidebar';
 import CourseOverview from './components/CourseOverview';
 import HomeLanding from './components/HomeLanding';
+import SiteContact from './components/SiteContact';
 import LessonViewer from './components/LessonViewer';
 import LiveNewsFeed from './components/LiveNewsFeed';
 import ManagerTools, { MANAGER_TOOLS } from './components/ManagerTools';
@@ -2628,6 +2629,9 @@ export default function App() {
               dụng — và năm tấm thẻ ảnh lớn nằm ngay dưới bảng mã chỉ làm trang
               dài thêm mà không phục vụ việc gì đang làm. */}
           {activeTab !== 'admin' && <PartnerAppsBanner />}
+          {/* Liên hệ đứng ngay trên dòng bản quyền, cùng lý do với dải ứng
+              dụng: thứ muốn nói thêm phải nói trước khi trang khép lại. */}
+          {activeTab !== 'admin' && <SiteContact />}
           <p>
             © 2026 HỌC VIỆN P MARCOM. Hệ thống Khóa Học Digital Thực Chiến.
           </p>
