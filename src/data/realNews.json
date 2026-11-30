@@ -2,6 +2,66 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Google hoàn tất cập nhật thuật toán tháng 11, chuẩn bị triển khai bản tháng 12",
+    "isHot": "false",
+    "illustration": "keyword-exclusion",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Core Update",
+      "SEO",
+      "Google-Agent",
+      "WordPress"
+    ],
+    "summary": "Google vừa hoàn tất bản cập nhật thuật toán cốt lõi tháng 11 năm 2026 và lập tức thông báo bản tiếp theo trong tháng 12. Cùng lúc đó, các thay đổi về cách định tuyến bot AI và biến động thị phần CMS đặt ra yêu cầu kiểm toán lại kỹ thuật SEO.",
+    "keyNumbers": [
+      {
+        "value": "38,4%",
+        "label": "thị phần WordPress"
+      },
+      {
+        "value": "33,0%",
+        "label": "thị phần nhóm không dùng CMS theo dõi"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cập nhật thuật toán cốt lõi liên tiếp",
+        "body": "Bản cập nhật cốt lõi tháng 11 năm 2026 của Google đã kết thúc vào ngày 24 tháng 11 sau khi bắt đầu từ ngày 10 tháng 11. Ngay sau đó, Google đã thông báo trước về một bản cập nhật cốt lõi khác sẽ diễn ra trong tháng 12 năm 2026. Bản tháng 12 tập trung vào việc hệ thống hiểu và xếp hạng nội dung liên quan cho các truy vấn dài, phức tạp hơn, đồng thời cải thiện kết quả cá nhân hóa. Người quản trị web nên đợi ít nhất một tuần dữ liệu hoàn chỉnh sau khi cập nhật kết thúc để đánh giá hiệu quả."
+      },
+      {
+        "heading": "Cơ chế gửi phản hồi và kháng cáo từ tháng 12",
+        "body": "Google cung cấp hướng dẫn mới trên Search Central về cách gửi phản hồi khi có thay đổi xếp hạng thông qua nút Gửi phản hồi trên Search Console kèm hashtag như #NovemberCoreUpdate2026. Tuy nhiên, Google lưu ý loại phản hồi này không kích hoạt điều chỉnh xếp hạng thủ công cho từng URL đơn lẻ. Bắt đầu từ ngày 17 tháng 12, các trang web phục vụ người dùng tại Vương quốc Anh bị xóa thủ công khỏi chỉ mục có thể tiến hành kháng cáo thông qua quy trình của Cơ quan Cạnh tranh và Thị trường Anh CMA."
+      },
+      {
+        "heading": "Xử lý lưu lượng truy cập từ Google-Agent",
+        "body": "Google đã bổ sung tài liệu hướng dẫn về cách cho phép Google-Agent vượt qua các hệ thống tường lửa ứng dụng web, mạng phân phối nội dung và dịch vụ phát hiện bot. Các yêu cầu từ Google-Agent chứa chuỗi Google-Agent trong tiêu đề User-Agent và xuất phát từ dải IP trong tệp user-agent-agents.json. Doanh nghiệp cần đảm bảo quy tắc xác thực này nằm trên các quy tắc chặn bot chung và bao phủ cả các tính năng tìm kiếm trên trang, giỏ hàng hay đặt chỗ."
+      },
+      {
+        "heading": "Biến động thị phần WordPress và xu hướng SEO",
+        "body": "Theo khảo sát của W3Techs cập nhật ngày 23 tháng 11, WordPress hiện cung cấp năng lượng cho 38,4% tổng số trang web, giảm so với mức 43,2% của một năm trước đó. Trong cùng kỳ, tỷ lệ các trang web không chạy bất kỳ hệ thống quản trị nội dung CMS nào được theo dõi đã tăng lên 33,0%. Sự thay đổi này đồng nghĩa với việc không thể mặc định các plugin SEO hay cấu hình mặc định đang xử lý tốt các thẻ tiêu đề hoặc sitemap cho mọi dự án."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần điều chỉnh lịch đo lường hiệu suất SEO, chuẩn bị cấu hình kỹ thuật để đón nhận bot AI Google-Agent và siết chặt kiểm toán mã nguồn website thay vì phụ thuộc vào các thiết lập mặc định của CMS.",
+    "ifIgnored": "Bỏ qua các mốc cập nhật thuật toán và không mở đường cho Google-Agent có thể khiến website mất khả năng hiển thị trên các công cụ tìm kiếm tích hợp AI và đánh giá sai lệch lưu lượng truy cập thực tế.",
+    "actionChecklist": [
+      "Tạo chú thích tùy chỉnh trên Google Search Console cho mốc ngày 24 tháng 11 để theo dõi biến động.",
+      "Kiểm tra lại hệ thống tường lửa và CDN để đảm bảo bot Google-Agent không bị chặn nhầm.",
+      "Thực hiện kiểm toán kỹ thuật toàn diện thay vì giả định các tính năng SEO mặc định của WordPress đang hoạt động tốt.",
+      "Đăng ký nhận thông báo qua RSS từ bảng điều khiển trạng thái tìm kiếm của Google."
+    ],
+    "deadline": "17/12/2026",
+    "id": "real-2026-11-28-google-hoan-tat-cap-9e1692",
+    "publishedAt": "28/11/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/seo-pulse-core-updates-featured-1600x840-1.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Google, Bing, ChatGPT và TikTok cập nhật hàng loạt công cụ đo lường và tính năng mới",
     "isHot": false,
     "illustration": "data-signal",
@@ -181,69 +241,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/chatgpt-ads-openai-featured.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Hiệu quả thực tế của quảng cáo trên ChatGPT: Góc nhìn từ dữ liệu doanh nghiệp",
-    "isHot": false,
-    "illustration": "ai-budget",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "ChatGPT Ads",
-      "AI Marketing",
-      "Hiệu quả quảng cáo",
-      "Chuyển đổi"
-    ],
-    "summary": "Sau hơn 200 ngày ra mắt, quảng cáo trên ChatGPT đã thu hút hơn 100.000 nhà quảng cáo với doanh thu hàng năm đạt 1 tỷ USD. Tuy nhiên, dữ liệu thực tế cho thấy sự phân hóa lớn về hiệu quả, đòi hỏi các nhà quản lý ngân sách cần thận trọng thay vì áp dụng máy móc các tiêu chuẩn từ Google Ads.",
-    "keyNumbers": [
-      {
-        "value": "100.000",
-        "label": "nhà quảng cáo đã chạy"
-      },
-      {
-        "value": "52%",
-        "label": "tỷ lệ gặp khó khăn về hoàn vốn"
-      },
-      {
-        "value": "0,89 USD",
-        "label": "doanh thu mỗi phiên từ ChatGPT Ads"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Thực trạng hiệu quả đầu tư",
-        "body": "Dữ liệu từ 30 thương hiệu doanh nghiệp cho thấy 52% nhà quảng cáo gặp khó khăn trong việc thu hồi chi phí, trong khi 26% đạt kết quả tương đương hoặc tốt hơn Google Ads. Một số đơn vị ghi nhận tình trạng 'lead rác' hoặc chi phí chuyển đổi cao dù volume thấp. Các vấn đề về theo dõi chuyển đổi và giới hạn nhắm mục tiêu vẫn là rào cản lớn trong giai đoạn đầu."
-      },
-      {
-        "heading": "Sự khác biệt so với Google Ads",
-        "body": "Việc so sánh trực tiếp với Google Ads có thể gây hiểu lầm do hành vi người dùng khác biệt. Nghiên cứu trên 102 trang web cho thấy doanh thu mỗi phiên từ ChatGPT Ads đạt 0,89 USD, thấp hơn đáng kể so với 2,45 USD từ Google Search. Người dùng trên ChatGPT có thể đang ở giai đoạn tìm hiểu thông tin thay vì sẵn sàng mua hàng ngay như trên Google."
-      },
-      {
-        "heading": "Thách thức về vận hành và đo lường",
-        "body": "Nhiều nhà quảng cáo báo cáo khó khăn trong việc kiểm soát vị trí hiển thị quảng cáo và gặp lỗi trong quá trình theo dõi chuyển đổi. Một số chiến dịch sau thời gian đầu hiệu quả đã sụt giảm nhanh chóng, khiến nhiều doanh nghiệp chuyển ngân sách trở lại Google. Việc tối ưu hóa dựa trên pixel chuyển đổi của OpenAI vẫn cần thời gian để hoàn thiện độ chính xác."
-      },
-      {
-        "heading": "Chiến lược tiếp cận phù hợp",
-        "body": "Thay vì kỳ vọng vào doanh số tức thì, nhiều agency hiện coi ngân sách ChatGPT Ads như một kênh bổ trợ cho branding. Các doanh nghiệp thành công thường tập trung vào việc kết nối dữ liệu từ Conversions API với quy trình bán hàng thực tế. Việc đánh giá hiệu quả cần dựa trên chất lượng lead cuối cùng thay vì chỉ nhìn vào chỉ số CPC hay CPA đơn thuần."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần thay đổi KPI đo lường cho ChatGPT Ads, tập trung vào chất lượng lead thay vì CPA, đồng thời không nên dùng ngân sách Google làm thước đo chuẩn cho kênh này.",
-    "ifIgnored": "Rủi ro lãng phí ngân sách vào các chiến dịch có CPC thấp nhưng không tạo ra giá trị chuyển đổi thực tế, đồng thời bỏ lỡ cơ hội tối ưu hóa sớm cho các nền tảng AI thế hệ mới.",
-    "actionChecklist": [
-      "Kiểm tra lại dữ liệu Conversions API để đảm bảo tracking chính xác",
-      "Phân tích chất lượng lead thực tế thay vì chỉ nhìn vào số lượng lead",
-      "Điều chỉnh kỳ vọng ROI dựa trên hành trình khách hàng ở giai đoạn tìm hiểu",
-      "Thử nghiệm ngân sách nhỏ để kiểm tra độ phù hợp của tệp khách hàng"
-    ],
-    "id": "real-2026-11-25-hieu-qua-thuc-te-36c427",
-    "publishedAt": "25/11/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/chatgpt-ads-are-growing-fast-but-are-advertisers-seeing-results/598052/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/peopleimages-featured-598052-1600x840-1.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
