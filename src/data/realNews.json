@@ -2,6 +2,128 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Google Search Console cập nhật tính năng hiển thị số lượt nhấp từ AI Overviews và AI Mode",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Search Console",
+      "AI Overviews",
+      "SEO",
+      "AI Mode"
+    ],
+    "summary": "Google Search Console chính thức tách bạch dữ liệu lượt nhấp và tỷ lệ nhấp từ AI Overviews cùng AI Mode. Các quản trị viên website giờ đây có thể so sánh trực tiếp hiệu suất tìm kiếm AI với kết quả tìm kiếm truyền thống.",
+    "keyNumbers": [
+      {
+        "value": "50%",
+        "label": "số trang web có CTR từ AI cao hơn tìm kiếm chung"
+      },
+      {
+        "value": "0-20% đến 80-100%",
+        "label": "phạm vi chia sẻ hiển thị AI"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Tách bạch dữ liệu nhấp chuột từ tìm kiếm AI",
+        "body": "Google Search Console bắt đầu cung cấp số liệu chi tiết về lượt nhấp và tỷ lệ nhấp từ các tính năng tìm kiếm AI bao gồm AI Overviews và AI Mode. Dữ liệu này được tách biệt khỏi các lượt nhấp web thông thường. Trước đây, các số liệu này gộp chung trong báo cáo hiệu suất tiêu chuẩn khiến việc đo lường gặp khó khăn."
+      },
+      {
+        "heading": "Hiệu suất vượt trội từ tính năng AI",
+        "body": "Theo thống kê từ Google, có 50% số trang web ghi nhận lượng hiển thị hàng ngày trong các tính năng AI đạt được tỷ lệ nhấp cao hơn so với kết quả tìm kiếm thông thường. Báo cáo hiệu suất về AI tổng hợp này đã được triển khai cho tất cả các trang web toàn cầu từ trước đó. Nhóm truy vấn và tỷ lệ hiển thị AI là các tiện ích bổ sung quan trọng tiếp theo."
+      },
+      {
+        "heading": "Nhóm truy vấn và chia sẻ hiển thị AI",
+        "body": "Các nhóm truy vấn mới đang được triển khai dần trong vài tuần tới giúp phân loại chủ đề mà người dùng tìm kiếm khi website xuất hiện trong kết quả AI. Chỉ số chia sẻ hiển thị AI sẽ hiển thị mức độ nắm bắt thị phần hội thoại của trang web. Chỉ số này thể hiện dưới dạng phạm vi năm phân đoạn từ 0-20% đến 80-100% cho các nhóm truy vấn có trên 100 lượt hiển thị."
+      },
+      {
+        "heading": "Mở rộng báo cáo Mạng xã hội và Video",
+        "body": "Google cũng tích hợp thêm các báo cáo mới và bảng điều khiển hợp nhất để đo lường hiệu suất tìm kiếm AI trên các nền tảng web, mạng xã hội và video. Các tài khoản đã kết nối và xác minh từ Instagram, TikTok, X và YouTube hiện có thể nhận các báo cáo hiệu suất AI chi tiết. Chế độ xem hợp nhất này thông qua các nhóm thuộc tính được tạo tự động cho các tài khoản đủ điều kiện."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing có thể đo lường chính xác hiệu quả lưu lượng truy cập đến từ các tính năng AI thay vì chỉ dựa vào số liệu hiển thị chung chung. Việc so sánh CTR giữa AI Overviews và tìm kiếm truyền thống giúp tối ưu hóa ngân sách và chiến lược nội dung.",
+    "ifIgnored": "Bỏ qua cập nhật này khiến doanh nghiệp mất đi cơ sở dữ liệu quan trọng để đánh giá hiệu suất thực tế của website trên các nền tảng tìm kiếm AI thế hệ mới, dẫn đến việc phân bổ nguồn lực SEO và content không chính xác.",
+    "actionChecklist": [
+      "Kiểm tra ngay tài khoản Google Search Console để xem dữ liệu nhấp chuột từ AI Overviews và AI Mode.",
+      "Theo dõi mục Insights để cập nhật thẻ Generative AI features khi được phân bổ hiển thị.",
+      "So sánh tỷ lệ nhấp CTR giữa các truy vấn AI và tìm kiếm truyền thống của website.",
+      "Liên kết và xác minh các tài khoản mạng xã hội như Instagram, TikTok, X và YouTube vào hệ thống."
+    ],
+    "id": "real-2026-12-01-google-search-console-cap-fb9f8b",
+    "publishedAt": "01/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-console-featured.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Khoảng cách chi phí Google Ads: Báo cáo 4% của Alphabet và thực tế tài khoản",
+    "isHot": false,
+    "illustration": "cpm-auction",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Ads",
+      "CPC",
+      "AI Overviews",
+      "Ngân sách"
+    ],
+    "summary": "Báo cáo tài chính của Alphabet ghi nhận chi phí mỗi lượt nhấp (CPC) toàn cầu chỉ tăng 4%, nhưng nhiều nhà quảng cáo thực tế ghi nhận chi phí tăng vọt. Sự chênh lệch này xuất phát từ việc tính bình quân toàn cầu và tác động từ không gian hiển thị của AI Overviews. Trưởng phòng Marketing cần phân tách rõ giữa biến động giá thầu và vấn đề vị trí hiển thị để tối ưu ngân sách.",
+    "keyNumbers": [
+      {
+        "value": "4%",
+        "label": "CPC tăng theo báo cáo Alphabet"
+      },
+      {
+        "value": "12%",
+        "label": "Tăng trưởng doanh thu tìm kiếm"
+      },
+      {
+        "value": "8%",
+        "label": "Lượng nhấp trả phí tăng"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Hiểu đúng về con số 4% của Alphabet",
+        "body": "Báo cáo 10-Q quý ba của Alphabet ghi nhận giá mỗi lượt nhấp (CPC) trên Google Search và các tài sản khác tăng 4% so với cùng kỳ năm trước. Trong khi đó, lượng nhấp trả phí tăng 8% và tổng doanh thu mảng Search đạt 63,35 tỷ USD. Tuy nhiên, con số 4% này là mức bình quân gộp từ mọi thị trường, mọi ngành hàng và mọi nền tảng sở hữu bởi Google như Gmail, Maps hay Play."
+      },
+      {
+        "heading": "Nguyên nhân chi phí thực tế tăng mạnh hơn báo cáo",
+        "body": "Nhiều nhà quảng cáo phản ánh chi phí thực tế tăng cao gấp nhiều lần do quảng cáo bị đẩy xuống thấp hơn bởi các câu trả lời do AI tổng hợp (AI Overviews). Khi vị trí hiển thị xấu đi, tỷ lệ nhấp giảm và chi phí quy đổi trên mỗi khách hàng tiềm năng tăng lên ngay cả khi giá thầu cơ bản không đổi. Đây là vấn đề về vị trí hiển thị và năng lực cạnh tranh trong từng ngách thị trường cụ thể chứ không chỉ là biến động giá thầu chung."
+      },
+      {
+        "heading": "Sự dịch chuyển từ truy vấn sang lượt nhấp",
+        "body": "Alphabet ghi nhận tốc độ tăng trưởng truy vấn tìm kiếm đạt mức cao nhất trong năm năm qua, trong khi lượng nhấp trả phí lại tăng trưởng chậm lại. Điều này cho thấy mỗi lượt tìm kiếm hiện tại đang tạo ra ít lượt nhấp quảng cáo hơn trước đây do sự xuất hiện của các tính năng trả lời trực tiếp. Google đang đẩy mạnh mở rộng quảng cáo trong AI Mode sang các thị trường quốc tế để bù đắp sự thay đổi này."
+      },
+      {
+        "heading": "Cách xác định đúng bài toán cho tài khoản",
+        "body": "Nhà quản lý cần phân biệt rõ tài khoản của mình đang đối mặt với việc giá thầu đắt lên hay do quảng cáo bị mất thị phần hiển thị trước AI Overviews. Việc kiểm tra tỷ lệ hiển thị hàng đầu so với chi phí nhấp chuột sẽ làm rõ nguyên nhân gốc rễ trước khi đưa ra quyết định cắt giảm hay dịch chuyển ngân sách sang nền tảng khác."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing không hoảng loạn trước các con số chung chung của thị trường, đồng thời biết cách kiểm tra chính xác nguyên nhân làm tăng chi phí trong tài khoản cá nhân.",
+    "ifIgnored": "Tiếp tục đưa ra các quyết định phân bổ ngân sách sai lầm, cắt giảm nhầm kênh hoặc đổ lỗi cho nền tảng trong khi vấn đề thực sự nằm ở vị trí hiển thị bị AI Overviews lấn át.",
+    "actionChecklist": [
+      "So sánh tỷ lệ hiển thị hàng đầu và chi phí mỗi nhấp chuột trong tài khoản để xác định vấn đề vị trí hay giá thầu.",
+      "Kiểm tra lại hiệu suất của các từ khóa chính bị ảnh hưởng bởi khung trả lời tự động AI.",
+      "Đánh giá lại mức độ hiệu quả của ngân sách hiện tại thay vì dựa vào các chỉ số trung bình toàn cầu.",
+      "Theo dõi sát sao việc Google mở rộng các định dạng quảng cáo mới trong chế độ AI."
+    ],
+    "id": "real-2026-11-30-khoang-cach-chi-phi-62739f",
+    "publishedAt": "30/11/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/growth-arrows-featured-598148-1600x840-1.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Google hoàn tất cập nhật thuật toán tháng 11, chuẩn bị triển khai bản tháng 12",
     "isHot": "false",
     "illustration": "keyword-exclusion",
@@ -56,132 +178,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/seo-pulse-core-updates-featured-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google, Bing, ChatGPT và TikTok cập nhật hàng loạt công cụ đo lường và tính năng mới",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "SEO 2026",
-      "Google Search Console",
-      "ChatGPT Business Hub",
-      "TikTok Search Ads"
-    ],
-    "summary": "Nhiều cập nhật quan trọng từ Google, Bing, ChatGPT và TikTok mang lại khả năng đo lường chi tiết cho lượt hiển thị AI Search, bài viết mạng xã hội và quảng cáo tìm kiếm. Các nhà quản lý tiếp thị hiện có thể dễ dàng tách biệt dữ liệu AI, theo dõi truy vấn thương hiệu và tối ưu tỷ lệ hiển thị quảng cáo.",
-    "keyNumbers": [
-      {
-        "value": "353.356",
-        "label": "Lượt nhắc website trên ChatGPT Business Hub từ 14/10 đến 10/11"
-      },
-      {
-        "value": "2.663",
-        "label": "Lượt nhấp vào website trực tiếp từ ChatGPT trong 28 ngày"
-      },
-      {
-        "value": "18 tháng",
-        "label": "Khung thời gian dữ liệu lượt xem bài viết trên Google Business Profile"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Google Search Console tách riêng báo cáo AI và đơn giản hóa bộ lọc thương hiệu",
-        "body": "Google Search Console đã triển khai các báo cáo riêng biệt cho lượt hiển thị trong AI Overviews, AI Mode và các tính năng AI tạo sinh trên Discover. Tính năng này được hoàn tất phủ sóng cho toàn bộ website trên toàn thế giới tính đến ngày 31/08/2026. Bên cạnh đó, bộ lọc truy vấn thương hiệu chính thức hỗ trợ phân tách từ khóa tìm kiếm thương hiệu mà không cần các danh sách Regex phức tạp. Dữ liệu phân tách này cũng đã được tích hợp vào Search Analytics API trong tháng này."
-      },
-      {
-        "heading": "Bing Webmaster Tools và ChatGPT Business Hub mở rộng đo lường AI Search",
-        "body": "Bing Webmaster Tools đã thêm báo cáo hiệu suất AI và tính năng Citation Share để hiển thị tỷ lệ trích dẫn nội dung trên Copilot. Ngày 10/11, OpenAI ra mắt ChatGPT Business Hub bản beta cho phép các doanh nghiệp xác minh tài khoản. Sau khi được duyệt, doanh nghiệp có thể theo dõi số lượt nhắc, lượt nhấp vào website và các chủ đề khám phá trong 28 ngày qua. Ví dụ thử nghiệm của SEJ cho thấy trang ghi nhận 353.356 lượt nhắc và 2.663 lượt nhấp từ ngày 14/10 đến ngày 10/11."
-      },
-      {
-        "heading": "Quản lý bài đăng mạng xã hội trên Search Console và khôi phục lượt xem Business Profile",
-        "body": "Google đã cập nhật tính năng theo dõi tài khoản mạng xã hội như Instagram, TikTok, X và YouTube trong Search Console từ ngày 29/07. Đội ngũ tiếp thị có thể xem lượt nhấp, lượt hiển thị, tỷ lệ CTR và vị trí trung bình của bài đăng trên Google Search. Cùng với đó, Google Business Profile khôi phục chỉ số lượt xem bài đăng trong 18 tháng gần nhất từ hoạt động Search và Maps. Thay vì phải đưa ra dự đoán, nhà quản lý hiện có thể biết chính xác bài viết nào thu hút nhiều lượt xem nhất."
-      },
-      {
-        "heading": "TikTok Search Ads bổ sung chỉ số thị phần và Google phạt kỹ thuật chiếm nút quay lại",
-        "body": "TikTok Ads Manager vừa giới thiệu chỉ số Impression Share và Top 1 Impression Share cho các chiến dịch quảng cáo tìm kiếm. Chỉ số này giúp nhà quảng cáo biết được tỷ lệ phần trăm lượt hiển thị tìm kiếm hợp lệ mà quảng cáo đã chiếm lĩnh. Ở mảng SEO, Google áp dụng chính sách xử lý hành vi chiếm đoạt nút quay lại (back button hijacking) từ ngày 15/06 với các hình thức hạ thứ hạng tự động hoặc phạt thủ công. Cập nhật FAQ ngày 23/11 làm rõ chính sách này áp dụng ngay cả khi người dùng truy cập trang qua liên kết từ mạng xã hội."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing có thể chấm dứt việc đoán mò lưu lượng truy cập từ AI Search và mạng xã hội nhờ các báo cáo chính chủ từ Google, Bing và ChatGPT, đồng thời đánh giá được độ phủ chính xác của quảng cáo TikTok Search Ads để tối ưu chi phí.",
-    "ifIgnored": "Doanh nghiệp sẽ bỏ lỡ bức tranh toàn cảnh về lượng truy cập đến từ các công cụ AI, đánh giá sai hiệu quả từ khóa tìm kiếm thương hiệu và có nguy cơ bị Google phạt hạ thứ hạng nếu website đang sử dụng kỹ thuật điều hướng nút quay lại.",
-    "actionChecklist": [
-      "Đăng ký và xác minh tài khoản doanh nghiệp trên ChatGPT Business Hub để theo dõi lượt nhắc và nhấp trang web.",
-      "Tích hợp tài khoản TikTok, YouTube và Instagram vào Google Search Console để đo lường lưu lượng tìm kiếm tự nhiên.",
-      "Sử dụng bộ lọc Branded Queries mới trong Google Search Console API thay cho các quy tắc Regex thủ công.",
-      "Kích hoạt chỉ số Impression Share trong TikTok Ads Manager để đánh giá dư địa tăng trưởng của quảng cáo tìm kiếm."
-    ],
-    "id": "real-2026-11-26-google-bing-chatgpt-va-b470de",
-    "publishedAt": "26/11/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/what-seos-can-be-thankful-for-2026/598921/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/thanksgiving-toast-2680903279.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Ứng dụng phương pháp từ năm 1995 để giải bài toán đo lường hiển thị thương hiệu trên AI",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Search",
-      "Prompt Tracking",
-      "Đo lường AI",
-      "SEO"
-    ],
-    "summary": "Việc đo lường sự xuất hiện của thương hiệu trên các công cụ tìm kiếm AI hiện nay gặp lỗ hổng lớn do thiếu phương pháp chọn câu hỏi chuẩn xác. Áp dụng phương pháp Competency Questions từ kỹ thuật tri thức năm 1995 giúp xây dựng bộ prompt đo lường bám sát kịch bản mua hàng thực tế thay vì lập danh sách ngẫu hứng.",
-    "keyNumbers": [
-      {
-        "value": "5/38",
-        "label": "nghiên cứu chứng minh được lý do chọn prompt"
-      },
-      {
-        "value": "76 điểm",
-        "label": "mức biến động độ chính xác do thay đổi định dạng"
-      },
-      {
-        "value": "77,8%",
-        "label": "kỹ sư gặp khó khăn khi xác định tính đủ của câu hỏi"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Lỗ hổng trong cách chọn prompt đo lường AI hiện nay",
-        "body": "Nhiều đội ngũ marketing hiện nay chọn prompt đo lường hiển thị thương hiệu trên AI bằng cách động脑 ngẫu hứng hoặc lấy gợi ý từ công cụ rồi cố định vào bảng tính. Cách làm này tạo ra các điểm số báo cáo nhìn có vẻ chính xác nhưng lại không phản ánh đúng thực tế kinh doanh. Một đánh giá tổng quan dựa trên 38 nghiên cứu thực nghiệm chỉ ra rằng chỉ có 5 nghiên cứu chứng minh được lý do chọn prompt. Đáng chú ý, 19 trong số 38 nghiên cứu đó do các bên có quyền lợi thương mại thực hiện."
-      },
-      {
-        "heading": "Định dạng câu hỏi làm thay đổi mạnh kết quả của mô hình",
-        "body": "Một nghiên cứu được trình bày tại ICLR 2024 chỉ ra rằng việc thay đổi định dạng trình bày của prompt, dù giữ nguyên ý nghĩa, có thể làm thay đổi độ chính xác của mô hình lên tới 76 điểm. Các hệ thống AI không chỉ phản hồi dựa trên nội dung mà còn nhạy cảm với cấu trúc của câu hỏi. Do đó, việc đo lường chỉ dựa trên một lần chạy đơn lẻ hoặc không phân tách giữa prompt có thương hiệu và không có thương hiệu sẽ dẫn đến kết quả sai lệch."
-      },
-      {
-        "heading": "Giải pháp Competency Questions từ kỹ thuật tri thức 1995",
-        "body": "Năm 1995, Michael Grüninger và Mark Fox tại Đại học Toronto đã giới thiệu phương pháp Competency Questions trong kỹ thuật tri thức. Phương pháp này yêu cầu xác định các kịch bản thực tế trước, sau đó mới viết ra các câu hỏi mà hệ thống bắt buộc phải giải đáp được. Thay vì lập bảng tính cảm tính, marketer cần ghi rõ từng prompt đại diện cho tình huống kinh doanh nào và tiêu chuẩn nào xác định câu trả lời là đúng."
-      },
-      {
-        "heading": "Ứng dụng phương pháp 1995 vào bài toán đo lường AI Marketing",
-        "body": "Các mô hình ngôn ngữ mang tính xác suất nên kết quả sẽ biến đổi theo từng lần truy vấn và từng công cụ tìm kiếm. Dù khảo sát năm 2023 trên 63 kỹ sư cho thấy 77,8% người dùng gặp khó khăn trong việc đảm bảo tính cần và đủ của câu hỏi, phương pháp này vẫn cung cấp khung phân loại rõ ràng. Marketer nên chia prompt làm hai nhóm: câu hỏi phạm vi để kiểm tra sự xuất hiện của thương hiệu và câu hỏi xác thực để kiểm tra độ chính xác của thông tin."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing xây dựng hệ thống đo lường hiển thị AI (AI Search / GEO) chuẩn xác, loại bỏ các chỉ số ảo từ danh sách prompt cảm tính và đánh giá đúng vị thế thương hiệu trong các câu trả lời của AI.",
-    "ifIgnored": "Doanh nghiệp sẽ tiếp tục báo cáo các chỉ số hiển thị AI ảo dựa trên danh sách prompt ngẫu nhiên, dẫn đến việc đánh giá sai nhu cầu thực tế của khách hàng và đưa ra chiến lược tối ưu hóa nội dung lệch hướng.",
-    "actionChecklist": [
-      "Rà soát lại toàn bộ danh sách prompt đang dùng để đo lường hiển thị trên các công cụ AI.",
-      "Phân loại bộ prompt thành 2 nhóm: nhóm kiểm tra sự xuất hiện và nhóm kiểm tra tính chính xác của thông tin.",
-      "Tách biệt báo cáo đo lường giữa prompt chứa tên thương hiệu và prompt từ khóa chung.",
-      "Gắn mỗi prompt đo lường với một kịch bản quyết định mua hàng cụ thể thay vì chọn ngẫu nhiên."
-    ],
-    "id": "real-2026-11-26-ung-dung-phuong-phap-3a04b4",
-    "publishedAt": "26/11/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/the-missing-step-in-prompt-tracking-was-written-down-in-1995/598461/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/duane-forrester-tracking-featured-598461-1600x840-1.webp",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
