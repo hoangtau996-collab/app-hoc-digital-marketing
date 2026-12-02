@@ -1,5 +1,133 @@
 [
   {
+    "boQua": false,
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Cách xác định ngân sách chạy từ khóa thương hiệu trên Google Ads dựa trên dữ liệu thực tế",
+    "isHot": false,
+    "illustration": "keyword-exclusion",
+    "readTime": "5 phút đọc",
+    "tags": [
+      "Google Ads",
+      "Brand Bidding",
+      "Incrementality Test",
+      "ROAS"
+    ],
+    "summary": "Chiến dịch từ khóa thương hiệu thường báo cáo ROAS rất cao nhưng thực tế có thể thổi phồng hiệu quả do tính trùng lặp với lượt tìm kiếm tự nhiên. Google đã cập nhật hướng dẫn Conversion Lift giúp nhà quảng cáo dễ dàng đo lường mức độ gia tăng doanh số thực tế từ quảng cáo thương hiệu.",
+    "keyNumbers": [
+      {
+        "value": "0,09",
+        "label": "Hệ số gia tăng khi ít đối thủ"
+      },
+      {
+        "value": "0,37",
+        "label": "Hệ số gia tăng khi cạnh tranh cao"
+      },
+      {
+        "value": "82%",
+        "label": "Thương hiệu cạnh tranh cao đo được hiệu quả"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Sự thay đổi trong việc đo lường quảng cáo thương hiệu",
+        "body": "Tranh cãi về việc có nên mua từ khóa thương hiệu trên Google Ads hay không đã kéo dài nhiều năm. Trước đây, nhà quảng cáo khó chứng minh liệu doanh số từ quảng cáo thương hiệu có diễn ra tự nhiên hay không nếu không có công cụ đo lường phù hợp. Vào tháng 10 năm 2026, Google đã viết lại hướng dẫn thiết lập Conversion Lift cho Search và Performance Max. Thay đổi này mở ra khả năng thử nghiệm cho các nhà quảng cáo đủ điều kiện mà không cần qua đại diện Google."
+      },
+      {
+        "heading": "Bản chất thực sự của số liệu báo cáo thương hiệu",
+        "body": "Người dùng gõ tên thương hiệu trên Google thường đã có ý định mua hàng từ trước và quảng cáo chỉ đóng vai trò chốt đơn ở bước cuối cùng. Báo cáo của Google Ads ghi nhận lượt chuyển đổi mà chiến dịch được gán nhãn nhưng không cho biết bao nhiêu phần trăm trong số đó đến từ kết quả tự nhiên. Smart Bidding dựa trên các lượt chuyển đổi được gán này để tự động điều chỉnh giá thầu. Do đó, ngân sách có thể bị phân bổ cho cả những khách hàng vốn đã tìm thấy website của bạn."
+      },
+      {
+        "heading": "Dữ liệu thực tế từ thử nghiệm gia tăng",
+        "body": "Haus đã phân tích các thử nghiệm gia tăng trên các chiến dịch từ khóa thương hiệu của Google và công bố kết quả vào tháng 9 năm 2025. Đối với các thương hiệu ít bị cạnh tranh tên tuổi, hệ số gia tăng trung bình là 0,09, nghĩa là cứ 100 chuyển đổi báo cáo thì có khoảng 9 chuyển đổi do quảng cáo tạo ra. Các thương hiệu đối mặt với cạnh tranh lớn ghi nhận hệ số là 0,37. Phân tích cũng chỉ ra 82% thương hiệu cạnh tranh cao đo lường được mức tăng trưởng đáng kể, so với mức 35% của nhóm ít cạnh tranh."
+      },
+      {
+        "heading": "Rủi ro từ báo cáo ROAS tổng hợp",
+        "body": "Chiến dịch thương hiệu thường mang lại ROAS cao nhất trong tài khoản quảng cáo. Khi gộp chung vào báo cáo cấp tài khoản, chúng làm mờ đi hiệu suất tổng thể và che giấu các chiến dịch tìm kiếm phi thương hiệu vốn đang vất vả tìm kiếm khách hàng mới. Điều này dễ khiến nhà quản lý tiếp tục bơm tiền sai chỗ cho từ khóa thương hiệu. Giải pháp là yêu cầu tách riêng báo cáo hiệu suất giữa từ khóa thương hiệu và từ khóa phi thương hiệu."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần tách bạch báo cáo ROAS của từ khóa thương hiệu và phi thương hiệu để tránh đánh giá sai hiệu quả ngân sách, đồng thời tận dụng tính năng Conversion Lift mới để đo lường chính xác lượng chuyển đổi thực sự do quảng cáo mang lại.",
+    "ifIgnored": "Tiếp tục lãng phí ngân sách vào những lượt chuyển đổi vốn dĩ đã có sẵn từ kênh tự nhiên, đồng thời bóp nghẹt ngân sách dành cho các chiến dịch tìm kiếm khách hàng mới.",
+    "actionChecklist": [
+      "Yêu cầu đội ngũ tách dòng báo cáo hiệu suất giữa từ khóa thương hiệu và phi thương hiệu.",
+      "Thiết lập thử nghiệm Conversion Lift cho các chiến dịch Search và Performance Max.",
+      "Đánh giá mức độ cạnh tranh tên thương hiệu trên trang kết quả tìm kiếm.",
+      "Điều chỉnh lại tỷ trọng ngân sách dựa trên hệ số gia tăng doanh số thực tế."
+    ],
+    "deadline": "Tháng 10 năm 2026",
+    "id": "real-2026-12-02-cach-xac-dinh-ngan-1bd1ce",
+    "publishedAt": "02/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ads-spend-126.png",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Điều chỉnh ngân sách PPC sau Cyber Monday và chuẩn bị cho hai đợt tăng tốc cuối năm",
+    "isHot": false,
+    "illustration": "ai-budget",
+    "readTime": "5 phút đọc",
+    "tags": [
+      "Google Ads",
+      "PPC",
+      "Thương mại điện tử",
+      "ROAS"
+    ],
+    "summary": "Tốc độ mua sắm thường chậm lại sau tuần lễ giảm giá lớn, đòi hỏi nhà quảng cáo phải giảm nhẹ ngân sách tạm thời. Tuy nhiên, doanh số thực tế có thể bị ảnh hưởng bởi lạm phát thay vì chỉ số ROAS hiển thị trên trang tổng quan. Doanh nghiệp cần giữ lại nguồn lực để đón đầu thời điểm chốt hạn giao hàng và tuần mua sắm trực tiếp tại cửa hàng.",
+    "keyNumbers": [
+      {
+        "value": "5,8%",
+        "label": "Tăng trưởng bán lẻ Black Friday (Mastercard)"
+      },
+      {
+        "value": "13,4%",
+        "label": "Tăng trưởng thương mại điện tử"
+      },
+      {
+        "value": "13,1 tỷ USD",
+        "label": "Doanh thu online Black Friday (Adobe)"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Đánh giá lại dữ liệu và xu hướng thị trường",
+        "body": "Dữ liệu từ Mastercard SpendingPulse và Adobe Analytics cho thấy người tiêu dùng vẫn chi tiêu mạnh tay trong dịp Black Friday nhưng nhịp độ sẽ chậm lại sau Cyber Monday. Mức tăng trưởng năm nay có sự đóng góp lớn từ việc giá cả tăng cao thay vì chỉ số lượng hàng hóa bán ra thực tế tăng tương ứng. Do đó, nhà quản lý quảng cáo cần cẩn trọng khi đánh giá hiệu suất qua các con số doanh thu danh nghĩa."
+      },
+      {
+        "heading": "Hiểu đúng về chỉ số ROAS và lạm phát",
+        "body": "Các chiến lược đặt giá thầu như Target ROAS và Maximize conversion value đều dựa trên giá trị chuyển đổi. Khi giá cả tăng, giá trị đơn hàng trung bình tăng theo, kéo theo doanh thu do Google Ads báo cáo cũng cao hơn cho mỗi lượt nhấp. ROAS của bạn có thể trông rất khả quan trong tháng 12 này mà không cần bán thêm được một sản phẩm nào."
+      },
+      {
+        "heading": "Lộ trình chi tiêu trong tháng 12",
+        "body": "Ngay sau tuần lễ mua sắm lớn, các chương trình giảm giá sẽ thu hẹp lại và tỷ lệ chuyển đổi có xu hướng giảm theo. Đây là thời điểm hợp lý để cắt giảm các ngân sách hàng ngày vốn đã được đẩy lên cao từ tuần lễ Cyber Week. Sau đó, ngân sách cần được dồn trở lại cho hai đợt tăng tốc quan trọng trước kỳ nghỉ Giáng sinh."
+      },
+      {
+        "heading": "Hai thời điểm tăng tốc tiếp theo",
+        "body": "Đợt tăng tốc đầu tiên diễn ra vào giai đoạn trước thời hạn cắt giảm vận chuyển hàng hóa của các đơn vị chuyển phát. Đợt tăng tốc thứ hai tập trung vào các cửa hàng vật lý, nơi người tiêu dùng thường có xu hướng mua sắm dồn dập vào phút chót. Giá trị giao dịch trung bình trong các danh mục quà tặng cao cấp thường tăng từ ngày 15 tháng 12 và đạt đỉnh vào đêm Giáng sinh."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing tránh lãng phí ngân sách PPC trong giai đoạn chuyển tiếp sau Cyber Monday và phân bổ lại nguồn lực chính xác vào các mốc thời điểm khách hàng thực sự tăng tốc mua sắm trước Giáng sinh.",
+    "ifIgnored": "Tiếp tục duy trì ngân sách cao trong giai đoạn nhu cầu hạ nhiệt sau Cyber Monday và hiểu nhầm các tín hiệu ROAS ảo do lạm phát giá trị đơn hàng, dẫn đến cạn kiệt ngân sách trước các đợt mua sắm cao điểm cuối mùa.",
+    "actionChecklist": [
+      "Giảm tạm thời ngân sách PPC hàng ngày trong tuần đầu tiên của tháng 12 khi các chương trình giảm giá hạ nhiệt.",
+      "Kiểm tra lại dữ liệu ROAS để phân tách rõ ràng giữa lượng đơn hàng thực tế và ảnh hưởng từ việc tăng giá trị trung bình đơn hàng.",
+      "Lên kế hoạch tăng ngân sách cho đợt cao điểm trước thời hạn chốt vận chuyển hàng hóa.",
+      "Dành nguồn lực cho chiến dịch nhắm mục tiêu vào khách mua sắm trực tiếp tại cửa hàng trong tuần lễ sát Giáng sinh."
+    ],
+    "id": "real-2026-12-02-dieu-chinh-ngan-sach-3594d9",
+    "publishedAt": "02/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-growth-featured-599419-1600x840-1.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Google Search Console cập nhật tính năng hiển thị số lượt nhấp từ AI Overviews và AI Mode",
@@ -118,125 +246,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/growth-arrows-featured-598148-1600x840-1.webp",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google hoàn tất cập nhật thuật toán tháng 11, chuẩn bị triển khai bản tháng 12",
-    "isHot": "false",
-    "illustration": "keyword-exclusion",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Core Update",
-      "SEO",
-      "Google-Agent",
-      "WordPress"
-    ],
-    "summary": "Google vừa hoàn tất bản cập nhật thuật toán cốt lõi tháng 11 năm 2026 và lập tức thông báo bản tiếp theo trong tháng 12. Cùng lúc đó, các thay đổi về cách định tuyến bot AI và biến động thị phần CMS đặt ra yêu cầu kiểm toán lại kỹ thuật SEO.",
-    "keyNumbers": [
-      {
-        "value": "38,4%",
-        "label": "thị phần WordPress"
-      },
-      {
-        "value": "33,0%",
-        "label": "thị phần nhóm không dùng CMS theo dõi"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cập nhật thuật toán cốt lõi liên tiếp",
-        "body": "Bản cập nhật cốt lõi tháng 11 năm 2026 của Google đã kết thúc vào ngày 24 tháng 11 sau khi bắt đầu từ ngày 10 tháng 11. Ngay sau đó, Google đã thông báo trước về một bản cập nhật cốt lõi khác sẽ diễn ra trong tháng 12 năm 2026. Bản tháng 12 tập trung vào việc hệ thống hiểu và xếp hạng nội dung liên quan cho các truy vấn dài, phức tạp hơn, đồng thời cải thiện kết quả cá nhân hóa. Người quản trị web nên đợi ít nhất một tuần dữ liệu hoàn chỉnh sau khi cập nhật kết thúc để đánh giá hiệu quả."
-      },
-      {
-        "heading": "Cơ chế gửi phản hồi và kháng cáo từ tháng 12",
-        "body": "Google cung cấp hướng dẫn mới trên Search Central về cách gửi phản hồi khi có thay đổi xếp hạng thông qua nút Gửi phản hồi trên Search Console kèm hashtag như #NovemberCoreUpdate2026. Tuy nhiên, Google lưu ý loại phản hồi này không kích hoạt điều chỉnh xếp hạng thủ công cho từng URL đơn lẻ. Bắt đầu từ ngày 17 tháng 12, các trang web phục vụ người dùng tại Vương quốc Anh bị xóa thủ công khỏi chỉ mục có thể tiến hành kháng cáo thông qua quy trình của Cơ quan Cạnh tranh và Thị trường Anh CMA."
-      },
-      {
-        "heading": "Xử lý lưu lượng truy cập từ Google-Agent",
-        "body": "Google đã bổ sung tài liệu hướng dẫn về cách cho phép Google-Agent vượt qua các hệ thống tường lửa ứng dụng web, mạng phân phối nội dung và dịch vụ phát hiện bot. Các yêu cầu từ Google-Agent chứa chuỗi Google-Agent trong tiêu đề User-Agent và xuất phát từ dải IP trong tệp user-agent-agents.json. Doanh nghiệp cần đảm bảo quy tắc xác thực này nằm trên các quy tắc chặn bot chung và bao phủ cả các tính năng tìm kiếm trên trang, giỏ hàng hay đặt chỗ."
-      },
-      {
-        "heading": "Biến động thị phần WordPress và xu hướng SEO",
-        "body": "Theo khảo sát của W3Techs cập nhật ngày 23 tháng 11, WordPress hiện cung cấp năng lượng cho 38,4% tổng số trang web, giảm so với mức 43,2% của một năm trước đó. Trong cùng kỳ, tỷ lệ các trang web không chạy bất kỳ hệ thống quản trị nội dung CMS nào được theo dõi đã tăng lên 33,0%. Sự thay đổi này đồng nghĩa với việc không thể mặc định các plugin SEO hay cấu hình mặc định đang xử lý tốt các thẻ tiêu đề hoặc sitemap cho mọi dự án."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần điều chỉnh lịch đo lường hiệu suất SEO, chuẩn bị cấu hình kỹ thuật để đón nhận bot AI Google-Agent và siết chặt kiểm toán mã nguồn website thay vì phụ thuộc vào các thiết lập mặc định của CMS.",
-    "ifIgnored": "Bỏ qua các mốc cập nhật thuật toán và không mở đường cho Google-Agent có thể khiến website mất khả năng hiển thị trên các công cụ tìm kiếm tích hợp AI và đánh giá sai lệch lưu lượng truy cập thực tế.",
-    "actionChecklist": [
-      "Tạo chú thích tùy chỉnh trên Google Search Console cho mốc ngày 24 tháng 11 để theo dõi biến động.",
-      "Kiểm tra lại hệ thống tường lửa và CDN để đảm bảo bot Google-Agent không bị chặn nhầm.",
-      "Thực hiện kiểm toán kỹ thuật toàn diện thay vì giả định các tính năng SEO mặc định của WordPress đang hoạt động tốt.",
-      "Đăng ký nhận thông báo qua RSS từ bảng điều khiển trạng thái tìm kiếm của Google."
-    ],
-    "deadline": "17/12/2026",
-    "id": "real-2026-11-28-google-hoan-tat-cap-9e1692",
-    "publishedAt": "28/11/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/seo-pulse-core-updates-featured-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "OpenAI không có kế hoạch cung cấp báo cáo quảng cáo chi tiết theo prompt trên ChatGPT",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "ChatGPT Ads",
-      "AI Marketing",
-      "Quảng cáo AI",
-      "Báo cáo hiệu suất"
-    ],
-    "summary": "OpenAI xác nhận sẽ không phát hành các báo cáo chi tiết về prompt hoặc ý định tìm kiếm của người dùng đối với quảng cáo trên ChatGPT. Hệ thống tự động tạo truy vấn từ cuộc hội thoại để khớp quảng cáo, nhà quảng cáo chỉ nhận được dữ liệu tổng hợp như lượt hiển thị, nhấp chuột và chuyển đổi.",
-    "keyNumbers": [
-      {
-        "value": "0",
-        "label": "báo cáo cấp prompt dự kiến được phát hành"
-      },
-      {
-        "value": "3",
-        "label": "lãnh đạo vận hành hệ thống quảng cáo OpenAI xác nhận cơ chế dữ liệu"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cơ chế tự động tạo truy vấn của hệ thống ChatGPT Ads",
-        "body": "Hệ thống quảng cáo của OpenAI sử dụng một mô hình điều phối gọi là orchestrator để tự động phân tích ý định mua sắm từ cuộc hội thoại của người dùng và tạo ra các truy vấn tìm kiếm tương ứng. Ví dụ, nếu người dùng hỏi về chuyến đi Yosemite hai ngày rồi hỏi tiếp về dòng sản phẩm của một thương hiệu giày, hệ thống có thể tự tạo truy vấn giày phù hợp cho chuyến đi picnic mà người dùng không cần viết trực tiếp. Sau đó, hệ thống tìm kiếm các quảng cáo phù hợp, lọc, chấm điểm và đưa vào đấu giá để chọn ra quảng cáo hiển thị. Việc không hiển thị quảng cáo nào cũng được xem là một kết quả thành công bình thường của hệ thống."
-      },
-      {
-        "heading": "Giới hạn báo cáo dữ liệu dành cho nhà quảng cáo",
-        "body": "Giám đốc Công nghệ mảng ứng dụng của OpenAI, ông Vijaye Raji, khẳng định nhà quảng cáo không nên kỳ vọng vào các báo cáo theo dõi ở cấp độ prompt hay ý định tìm kiếm chi tiết. Bảng điều khiển Ads Manager Beta hiện chỉ cung cấp các chỉ số tổng hợp bao gồm lượt hiển thị, lượt nhấp, chi tiêu, CTR, CPC trung bình, CPM trung bình và số lượng chuyển đổi. Nhà quảng cáo hoàn toàn không thể xem được các cụm từ truy vấn thực tế mà hệ thống AI đã tự tạo ra từ đoạn chat của người dùng. Khung thông tin hiển thị cho người dùng cũng chỉ giải thích ngắn gọn lý do họ nhìn thấy quảng cáo."
-      },
-      {
-        "heading": "Khả năng kiểm soát vị trí hiển thị của thương hiệu",
-        "body": "Nhà quảng cáo chỉ có thể cung cấp các gợi ý ngữ cảnh để định hướng cho hệ thống phân phối quảng cáo nhưng không thể quyết định tuyệt đối. Các gợi ý ngữ cảnh này không phải là từ khóa khớp chính xác, không phải quy tắc nhắm mục tiêu bắt buộc và không thể áp đặt giới hạn địa lý hay lịch trình hiển thị. Đối với các yêu cầu bảo vệ thương hiệu khắt khe, OpenAI hỗ trợ tính năng Cụm từ phủ định cho một số tài khoản đủ điều kiện nhằm giới hạn phạm vi xuất hiện. Ngoài ra, tham số UTM thêm vào URL trang đích vẫn được giữ nguyên để theo dõi lưu lượng truy cập."
-      },
-      {
-        "heading": "So sánh với cơ chế báo cáo truy vấn AI của Google",
-        "body": "Cách tiếp cận của OpenAI có điểm tương đồng nhưng khắt khe hơn so với cách Google xử lý các tìm kiếm bằng AI. Trên Google Ads, với các tìm kiếm qua Google Lens, AI Mode hay AI Overviews, cụm từ tìm kiếm hiển thị trong báo cáo đại diện cho ước tính tốt nhất về ý định của người dùng chứ không phải truy vấn chính xác từng từ. Trong khi đó, OpenAI hiện tại hoàn toàn không cung cấp danh sách hay báo cáo cụm từ tìm kiếm ước tính nào trong bảng điều khiển quảng cáo của mình. Điều này khiến việc tối ưu hóa chiến dịch dựa trên từ khóa tìm kiếm truyền thống trở nên không khả thi trên ChatGPT."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không thể áp dụng tư duy tối ưu từ khóa truyền thống cho quảng cáo ChatGPT. Mọi ngân sách chi tiêu sẽ phải đánh giá dựa trên chỉ số tổng hợp và dữ liệu chuyển đổi cuối phễu thay vì phân tích chi tiết intent của người dùng.",
-    "ifIgnored": "Nếu cố chấp mua từ khóa hoặc đòi hỏi báo cáo chi tiết theo từ khóa như Google Search, doanh nghiệp sẽ lãng phí ngân sách vào các gợi ý ngữ cảnh không có tác dụng bắt buộc, dẫn đến đánh giá sai hiệu quả quảng cáo ChatGPT.",
-    "actionChecklist": [
-      "Chuyển sang viết gợi ý ngữ cảnh dựa trên nhu cầu và kịch bản sử dụng của khách hàng thay vì danh sách từ khóa.",
-      "Cài đặt mã theo dõi chuyển đổi và tham số UTM chuẩn xác trên landing page để đo lường hiệu quả thực tế từ ChatGPT Ads Manager Beta.",
-      "Đăng ký nhận thông báo cập nhật tính năng mới qua email từ tài khoản OpenAI Ads Manager để theo dõi các công cụ đo lường tương lai.",
-      "Sử dụng tính năng Cụm từ phủ định nếu tài khoản được cấp quyền để bảo vệ an toàn thương hiệu."
-    ],
-    "id": "real-2026-11-26-openai-khong-co-ke-448936",
-    "publishedAt": "26/11/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/chatgpt-ads-openai-featured.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
