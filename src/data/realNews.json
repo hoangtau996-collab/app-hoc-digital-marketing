@@ -1,5 +1,190 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "AI Agent làm đứt gãy dữ liệu hành trình khách hàng khiến việc đo lường quảng cáo gặp khó khăn",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Trí tuệ nhân tạo",
+      "Đo lường Attribution",
+      "Dữ liệu tìm kiếm",
+      "Báo cáo IAB"
+    ],
+    "summary": "Sự bùng nổ của các trợ lý AI đang làm mờ khả năng theo dõi hành trình khách hàng của nhà quảng cáo, đặc biệt là dữ liệu truy vấn tìm kiếm. Dù dữ liệu chuyển đổi cuối cùng ít bị ảnh hưởng hơn, các chỉ số trung gian như lượt xem trang và mô hình phân bổ đa điểm đang dần mất đi độ chính xác.",
+    "keyNumbers": [
+      {
+        "value": "39%",
+        "label": "Mất tín hiệu dữ liệu tìm kiếm"
+      },
+      {
+        "value": "78%",
+        "label": "Khó nối liền tương tác đầu với đơn hàng"
+      },
+      {
+        "value": "63%",
+        "label": "Đánh giá lượt xem trang kém tin cậy"
+      }
+    ],
+    "content": [
+      {
+        "heading": "AI Agent làm đứt gãy hành trình khách hàng",
+        "body": "Hành vi người tiêu dùng sử dụng các đại lý AI như Meta Muse hay ChatGPT để tìm kiếm và so sánh sản phẩm đang làm mờ tầm nhìn của nhà quảng cáo. Theo báo cáo từ IAB và Advertiser Perceptions khảo sát 350 người quyết định đo lường tại các thương hiệu có ngân sách từ $1 triệu trở lên, 78% nhà quảng cáo cho biết sự bùng nổ của AI làm giảm khả năng kết nối từ tương tác đầu tiên đến khi mua hàng. Các công cụ mô hình phân bổ đa điểm (multitouch attribution) chịu tác động lớn do người dùng hoàn tất nghiên cứu ngay trên công cụ AI trước khi truy cập website. Điều này khiến nhà quảng cáo khó theo dõi chính xác các bước trung gian trong phễu chuyển đổi."
+      },
+      {
+        "heading": "Dữ liệu tìm kiếm chịu ảnh hưởng mạnh nhất",
+        "body": "Báo cáo cho thấy 39% người quyết định đo lường báo cáo bị mất tín hiệu đối với dữ liệu truy vấn tìm kiếm (search query data). Trái lại, dữ liệu chuyển đổi ghi nhận khi có giao dịch hoặc đăng ký chỉ ghi nhận 19% bị mất tín hiệu. Việc không nắm được các bước giữa phát hiện sản phẩm và giao dịch dẫn đến rủi ro đánh giá quá cao các kênh chốt đơn cuối cùng. Đồng thời, vai trò thực sự của AI trong việc dẫn dắt khách hàng đến quyết định mua sắm dễ bị đánh giá thấp."
+      },
+      {
+        "heading": "Trách nhiệm từ cả nền tảng AI và hạ tầng doanh nghiệp",
+        "body": "Thách thức đo lường hiện nay xuất phát từ cả phía các nền tảng AI lẫn hạ tầng theo dõi của chính nhà quảng cáo. Có 61% nhà quảng cáo phản ánh các nền tảng AI lược bỏ hoặc không chia sẻ các tín hiệu người tiêu dùng quan trọng. Ở chiều ngược lại, 38% nhà quảng cáo thừa nhận hệ thống theo dõi của chính họ chưa thu thập đủ phạm vi dữ liệu chuyển đổi và tương tác. AI xuất hiện càng làm trầm trọng thêm những điểm mù vốn có trong hạ tầng kỹ thuật của doanh nghiệp."
+      },
+      {
+        "heading": "Sự suy giảm hiệu quả của các chỉ số đo lường truyền thống",
+        "body": "Khoảng 63% nhà quảng cáo cho rằng các chỉ số như số lượt xem trang (page views) không còn đáng tin cậy như trước do người dùng vào web khi đã sẵn sàng mua hàng. Về rủi ro kênh, 56% nhà quảng cáo đánh giá quảng cáo tìm kiếm trả phí (paid search) chịu rủi ro cao nhất, tiếp theo là tìm kiếm tự nhiên (organic search) với 54% và mạng xã hội với 32%. Dù gặp khó khăn, 65% vẫn nhìn nhận sự dịch chuyển sang tìm kiếm bằng AI là tích cực cho đo lường dài hạn, trong khi chỉ 7% coi đây là gián đoạn nghiêm trọng."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing đối mặt với nguy cơ phân bổ sai ngân sách khi các kênh Paid Search bị suy giảm tín hiệu tìm kiếm, trong khi các kênh chốt đơn cuối (Last-Click) dễ bị phân bổ thừa điểm thưởng. Việc theo dõi hiệu quả chiến dịch toàn phễu trở nên sai lệch nếu tiếp tục dựa vào chỉ số truyền thống như Page Views hay Session Duration.",
+    "ifIgnored": "Doanh nghiệp sẽ tiếp tục đổ tiền vào các kênh chốt đơn cuối mà không biết AI mới là yếu tố tạo ra nhu cầu ban đầu, dẫn tới việc cắt giảm sai ngân sách ở đầu phễu và sụt giảm doanh thu dài hạn do hệ thống tracking lỗi thời.",
+    "actionChecklist": [
+      "Rà soát lại mô hình phân bổ Attribution hiện tại để giảm phụ thuộc vào ghi nhận Last-Click.",
+      "Nâng cấp hạ tầng tracking Server-Side và First-Party Data để giảm điểm mù khi khách hàng tương tác qua AI.",
+      "Điều chỉnh KPI đánh giá chiến dịch Paid Search, bớt phụ thuộc vào chỉ số Page Views truyền thống.",
+      "Tối ưu hóa nội dung thương hiệu để xuất hiện trực tiếp trong câu trả lời của các trợ lý AI như Meta Muse hay ChatGPT."
+    ],
+    "id": "real-2026-12-03-ai-agent-lam-dut-8f3ced",
+    "publishedAt": "03/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/yc5Z2dgVGP4t4yOFxhyoOKu2WSfny5uOKoLQW48do14/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk2ODE1MjU4LmpwZw==.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google, OpenAI và Microsoft công bố chỉ số hiển thị AI: Vì sao các con số không bao giờ trùng khớp",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI SEO",
+      "Báo cáo hiển thị AI",
+      "Google Search Console",
+      "ChatGPT Business Hub"
+    ],
+    "summary": "Google, OpenAI và Microsoft hiện đều cung cấp công cụ báo cáo tần suất thương hiệu xuất hiện trong các câu trả lời AI. Tuy nhiên, do định nghĩa và phương pháp đo lường của mỗi bên hoàn toàn khác nhau, các con số này sẽ không bao giờ khớp nhau. Trưởng phòng Marketing cần hiểu rõ bản chất từng chỉ số để tránh đưa ra dự báo sai lệch cho chiến lược SEO và AI Search.",
+    "keyNumbers": [
+      {
+        "value": "3,5 / 100",
+        "label": "Tỷ lệ nhấp thực tế trên lượt nhắc (24 nhấp/690 lượt nhắc) trong 28 ngày của một doanh nghiệp trên ChatGPT"
+      },
+      {
+        "value": "28 ngày",
+        "label": "Khung thời gian dữ liệu được hiển thị trên bảng điều khiển OpenAI Business Hub"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Định nghĩa 'lượt nhắc' (Mention) riêng biệt của OpenAI",
+        "body": "Bảng điều khiển Business Hub của OpenAI ra mắt bản beta vào ngày 10/11 cho phép doanh nghiệp đã xác minh xem lượt nhắc, lượt nhấp và chủ đề khám phá. Tuy nhiên, OpenAI quy định một lượt nhắc chỉ được tính khi ChatGPT trích dẫn trực tiếp website của doanh nghiệp. Nếu AI tiến cử sản phẩm bằng tên thương hiệu nhưng nguồn trích dẫn lấy từ diễn đàn hoặc trang đánh giá bên thứ ba, hệ thống sẽ ghi nhận 0 lượt nhắc. Ngoài ra, dữ liệu chỉ lưu lại trong 28 ngày và chỉ xuất hiện khi đạt một ngưỡng lưu lượng nhất định chưa được công bố."
+      },
+      {
+        "heading": "Cách Google đo lường hiển thị (Impression) trong tính năng AI",
+        "body": "Google tích hợp báo cáo hiệu suất AI tạo sinh trong Search Console từ tháng 6, tính toán dựa trên lượt hiển thị liên kết. Mỗi khi đường dẫn tới website xuất hiện trong AI Overviews hoặc AI Mode, hệ thống sẽ ghi nhận một lượt hiển thị. Đáng chú ý, nếu liên kết nằm trong phần nội dung ẩn cần người dùng bấm mở rộng, lượt hiển thị chỉ được tính khi hành động mở rộng xảy ra. Mỗi câu hỏi tiếp theo trong một phiên trò chuyện AI Mode cũng được coi là một truy vấn mới."
+      },
+      {
+        "heading": "Microsoft Bing tập trung vào trích dẫn nguồn (Citation)",
+        "body": "Công cụ Bing Webmaster Tools của Microsoft triển khai báo cáo AI Performance từ tháng 2, tính toán số lần trang web được hiển thị làm nguồn trích dẫn trong Copilot và tóm tắt AI. Hệ thống cung cấp các cụm từ tìm kiếm nền tảng mà AI đã sử dụng để thu thập dữ liệu từ trang web của bạn. Đến tháng 6, Microsoft bổ sung chỉ số Citation Share để hiển thị tỷ lệ phần trăm trích dẫn so với đối thủ cho cùng một truy vấn. Dù vậy, Microsoft xác nhận đây chỉ là dữ liệu quan sát và không đại diện cho tỷ lệ truy cập thực tế."
+      },
+      {
+        "heading": "Sự khác biệt lớn giữa bản demo và dữ liệu thực tế",
+        "body": "Tài liệu ra mắt của OpenAI từng sử dụng ví dụ minh họa với 15.356 lượt nhắc và 5.432 lượt nhấp trong 7 ngày, tương đương khoảng 35 lượt nhấp trên mỗi 100 lượt nhắc. Thế nhưng dữ liệu thực tế đầu tiên được PPC Land ghi nhận từ một doanh nghiệp nhỏ chỉ đạt 690 lượt nhắc và 24 lượt nhấp trong 28 ngày, tức chỉ khoảng 3,5 lượt nhấp trên 100 lượt nhắc. Điều này cho thấy đội ngũ marketing không nên dùng con số từ tài liệu quảng cáo của công cụ để lập kế hoạch doanh thu."
+      }
+    ],
+    "impact": "Trợ lực cho Trưởng phòng Marketing trong việc chuẩn hóa báo cáo SEO/GEO cấp quản lý, giải thích rõ ràng lý do sự chênh lệch chỉ số giữa các công cụ và tránh bị đánh lừa bởi các con số hiển thị ảo không đem lại truy cập thực tế.",
+    "ifIgnored": "Nếu gộp chung các con số từ Google, OpenAI và Bing vào cùng một báo cáo hoặc dùng tỷ lệ nhấp mẫu của OpenAI để dự báo traffic, bạn sẽ đưa ra những kỳ vọng sai lệch nghiêm trọng về ROI của chiến lược tối ưu hóa AI Search.",
+    "actionChecklist": [
+      "Xác minh tài khoản doanh nghiệp trên OpenAI Business Hub để bắt đầu theo dõi dữ liệu 28 ngày.",
+      "Tách biệt báo cáo ấn tượng AI Overviews trong Google Search Console khỏi các truy vấn tìm kiếm truyền thống.",
+      "Đánh giá chỉ số Citation Share trên Bing Webmaster Tools để xác định các cụm từ khóa nền tảng mà AI dùng để cào dữ liệu.",
+      "Thay đổi cách báo cáo KPI cho Ban giám đốc: chuyển từ tổng số lượt xuất hiện sang phân tích riêng biệt theo bản chất từng nền tảng."
+    ],
+    "id": "real-2026-12-03-google-openai-va-microsoft-8b745f",
+    "publishedAt": "03/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/duane-forrester-analytics-featured-599330-1600x840-1.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google hoàn tất cập nhật November Core Update: Đánh mạnh vào nội dung rập khuôn và SEO quy mô lớn",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google SEO",
+      "Core Update",
+      "Thuật toán Google",
+      "Scaled Content"
+    ],
+    "summary": "Google đã hoàn tất đợt cập nhật thuật toán lõi tháng 11 với thời gian triển khai kéo dài 13 ngày và 20 giờ. Đợt cập nhật này giáng đòn mạnh vào các thư mục và subdomain chứa nội dung rập khuôn, bài viết tự động theo khuôn mẫu cũng như các trang công cụ tìm kiếm câu trả lời nhanh.",
+    "keyNumbers": [
+      {
+        "value": "13 ngày và 20 giờ",
+        "label": "thời gian triển khai đợt cập nhật lõi tháng 11"
+      },
+      {
+        "value": "32.000",
+        "label": "website trong nghiên cứu của Diib về mức độ ảnh hưởng"
+      },
+      {
+        "value": "10,6%",
+        "label": "tỷ lệ website tài chính bị mất từ 30% lượng truy cập trở lên"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Thời gian triển khai và bối cảnh cập nhật",
+        "body": "Đợt cập nhật lõi tháng 11 bắt đầu lúc 10:06 giờ Thái Bình Dương ngày 10/11 và kết thúc lúc 06:03 ngày 24/11. Với tổng thời gian 13 ngày và 20 giờ, đây là đợt cập nhật lõi kéo dài nhất trong năm. Ngay sau khi hoàn tất đợt này một giờ, Google đã thông báo trước về đợt cập nhật lõi tháng 12 tập trung vào cá nhân hóa kết quả và hiểu các truy vấn phức tạp."
+      },
+      {
+        "heading": "Mô hình nội dung rập khuôn bị sụt giảm lượng truy cập",
+        "body": "Theo ghi nhận từ Lily Ray, các website tạo hàng loạt thư mục phụ hoặc tên miền phụ chạy theo mẫu lặp lại hàng nghìn lần đều sụt giảm hiển thị nghiêm trọng. Những cấu trúc trang tạo nội dung tự động theo từng định nghĩa, từng mã vùng hoặc so sánh cặp từ khóa đã mất lượng lớn truy cập. Đáng chú ý, các đoạn trích dẫn AI Overview và AI Mode trỏ về các thư mục này cũng biến mất tương ứng."
+      },
+      {
+        "heading": "Tác động theo từng lĩnh vực và loại hình website",
+        "body": "Phân tích từ Diib trên 32.000 website cho thấy tỷ lệ trang web mất trên 30% lượng truy cập đã tăng từ 3,7% trong tuần đầu lên 6,3% ở tuần thứ hai. Ngành tài chính chịu tác động mạnh nhất với 10,6% số trang bị tụt giảm, tiếp theo là ngành luật và chính phủ với 10,1%, ngành y tế ghi nhận 7,0%. Phân tích của Sistrix tại Đức cũng cho thấy diễn đàn Reddit giảm khoảng 10% và gutefrage giảm 33%."
+      },
+      {
+        "heading": "Cơ chế bảo vệ của subdomain không còn tác dụng tuyệt đối",
+        "body": "Dữ liệu thực tế chứng minh việc tách nội dung SEO rập khuôn sang subdomain không bảo vệ được chính subdomain đó khỏi hình phạt của thuật toán. Mặc dù trang web chính có thể không bị kéo tụt toàn bộ chỉ số, nhưng toàn bộ lưu lượng truy cập tích lũy trên subdomain chứa nội dung chất lượng thấp đều bị xóa bỏ. Hệ thống của Google đánh giá tín hiệu ở cả cấp độ trang đơn lẻ lẫn toàn bộ định danh website."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần rà soát lại ngay chiến lược programmatic SEO và SEO bằng AI. Việc xuất bản hàng loạt trang nội dung theo khuôn mẫu lặp lại hoặc đặt trên tên miền phụ để kéo traffic không còn hiệu quả, thậm chí đe dọa trực tiếp đến toàn bộ lưu lượng truy cập hữu cơ của doanh nghiệp.",
+    "ifIgnored": "Doanh nghiệp đối mặt với nguy cơ sụt giảm kéo dài trên 30% lượng truy cập tìm kiếm tự nhiên, mất vị trí hiển thị trên AI Overview và lãng phí ngân sách sản xuất nội dung quy mô lớn không mang lại chuyển đổi.",
+    "actionChecklist": [
+      "Kiểm tra Google Search Console để phát hiện các thư mục hoặc subdomain bị sụt giảm hiển thị từ giữa tháng 11.",
+      "Tạm dừng các dự án xuất bản nội dung hàng loạt bằng AI chạy theo dạng khuôn mẫu lặp lại.",
+      "Rà soát và loại bỏ các bài viết dạng định nghĩa hoặc so sánh không mang lại giá trị độc bản cho người dùng.",
+      "Tập trung nguồn lực tối ưu hóa trải nghiệm và nội dung chuyên sâu trên các trang dịch vụ, sản phẩm cốt lõi."
+    ],
+    "id": "real-2026-12-03-google-hoan-tat-cap-8e60a9",
+    "publishedAt": "03/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-core-update-530.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "boQua": false,
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
@@ -124,128 +309,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-growth-featured-599419-1600x840-1.webp",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google Search Console cập nhật tính năng hiển thị số lượt nhấp từ AI Overviews và AI Mode",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Search Console",
-      "AI Overviews",
-      "SEO",
-      "AI Mode"
-    ],
-    "summary": "Google Search Console chính thức tách bạch dữ liệu lượt nhấp và tỷ lệ nhấp từ AI Overviews cùng AI Mode. Các quản trị viên website giờ đây có thể so sánh trực tiếp hiệu suất tìm kiếm AI với kết quả tìm kiếm truyền thống.",
-    "keyNumbers": [
-      {
-        "value": "50%",
-        "label": "số trang web có CTR từ AI cao hơn tìm kiếm chung"
-      },
-      {
-        "value": "0-20% đến 80-100%",
-        "label": "phạm vi chia sẻ hiển thị AI"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Tách bạch dữ liệu nhấp chuột từ tìm kiếm AI",
-        "body": "Google Search Console bắt đầu cung cấp số liệu chi tiết về lượt nhấp và tỷ lệ nhấp từ các tính năng tìm kiếm AI bao gồm AI Overviews và AI Mode. Dữ liệu này được tách biệt khỏi các lượt nhấp web thông thường. Trước đây, các số liệu này gộp chung trong báo cáo hiệu suất tiêu chuẩn khiến việc đo lường gặp khó khăn."
-      },
-      {
-        "heading": "Hiệu suất vượt trội từ tính năng AI",
-        "body": "Theo thống kê từ Google, có 50% số trang web ghi nhận lượng hiển thị hàng ngày trong các tính năng AI đạt được tỷ lệ nhấp cao hơn so với kết quả tìm kiếm thông thường. Báo cáo hiệu suất về AI tổng hợp này đã được triển khai cho tất cả các trang web toàn cầu từ trước đó. Nhóm truy vấn và tỷ lệ hiển thị AI là các tiện ích bổ sung quan trọng tiếp theo."
-      },
-      {
-        "heading": "Nhóm truy vấn và chia sẻ hiển thị AI",
-        "body": "Các nhóm truy vấn mới đang được triển khai dần trong vài tuần tới giúp phân loại chủ đề mà người dùng tìm kiếm khi website xuất hiện trong kết quả AI. Chỉ số chia sẻ hiển thị AI sẽ hiển thị mức độ nắm bắt thị phần hội thoại của trang web. Chỉ số này thể hiện dưới dạng phạm vi năm phân đoạn từ 0-20% đến 80-100% cho các nhóm truy vấn có trên 100 lượt hiển thị."
-      },
-      {
-        "heading": "Mở rộng báo cáo Mạng xã hội và Video",
-        "body": "Google cũng tích hợp thêm các báo cáo mới và bảng điều khiển hợp nhất để đo lường hiệu suất tìm kiếm AI trên các nền tảng web, mạng xã hội và video. Các tài khoản đã kết nối và xác minh từ Instagram, TikTok, X và YouTube hiện có thể nhận các báo cáo hiệu suất AI chi tiết. Chế độ xem hợp nhất này thông qua các nhóm thuộc tính được tạo tự động cho các tài khoản đủ điều kiện."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing có thể đo lường chính xác hiệu quả lưu lượng truy cập đến từ các tính năng AI thay vì chỉ dựa vào số liệu hiển thị chung chung. Việc so sánh CTR giữa AI Overviews và tìm kiếm truyền thống giúp tối ưu hóa ngân sách và chiến lược nội dung.",
-    "ifIgnored": "Bỏ qua cập nhật này khiến doanh nghiệp mất đi cơ sở dữ liệu quan trọng để đánh giá hiệu suất thực tế của website trên các nền tảng tìm kiếm AI thế hệ mới, dẫn đến việc phân bổ nguồn lực SEO và content không chính xác.",
-    "actionChecklist": [
-      "Kiểm tra ngay tài khoản Google Search Console để xem dữ liệu nhấp chuột từ AI Overviews và AI Mode.",
-      "Theo dõi mục Insights để cập nhật thẻ Generative AI features khi được phân bổ hiển thị.",
-      "So sánh tỷ lệ nhấp CTR giữa các truy vấn AI và tìm kiếm truyền thống của website.",
-      "Liên kết và xác minh các tài khoản mạng xã hội như Instagram, TikTok, X và YouTube vào hệ thống."
-    ],
-    "id": "real-2026-12-01-google-search-console-cap-fb9f8b",
-    "publishedAt": "01/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-console-featured.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Khoảng cách chi phí Google Ads: Báo cáo 4% của Alphabet và thực tế tài khoản",
-    "isHot": false,
-    "illustration": "cpm-auction",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Ads",
-      "CPC",
-      "AI Overviews",
-      "Ngân sách"
-    ],
-    "summary": "Báo cáo tài chính của Alphabet ghi nhận chi phí mỗi lượt nhấp (CPC) toàn cầu chỉ tăng 4%, nhưng nhiều nhà quảng cáo thực tế ghi nhận chi phí tăng vọt. Sự chênh lệch này xuất phát từ việc tính bình quân toàn cầu và tác động từ không gian hiển thị của AI Overviews. Trưởng phòng Marketing cần phân tách rõ giữa biến động giá thầu và vấn đề vị trí hiển thị để tối ưu ngân sách.",
-    "keyNumbers": [
-      {
-        "value": "4%",
-        "label": "CPC tăng theo báo cáo Alphabet"
-      },
-      {
-        "value": "12%",
-        "label": "Tăng trưởng doanh thu tìm kiếm"
-      },
-      {
-        "value": "8%",
-        "label": "Lượng nhấp trả phí tăng"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Hiểu đúng về con số 4% của Alphabet",
-        "body": "Báo cáo 10-Q quý ba của Alphabet ghi nhận giá mỗi lượt nhấp (CPC) trên Google Search và các tài sản khác tăng 4% so với cùng kỳ năm trước. Trong khi đó, lượng nhấp trả phí tăng 8% và tổng doanh thu mảng Search đạt 63,35 tỷ USD. Tuy nhiên, con số 4% này là mức bình quân gộp từ mọi thị trường, mọi ngành hàng và mọi nền tảng sở hữu bởi Google như Gmail, Maps hay Play."
-      },
-      {
-        "heading": "Nguyên nhân chi phí thực tế tăng mạnh hơn báo cáo",
-        "body": "Nhiều nhà quảng cáo phản ánh chi phí thực tế tăng cao gấp nhiều lần do quảng cáo bị đẩy xuống thấp hơn bởi các câu trả lời do AI tổng hợp (AI Overviews). Khi vị trí hiển thị xấu đi, tỷ lệ nhấp giảm và chi phí quy đổi trên mỗi khách hàng tiềm năng tăng lên ngay cả khi giá thầu cơ bản không đổi. Đây là vấn đề về vị trí hiển thị và năng lực cạnh tranh trong từng ngách thị trường cụ thể chứ không chỉ là biến động giá thầu chung."
-      },
-      {
-        "heading": "Sự dịch chuyển từ truy vấn sang lượt nhấp",
-        "body": "Alphabet ghi nhận tốc độ tăng trưởng truy vấn tìm kiếm đạt mức cao nhất trong năm năm qua, trong khi lượng nhấp trả phí lại tăng trưởng chậm lại. Điều này cho thấy mỗi lượt tìm kiếm hiện tại đang tạo ra ít lượt nhấp quảng cáo hơn trước đây do sự xuất hiện của các tính năng trả lời trực tiếp. Google đang đẩy mạnh mở rộng quảng cáo trong AI Mode sang các thị trường quốc tế để bù đắp sự thay đổi này."
-      },
-      {
-        "heading": "Cách xác định đúng bài toán cho tài khoản",
-        "body": "Nhà quản lý cần phân biệt rõ tài khoản của mình đang đối mặt với việc giá thầu đắt lên hay do quảng cáo bị mất thị phần hiển thị trước AI Overviews. Việc kiểm tra tỷ lệ hiển thị hàng đầu so với chi phí nhấp chuột sẽ làm rõ nguyên nhân gốc rễ trước khi đưa ra quyết định cắt giảm hay dịch chuyển ngân sách sang nền tảng khác."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing không hoảng loạn trước các con số chung chung của thị trường, đồng thời biết cách kiểm tra chính xác nguyên nhân làm tăng chi phí trong tài khoản cá nhân.",
-    "ifIgnored": "Tiếp tục đưa ra các quyết định phân bổ ngân sách sai lầm, cắt giảm nhầm kênh hoặc đổ lỗi cho nền tảng trong khi vấn đề thực sự nằm ở vị trí hiển thị bị AI Overviews lấn át.",
-    "actionChecklist": [
-      "So sánh tỷ lệ hiển thị hàng đầu và chi phí mỗi nhấp chuột trong tài khoản để xác định vấn đề vị trí hay giá thầu.",
-      "Kiểm tra lại hiệu suất của các từ khóa chính bị ảnh hưởng bởi khung trả lời tự động AI.",
-      "Đánh giá lại mức độ hiệu quả của ngân sách hiện tại thay vì dựa vào các chỉ số trung bình toàn cầu.",
-      "Theo dõi sát sao việc Google mở rộng các định dạng quảng cáo mới trong chế độ AI."
-    ],
-    "id": "real-2026-11-30-khoang-cach-chi-phi-62739f",
-    "publishedAt": "30/11/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/growth-arrows-featured-598148-1600x840-1.webp",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -555,66 +618,6 @@
     "source": "Marketing Dive",
     "image": {
       "url": "https://imgproxy.divecdn.com/VpdLS_rE1Vw4EopTwqgJ3meBSjYrPYCkf1ZFxRXBX3w/g:nowe:0:142/c:2121:1198/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDg2NjY2ODQyLmpwZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Meta Ads",
-    "platformIcon": "Video",
-    "title": "Chiến lược nội dung đa kênh dựa trên văn hóa Meme của Meow Mix",
-    "isHot": false,
-    "illustration": "creative-fatigue",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "Content Marketing",
-      "Social Media",
-      "Video Ads",
-      "Meme Marketing"
-    ],
-    "summary": "Meow Mix triển khai chiến dịch \"Behind the Memeow\" sử dụng các meme mèo nổi tiếng để kết nối với khách hàng trên đa nền tảng. Chiến dịch tập trung vào việc lồng ghép thương hiệu một cách tự nhiên vào các nội dung giải trí lan truyền.",
-    "keyNumbers": [
-      {
-        "value": "3",
-        "label": "số lượng video 30 giây"
-      },
-      {
-        "value": "tháng 2",
-        "label": "thời hạn kết thúc chiến dịch"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Tận dụng văn hóa Meme",
-        "body": "Meow Mix vừa ra mắt chiến dịch Behind the Memeow nhằm tái hiện nguồn gốc của các meme mèo nổi tiếng như Table Cat, Keyboard Cat và Huh Cat. Thương hiệu khéo léo đưa sản phẩm vào các tình huống hài hước để thay đổi hành vi của các nhân vật meme. Đây là cách tiếp cận nhằm thu hút sự chú ý của thế hệ người tiêu dùng mới thông qua nội dung giải trí."
-      },
-      {
-        "heading": "Đa dạng hóa kênh phân phối",
-        "body": "Chiến dịch được triển khai trên quy mô lớn bao gồm mạng xã hội, video, quảng cáo hiển thị, âm thanh và bán lẻ. Chiến lược ưu tiên mạng xã hội với sự hỗ trợ trả phí trên Meta, Pinterest, Snapchat, Reddit và TikTok. Sự kết hợp này đảm bảo thương hiệu xuất hiện ở mọi điểm chạm quan trọng của khách hàng."
-      },
-      {
-        "heading": "Hợp tác nội dung tùy chỉnh",
-        "body": "Ngoài quảng cáo truyền thống, Meow Mix còn thực hiện các hợp tác với người có ảnh hưởng và đối tác nội dung Pubity. Việc làm mới giai điệu thương hiệu trong mỗi video giúp duy trì tính nhất quán nhưng vẫn tạo được sự mới mẻ. Cách làm này giúp thương hiệu duy trì sự hiện diện trong các cuộc hội thoại về thú cưng trên internet."
-      },
-      {
-        "heading": "Tư duy kỷ luật trong chi tiêu",
-        "body": "CEO Mark Smucker nhấn mạnh tầm quan trọng của việc đánh giá hiệu quả chi tiêu marketing để đạt được lợi nhuận gia tăng. Công ty tập trung vào việc lựa chọn kênh đầu tư cẩn trọng thay vì dàn trải ngân sách. Đây là bài học về việc tối ưu hóa ROI trong bối cảnh cạnh tranh gay gắt ở ngành hàng chăm sóc thú cưng."
-      }
-    ],
-    "impact": "Cung cấp mô hình kết hợp giữa nội dung giải trí (meme) và quảng cáo trả phí để giảm thiểu sự kháng cự của người dùng đối với quảng cáo (ad fatigue).",
-    "ifIgnored": "Bỏ lỡ cơ hội áp dụng phương pháp lồng ghép thương hiệu vào các xu hướng văn hóa có sẵn, dẫn đến chi phí quảng cáo cao hơn do nội dung thiếu tính hấp dẫn tự nhiên.",
-    "actionChecklist": [
-      "Rà soát các xu hướng meme hiện tại phù hợp với hình ảnh thương hiệu.",
-      "Thử nghiệm định dạng video 30 giây với nội dung giải trí thay vì quảng cáo trực diện.",
-      "Đánh giá lại hiệu quả chi tiêu trên từng nền tảng để tối ưu hóa ROI.",
-      "Thiết lập quan hệ đối tác với các nhà sáng tạo nội dung có tệp khán giả phù hợp."
-    ],
-    "deadline": "Tháng 2/2027",
-    "id": "real-2026-11-16-chien-luoc-noi-dung-559664",
-    "publishedAt": "16/11/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/meow-mix-reimagines-iconic-cat-memes-for-multichannel-campaign/874724/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/AAQQVhyTYPQGgjVNFMKy9w2-ZAc709Y8LEzA6YMvxsc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NTV82LmpwZw==.webp",
       "credit": "Ảnh: Marketing Dive"
     }
   },
