@@ -1,5 +1,194 @@
 [
   {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Mô hình phễu từ khóa mất tác dụng trước công nghệ tìm kiếm AI",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "SEO AI",
+      "Google Search",
+      "Ý định tìm kiếm",
+      "Chiến lược nội dung"
+    ],
+    "summary": "Mô hình phân loại từ khóa theo từng tầng phễu không còn phù hợp khi các công cụ tìm kiếm AI tích hợp toàn bộ hành trình cân nhắc vào một câu hỏi. Thay vì nhấp vào website, người dùng ngày càng hoàn tất quá trình đánh giá ngay trên giao diện tóm tắt thông tin của AI.",
+    "keyNumbers": [
+      {
+        "value": "3 lần",
+        "label": "độ dài trung bình truy vấn AI Mode so với tìm kiếm truyền thống"
+      },
+      {
+        "value": "8%",
+        "label": "tỷ lệ nhấp vào web khi có tóm tắt AI, so với 15% khi không có"
+      },
+      {
+        "value": "1%",
+        "label": "lượt nhấp vào các liên kết trích dẫn bên trong phần tóm tắt AI"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Sự sụp đổ của giả định gắn từ khóa với tầng phễu",
+        "body": "Các công cụ SEO phổ biến hiện nay phân chia truy vấn thành 4 nhóm gồm thông tin, điều hướng, thương mại và giao dịch dựa trên tài liệu nghiên cứu từ năm 2002. Tuy nhiên, các khung phân loại này chưa từng được thiết kế để chỉ ra khách hàng đang đứng ở giai đoạn nào trong phễu mua hàng. Một cuộc điều tra năm 2024 vào endpoint của Google cũng cho thấy hệ thống nội bộ chia tới 8 loại truy vấn khác nhau. Việc gắn nhãn tầng phễu cho từ khóa là do người làm tiếp thị tự suy diễn để tiện làm báo cáo, nhưng lại mang đến định hướng nội dung sai lệch khi lập kế hoạch xuất bản."
+      },
+      {
+        "heading": "Truy vấn phức hợp xóa bỏ ranh giới từng giai đoạn",
+        "body": "Với các giao diện tìm kiếm mới, người dùng không còn tìm kiếm theo từng từ khóa ngắn rời rạc. Dữ liệu từ Google cho thấy độ dài trung bình của một lượt tìm kiếm qua AI Mode dài gấp 3 lần so với truy vấn truyền thống. Một câu lệnh duy nhất hiện nay có thể gộp chung câu hỏi danh mục, kiểm tra tính tương thích, yêu cầu kỹ thuật và cả giới hạn ngân sách. Điều này khiến việc cố gắng gán một truy vấn vào một tầng phễu cố định trở nên bất khả thi."
+      },
+      {
+        "heading": "Cơ chế truy xuất fan-out và hiện tượng không nhấp chuột",
+        "body": "Tính năng AI Overviews sử dụng kỹ thuật query fan-out để tự động mở rộng một chủ đề thành nhiều truy vấn phụ và quét dữ liệu từ nhiều nguồn khác nhau. Hệ thống AI chỉ quan tâm việc trang web có dữ liệu trả lời câu hỏi hay không, thay vì kiểm tra bài viết đó thuộc tầng phễu nào. Nghiên cứu từ Pew Research Center chỉ ra người dùng thấy tóm tắt AI chỉ nhấp vào kết quả truyền thống ở mức 8% số phiên, thấp hơn hẳn mức 15% khi không có AI. Tỷ lệ nhấp thẳng vào các liên kết nằm trong phần tóm tắt của AI thậm chí chỉ đạt 1%."
+      },
+      {
+        "heading": "Hệ quả tiêu cực từ cách viết bài chia theo phễu",
+        "body": "Lối viết bài theo phễu khiến các nội dung đầu phễu thường bị lược bỏ giá cả và chi tiết kỹ thuật vì người viết sợ tạo cảm giác thúc ép bán hàng. Ngược lại, nội dung cuối phễu lại tràn ngập các khẩu hiệu quảng cáo mang tính thuyết phục một chiều, thiếu dữ liệu khách quan để hệ thống AI xác minh. Khi website né tránh các câu hỏi so sánh thực tế, AI sẽ tự động lấy dữ liệu từ các bên thứ ba để bù đắp. Báo cáo của Pew ghi nhận Wikipedia, YouTube và Reddit là những nguồn được trích dẫn nhiều nhất trong cả phần tóm tắt AI lẫn kết quả thông thường."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing sẽ đối mặt với tình trạng lưu lượng truy cập tự nhiên sụt giảm nghiêm trọng khi hành vi zero-click gia tăng. Các báo cáo phân bổ nguồn truy cập trong GA4 sẽ mất tính chính xác vì khách hàng đã hoàn tất việc cân nhắc trước khi thực hiện lần nhấp chuột đầu tiên.",
+    "ifIgnored": "Doanh nghiệp sẽ tiếp tục lãng phí ngân sách sản xuất các bài viết chung chung bị AI bỏ qua, đồng thời mất hoàn toàn quyền kiểm soát thông điệp thương hiệu khi AI tự lấy thông tin từ đối thủ và diễn đàn.",
+    "actionChecklist": [
+      "Xóa bỏ cột phân loại tầng phễu trong kế hoạch nội dung và thay bằng danh sách các câu hỏi phục vụ quyết định mua hàng.",
+      "Bổ sung thông số kỹ thuật, khung giá thực tế và điều kiện áp dụng vào các bài viết dạng thông tin.",
+      "Viết lại các bài so sánh sản phẩm theo hướng khách quan, nêu rõ nhược điểm để hệ thống AI dễ trích xuất dữ liệu đối chiếu.",
+      "Xây dựng sự hiện diện và theo dõi đánh giá thương hiệu trên các kênh bên thứ ba như YouTube và các cộng đồng thảo luận."
+    ],
+    "id": "real-2026-12-04-mo-hinh-pheu-tu-f2a614",
+    "publishedAt": "04/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/tangled-lines-featured-596720-1600x840-1.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google Search Console mở báo cáo Generative AI: Cách đo lường và tối ưu traffic từ AI Search",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Search Console",
+      "AI Overviews",
+      "Tỷ lệ nhấp CTR",
+      "SEO AI"
+    ],
+    "summary": "Google Search Console đã chính thức hiển thị dữ liệu lượt nhấp và CTR riêng cho các tính năng AI Overviews và AI Mode trong mục Hiệu suất tìm kiếm. Dữ liệu thực tế cho thấy lưu lượng truy cập từ AI đang tăng trưởng nhanh, đặc biệt là trên thiết bị di động với tỷ lệ nhấp vượt trội so với tìm kiếm web truyền thống.",
+    "keyNumbers": [
+      {
+        "value": "19,8%",
+        "label": "tỷ trọng nhấp từ AI Search trong tháng 11/2026"
+      },
+      {
+        "value": "2,7x",
+        "label": "CTR AI trên di động cao hơn tìm kiếm web"
+      },
+      {
+        "value": "5,4x",
+        "label": "chênh lệch CTR giữa hướng dẫn thực hành và định nghĩa chung"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Dữ liệu riêng cho AI Overviews xuất hiện trong Google Search Console",
+        "body": "Google hiện cho phép nhà quản trị theo dõi chi tiết số lượt hiển thị, số lượt nhấp và CTR từ các tính năng Generative AI trực tiếp trong báo cáo Hiệu suất tìm kiếm. Dữ liệu trong báo cáo này được ghi nhận từ tháng 5/2026 với thời gian lưu trữ tối đa 16 tháng. Đây là công cụ đo lường quan trọng giúp doanh nghiệp tách biệt hiệu quả giữa các liên kết web 10 dòng truyền thống và các câu trả lời tổng hợp bằng AI."
+      },
+      {
+        "heading": "Lưu lượng tìm kiếm từ tính năng AI tăng trưởng mạnh",
+        "body": "Số liệu phân tích thực tế cho thấy tỷ trọng lượt nhấp từ tính năng Generative AI đã tăng từ 7,8% trong tháng 6/2026 lên 19,8% tổng lượt nhấp tìm kiếm vào tháng 11/2026. Đáng chú ý, tỷ lệ CTR trung bình từ Generative AI trong 3 tháng gần nhất đạt 0,89%, vượt mức 0,68% của tìm kiếm web thông thường. Điều này chứng minh người dùng không chỉ đọc câu trả lời tóm tắt mà vẫn chủ động nhấp vào nguồn trích dẫn khi nội dung đáp ứng đúng nhu cầu."
+      },
+      {
+        "heading": "Thiết bị di động là tâm điểm của tương tác AI Search",
+        "body": "Trên thiết bị di động, CTR từ Generative AI đạt mức 1,60%, cao gấp 2,7 lần so với tỷ lệ 0,59% của tìm kiếm web di động thông thường. Đồng thời, có tới 21,9% tổng số lượt nhấp từ di động hiện đến trực tiếp từ các tính năng AI của Google. Giao diện màn hình nhỏ gọn của smartphone khiến phần tóm tắt AI chiếm trọn khung hình đầu tiên, thúc đẩy người dùng tương tác ngay với các đường dẫn đính kèm."
+      },
+      {
+        "heading": "Định nghĩa chung bị tóm tắt, hướng dẫn chuyên sâu nhận lượt nhấp",
+        "body": "Nội dung mang tính giải thích khái niệm đơn thuần ghi nhận tới 16.437 lượt hiển thị nhưng CTR chỉ đạt 0,5% do AI đã tự động tổng hợp đầy đủ câu trả lời. Ngược lại, bài hướng dẫn triển khai thực tế ghi nhận CTR đạt 2,7%, cao gấp 5,4 lần so với bài định nghĩa. Các trang có CTR cao nhất luôn là các bài phân tích dữ liệu gốc độc quyền với CTR 5,2% mang về 92 lượt nhấp, hoặc bài thể hiện quan điểm chuyên gia sâu sắc đạt CTR 6,5%."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing không thể tiếp tục đánh giá hiệu quả SEO bằng bảng xếp hạng từ khóa truyền thống hay chỉ số CTR tổng hợp. Việc hiểu rõ trang nào đang đóng vai trò làm dữ liệu nền tảng cho AI và trang nào thực sự kéo được traffic sẽ giúp định hình lại ngân sách sản xuất nội dung, tránh lãng phí tiền bạc vào các bài viết định nghĩa chung chung vốn bị AI thâu tóm hoàn toàn.",
+    "ifIgnored": "Doanh nghiệp sẽ tiếp tục đổ tiền sản xuất nội dung dạng định nghĩa hoặc tin tức bề nổi mà không tạo ra traffic thực tế vì AI Overviews đã hiển thị hết câu trả lời trên trang kết quả. Bạn cũng sẽ bỏ lỡ cơ hội tối ưu hóa kênh di động, nơi gần một phần tư lượt nhấp đang dịch chuyển hoàn toàn sang các khối câu trả lời AI.",
+    "actionChecklist": [
+      "Truy cập Google Search Console và xuất tệp báo cáo trong mục Performance > Search results > Generative AI để đánh giá tỷ trọng nhấp từ AI.",
+      "So sánh chỉ số CTR giữa tab Devices của Generative AI và Web Search để đo lường mức độ tương tác trên thiết bị di động.",
+      "Lọc các trang có trên 200 lượt hiển thị trong báo cáo AI để xác định những bài viết có CTR dưới 0,5% và trên 2,0%.",
+      "Chuyển dịch ngân sách viết bài từ dạng giải thích định nghĩa sang các nghiên cứu dữ liệu gốc, cẩm nang thực hành và bài phân tích của chuyên gia."
+    ],
+    "id": "real-2026-12-04-google-search-console-mo-b60e4e",
+    "publishedAt": "04/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/click-report-288.jpeg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "TikTok Shop & Ads",
+    "platformIcon": "Video",
+    "title": "Paid media kết hợp creator bùng nổ khi vòng đời video giảm xuống 4 ngày",
+    "isHot": false,
+    "illustration": "creative-fatigue",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Creator Ads",
+      "Creative Fatigue",
+      "Tối ưu ngân sách",
+      "TikTok Marketing"
+    ],
+    "summary": "Chi tiêu cho quảng cáo trả phí thông qua nội dung của nhà sáng tạo dự kiến đạt $52B vào năm 2026, chiếm 44% tổng ngân sách creator. Tuy nhiên, sự bùng nổ của AI và nội dung số đang rút ngắn vòng đời hiệu quả của video trên mạng xã hội xuống vỏn vẹn 4 ngày.",
+    "keyNumbers": [
+      {
+        "value": "$52B",
+        "label": "Dự báo chi cho paid media qua creator năm 2026"
+      },
+      {
+        "value": "4 ngày",
+        "label": "Vòng đời video trước khi chạm mức lợi nhuận âm"
+      },
+      {
+        "value": "44%",
+        "label": "Tỷ trọng paid media trong ngân sách creator"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Paid media trở thành trụ cột chính trong chiến lược hợp tác với creator",
+        "body": "Chi tiêu cho paid media từ nội dung nhà sáng tạo dự kiến chạm mốc $52B vào năm 2026 và chiếm 44% tổng ngân sách chi cho creator, vượt qua các hình thức bài đăng tài trợ hay đại sứ thương hiệu truyền thống. Quy mô nền kinh tế sáng tạo được dự báo đạt $116B trong năm nay và chạm mức $178B vào năm 2030 với tốc độ tăng trưởng gấp đôi toàn thị trường quảng cáo. Nhiều doanh nghiệp lớn đang dịch chuyển ngân sách khỏi các kênh truyền thống để dồn vào kênh này. Dữ liệu từ Comscore cho thấy các thương hiệu sẽ phải chi tới $61.6B cho truyền hình tuyến tính để đạt được mức độ tiếp cận tương đương $11.6B chi cho nội dung sáng tạo trong năm nay."
+      },
+      {
+        "heading": "Dùng nhà sáng tạo làm studio sản xuất nội dung thay thế agency",
+        "body": "Phân khúc tăng trưởng nhanh nhất trong hạ tầng nhà sáng tạo hiện nay là chi tiêu dựa trên tài nguyên nội dung, hiện chiếm 12% tổng ngân sách influencer. Thay vì thuê các đơn vị sản xuất truyền thống tốn kém, các thương hiệu trực tiếp trả tiền cho creator để họ đóng vai trò như một xưởng sản xuất nội dung quảng cáo linh hoạt. Tập đoàn Unilever đã mở rộng mạng lưới từ 20.000 lên tới 500.000 creator trên toàn cầu để phục vụ chiến lược ưu tiên mạng xã hội. Nhờ tận dụng xu hướng trên TikTok và đổi mới sản phẩm, nhãn hàng Vaseline của tập đoàn này đã ghi nhận mức tăng trưởng sản lượng 13%."
+      },
+      {
+        "heading": "Áp lực suy kiệt nội dung khi vòng đời video co hẹp chỉ còn 4 ngày",
+        "body": "Unilever đã tận dụng trí tuệ nhân tạo để tăng lượng nội dung sản xuất lên 12 lần so với năm 2024 nhằm bắt kịp thị trường. Tuy nhiên, AI và lượng nội dung ồ ạt xuất hiện cũng khiến vòng đời của một video quảng cáo bị rút ngắn nghiêm trọng xuống chỉ còn 4 ngày. Sau mốc thời gian này, nội dung trên các nền tảng mạng xã hội như Instagram và TikTok sẽ rơi vào vùng tỷ suất sinh lời âm. Tình trạng bội thực nội dung quảng cáo cũng gia tăng khi hơn 50% creator sở hữu từ 500.000 người theo dõi phản ánh sự lệch pha rõ rệt giữa yêu cầu áp đặt từ nhãn hàng và kỳ vọng của tệp khán giả."
+      },
+      {
+        "heading": "Nhóm tiêu dùng trẻ chi phối thị trường và sức hút từ creator vừa và nhỏ",
+        "body": "Báo cáo từ Deloitte chỉ ra Gen Z và Millennials lần đầu tiên chiếm tới 50% tổng mức chi tiêu trong mùa mua sắm cuối năm. Đối với nhóm khách hàng từ 18-34 tuổi, thời lượng xem nội dung sáng tạo trên mạng xã hội hiện cao gấp 3 lần so với truyền hình. Để tối ưu tương tác, nhiều thương hiệu chuyển hướng sang hợp tác với các creator quy mô nhỏ và vừa vì nhóm này mang lại tỷ lệ tương tác vượt trội so với các tài khoản triệu lượt theo dõi. Đồng thời, các tập đoàn bán lẻ lớn như Gap Inc. và Starbucks đang tích cực tuyển dụng chính nhân viên nội bộ làm đại sứ truyền thông xã hội để tạo sự tin cậy."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing không thể tiếp tục vận hành chiến dịch influencer theo lối booking trả phí bài đăng đơn thuần rồi phó mặc cho thuật toán phân phối tự nhiên. Doanh nghiệp buộc phải tích hợp creator vào phễu Paid Ads (Spark Ads, Branded Content Ads) với tần suất thay creative liên tục mỗi tuần để tránh tình trạng đốt ngân sách vào các video đã bão hòa sau 4 ngày.",
+    "ifIgnored": "Nếu giữ chu kỳ sản xuất quảng cáo hàng tháng theo kiểu cũ, chi phí CPM và CPA sẽ tăng vọt do hiện tượng mỏi mệt quảng cáo. Doanh nghiệp sẽ lãng phí phần lớn ngân sách vào các nội dung rơi vào vùng sinh lời âm mà không kịp thời phát hiện.",
+    "actionChecklist": [
+      "Thiết lập cơ chế whitelisting và cấp quyền chạy ads trực tiếp trên tài khoản của creator thay vì chỉ nhận bài đăng tự nhiên",
+      "Xây dựng quy trình thẩm định creative hàng tuần để kịp thời tắt hoặc thay mới các video sau 4 ngày chạy phân phối",
+      "Cơ cấu lại ngân sách sản xuất bằng cách ký hợp đồng gói nội dung thô (raw footage) với micro-creator làm tài nguyên dựng ad",
+      "Khởi động chương trình đại sứ nội bộ tận dụng nhân viên bán hàng và vận hành để sản xuất video chân thực với chi phí thấp"
+    ],
+    "id": "real-2026-12-04-paid-media-ket-hop-836875",
+    "publishedAt": "04/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/ozRy1C9SqmFRBEKdGEOZIR1QY0q3ua5Z4LpLqgFWcUk/g:nowe:0:13/c:1024:578/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "AI Agent làm đứt gãy dữ liệu hành trình khách hàng khiến việc đo lường quảng cáo gặp khó khăn",
@@ -181,134 +370,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-core-update-530.webp",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "boQua": false,
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Cách xác định ngân sách chạy từ khóa thương hiệu trên Google Ads dựa trên dữ liệu thực tế",
-    "isHot": false,
-    "illustration": "keyword-exclusion",
-    "readTime": "5 phút đọc",
-    "tags": [
-      "Google Ads",
-      "Brand Bidding",
-      "Incrementality Test",
-      "ROAS"
-    ],
-    "summary": "Chiến dịch từ khóa thương hiệu thường báo cáo ROAS rất cao nhưng thực tế có thể thổi phồng hiệu quả do tính trùng lặp với lượt tìm kiếm tự nhiên. Google đã cập nhật hướng dẫn Conversion Lift giúp nhà quảng cáo dễ dàng đo lường mức độ gia tăng doanh số thực tế từ quảng cáo thương hiệu.",
-    "keyNumbers": [
-      {
-        "value": "0,09",
-        "label": "Hệ số gia tăng khi ít đối thủ"
-      },
-      {
-        "value": "0,37",
-        "label": "Hệ số gia tăng khi cạnh tranh cao"
-      },
-      {
-        "value": "82%",
-        "label": "Thương hiệu cạnh tranh cao đo được hiệu quả"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Sự thay đổi trong việc đo lường quảng cáo thương hiệu",
-        "body": "Tranh cãi về việc có nên mua từ khóa thương hiệu trên Google Ads hay không đã kéo dài nhiều năm. Trước đây, nhà quảng cáo khó chứng minh liệu doanh số từ quảng cáo thương hiệu có diễn ra tự nhiên hay không nếu không có công cụ đo lường phù hợp. Vào tháng 10 năm 2026, Google đã viết lại hướng dẫn thiết lập Conversion Lift cho Search và Performance Max. Thay đổi này mở ra khả năng thử nghiệm cho các nhà quảng cáo đủ điều kiện mà không cần qua đại diện Google."
-      },
-      {
-        "heading": "Bản chất thực sự của số liệu báo cáo thương hiệu",
-        "body": "Người dùng gõ tên thương hiệu trên Google thường đã có ý định mua hàng từ trước và quảng cáo chỉ đóng vai trò chốt đơn ở bước cuối cùng. Báo cáo của Google Ads ghi nhận lượt chuyển đổi mà chiến dịch được gán nhãn nhưng không cho biết bao nhiêu phần trăm trong số đó đến từ kết quả tự nhiên. Smart Bidding dựa trên các lượt chuyển đổi được gán này để tự động điều chỉnh giá thầu. Do đó, ngân sách có thể bị phân bổ cho cả những khách hàng vốn đã tìm thấy website của bạn."
-      },
-      {
-        "heading": "Dữ liệu thực tế từ thử nghiệm gia tăng",
-        "body": "Haus đã phân tích các thử nghiệm gia tăng trên các chiến dịch từ khóa thương hiệu của Google và công bố kết quả vào tháng 9 năm 2025. Đối với các thương hiệu ít bị cạnh tranh tên tuổi, hệ số gia tăng trung bình là 0,09, nghĩa là cứ 100 chuyển đổi báo cáo thì có khoảng 9 chuyển đổi do quảng cáo tạo ra. Các thương hiệu đối mặt với cạnh tranh lớn ghi nhận hệ số là 0,37. Phân tích cũng chỉ ra 82% thương hiệu cạnh tranh cao đo lường được mức tăng trưởng đáng kể, so với mức 35% của nhóm ít cạnh tranh."
-      },
-      {
-        "heading": "Rủi ro từ báo cáo ROAS tổng hợp",
-        "body": "Chiến dịch thương hiệu thường mang lại ROAS cao nhất trong tài khoản quảng cáo. Khi gộp chung vào báo cáo cấp tài khoản, chúng làm mờ đi hiệu suất tổng thể và che giấu các chiến dịch tìm kiếm phi thương hiệu vốn đang vất vả tìm kiếm khách hàng mới. Điều này dễ khiến nhà quản lý tiếp tục bơm tiền sai chỗ cho từ khóa thương hiệu. Giải pháp là yêu cầu tách riêng báo cáo hiệu suất giữa từ khóa thương hiệu và từ khóa phi thương hiệu."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần tách bạch báo cáo ROAS của từ khóa thương hiệu và phi thương hiệu để tránh đánh giá sai hiệu quả ngân sách, đồng thời tận dụng tính năng Conversion Lift mới để đo lường chính xác lượng chuyển đổi thực sự do quảng cáo mang lại.",
-    "ifIgnored": "Tiếp tục lãng phí ngân sách vào những lượt chuyển đổi vốn dĩ đã có sẵn từ kênh tự nhiên, đồng thời bóp nghẹt ngân sách dành cho các chiến dịch tìm kiếm khách hàng mới.",
-    "actionChecklist": [
-      "Yêu cầu đội ngũ tách dòng báo cáo hiệu suất giữa từ khóa thương hiệu và phi thương hiệu.",
-      "Thiết lập thử nghiệm Conversion Lift cho các chiến dịch Search và Performance Max.",
-      "Đánh giá mức độ cạnh tranh tên thương hiệu trên trang kết quả tìm kiếm.",
-      "Điều chỉnh lại tỷ trọng ngân sách dựa trên hệ số gia tăng doanh số thực tế."
-    ],
-    "deadline": "Tháng 10 năm 2026",
-    "id": "real-2026-12-02-cach-xac-dinh-ngan-1bd1ce",
-    "publishedAt": "02/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/how-much-should-you-spend-defending-your-brand-in-google-ads/595868/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ads-spend-126.png",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Điều chỉnh ngân sách PPC sau Cyber Monday và chuẩn bị cho hai đợt tăng tốc cuối năm",
-    "isHot": false,
-    "illustration": "ai-budget",
-    "readTime": "5 phút đọc",
-    "tags": [
-      "Google Ads",
-      "PPC",
-      "Thương mại điện tử",
-      "ROAS"
-    ],
-    "summary": "Tốc độ mua sắm thường chậm lại sau tuần lễ giảm giá lớn, đòi hỏi nhà quảng cáo phải giảm nhẹ ngân sách tạm thời. Tuy nhiên, doanh số thực tế có thể bị ảnh hưởng bởi lạm phát thay vì chỉ số ROAS hiển thị trên trang tổng quan. Doanh nghiệp cần giữ lại nguồn lực để đón đầu thời điểm chốt hạn giao hàng và tuần mua sắm trực tiếp tại cửa hàng.",
-    "keyNumbers": [
-      {
-        "value": "5,8%",
-        "label": "Tăng trưởng bán lẻ Black Friday (Mastercard)"
-      },
-      {
-        "value": "13,4%",
-        "label": "Tăng trưởng thương mại điện tử"
-      },
-      {
-        "value": "13,1 tỷ USD",
-        "label": "Doanh thu online Black Friday (Adobe)"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Đánh giá lại dữ liệu và xu hướng thị trường",
-        "body": "Dữ liệu từ Mastercard SpendingPulse và Adobe Analytics cho thấy người tiêu dùng vẫn chi tiêu mạnh tay trong dịp Black Friday nhưng nhịp độ sẽ chậm lại sau Cyber Monday. Mức tăng trưởng năm nay có sự đóng góp lớn từ việc giá cả tăng cao thay vì chỉ số lượng hàng hóa bán ra thực tế tăng tương ứng. Do đó, nhà quản lý quảng cáo cần cẩn trọng khi đánh giá hiệu suất qua các con số doanh thu danh nghĩa."
-      },
-      {
-        "heading": "Hiểu đúng về chỉ số ROAS và lạm phát",
-        "body": "Các chiến lược đặt giá thầu như Target ROAS và Maximize conversion value đều dựa trên giá trị chuyển đổi. Khi giá cả tăng, giá trị đơn hàng trung bình tăng theo, kéo theo doanh thu do Google Ads báo cáo cũng cao hơn cho mỗi lượt nhấp. ROAS của bạn có thể trông rất khả quan trong tháng 12 này mà không cần bán thêm được một sản phẩm nào."
-      },
-      {
-        "heading": "Lộ trình chi tiêu trong tháng 12",
-        "body": "Ngay sau tuần lễ mua sắm lớn, các chương trình giảm giá sẽ thu hẹp lại và tỷ lệ chuyển đổi có xu hướng giảm theo. Đây là thời điểm hợp lý để cắt giảm các ngân sách hàng ngày vốn đã được đẩy lên cao từ tuần lễ Cyber Week. Sau đó, ngân sách cần được dồn trở lại cho hai đợt tăng tốc quan trọng trước kỳ nghỉ Giáng sinh."
-      },
-      {
-        "heading": "Hai thời điểm tăng tốc tiếp theo",
-        "body": "Đợt tăng tốc đầu tiên diễn ra vào giai đoạn trước thời hạn cắt giảm vận chuyển hàng hóa của các đơn vị chuyển phát. Đợt tăng tốc thứ hai tập trung vào các cửa hàng vật lý, nơi người tiêu dùng thường có xu hướng mua sắm dồn dập vào phút chót. Giá trị giao dịch trung bình trong các danh mục quà tặng cao cấp thường tăng từ ngày 15 tháng 12 và đạt đỉnh vào đêm Giáng sinh."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing tránh lãng phí ngân sách PPC trong giai đoạn chuyển tiếp sau Cyber Monday và phân bổ lại nguồn lực chính xác vào các mốc thời điểm khách hàng thực sự tăng tốc mua sắm trước Giáng sinh.",
-    "ifIgnored": "Tiếp tục duy trì ngân sách cao trong giai đoạn nhu cầu hạ nhiệt sau Cyber Monday và hiểu nhầm các tín hiệu ROAS ảo do lạm phát giá trị đơn hàng, dẫn đến cạn kiệt ngân sách trước các đợt mua sắm cao điểm cuối mùa.",
-    "actionChecklist": [
-      "Giảm tạm thời ngân sách PPC hàng ngày trong tuần đầu tiên của tháng 12 khi các chương trình giảm giá hạ nhiệt.",
-      "Kiểm tra lại dữ liệu ROAS để phân tách rõ ràng giữa lượng đơn hàng thực tế và ảnh hưởng từ việc tăng giá trị trung bình đơn hàng.",
-      "Lên kế hoạch tăng ngân sách cho đợt cao điểm trước thời hạn chốt vận chuyển hàng hóa.",
-      "Dành nguồn lực cho chiến dịch nhắm mục tiêu vào khách mua sắm trực tiếp tại cửa hàng trong tuần lễ sát Giáng sinh."
-    ],
-    "id": "real-2026-12-02-dieu-chinh-ngan-sach-3594d9",
-    "publishedAt": "02/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/marketing-growth-featured-599419-1600x840-1.webp",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -551,73 +612,6 @@
     "source": "Marketing Dive",
     "image": {
       "url": "https://imgproxy.divecdn.com/OsipEDvXo_v0JqcXNOy4qKlVR3fQEapGl6IvEeR_qKI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNjE4MzQyMTUwLmpwZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Video",
-    "title": "Xu hướng quảng cáo mùa lễ hội bắt đầu sớm hơn và gia tăng tần suất hiển thị trên truyền hình",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Quảng cáo mùa lễ hội",
-      "Nghiên cứu Nielsen",
-      "Chiến lược video",
-      "Hành vi người tiêu dùng"
-    ],
-    "summary": "Dữ liệu mới từ Nielsen cho thấy các chiến dịch quảng cáo mùa lễ hội đang dịch chuyển thời điểm khởi động sớm hơn vào tháng 9 và tháng 10. Ngành bán lẻ tiếp tục thống trị với phần lớn thị phần quảng cáo trên cả truyền hình tuyến tính và nền tảng phát trực tuyến.",
-    "keyNumbers": [
-      {
-        "value": "6 lần",
-        "label": "lượng ad tháng 9 so với 2021"
-      },
-      {
-        "value": "63,7%",
-        "label": "thị phần ad bán lẻ tháng 10"
-      },
-      {
-        "value": "3,2 lần",
-        "label": "mức tăng doanh số mỹ phẩm"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Thời điểm khởi động chiến dịch dịch chuyển sớm",
-        "body": "Các hoạt động quảng cáo phục vụ mùa lễ hội đang diễn ra sớm hơn trên lịch trình khi các thương hiệu cố gắng tối ưu hóa giai đoạn quý 4. Số lượng quảng cáo chạy trong tháng 9 đã tăng gấp sáu lần so với cùng kỳ năm 2021 và ghi nhận mức tăng 11% so với tháng 9 năm 2025. Riêng trong tháng 9, các nội dung sáng tạo mùa lễ hội chiếm 1% tổng số quảng cáo trên truyền hình tuyến tính."
-      },
-      {
-        "heading": "Sự thống trị của ngành bán lẻ",
-        "body": "Ngành bán lẻ tiếp tục dẫn đầu trên cả truyền hình phát trực tuyến lẫn truyền hình tuyến tính, vượt trước các xu hướng lịch sử trong tháng 10. Danh mục này chiếm trung bình 45% chi tiêu quảng cáo truyền hình tuyến tính trong năm năm qua và duy trì tỷ trọng lớn trong môi trường phát trực tuyến. Tính riêng tháng 10, có tới 63,7% quảng cáo lễ hội đến từ các nhà bán lẻ."
-      },
-      {
-        "heading": "Thông điệp khuyến mại và áp lực lạm phát",
-        "body": "Thông điệp khuyến mại đóng vai trò chủ đạo khi hơn một phần ba số quảng cáo bán lẻ được Nielsen đánh giá trong năm năm qua có đề cập đến các sự kiện ưu đãi Black Friday hoặc Cyber Monday. Các nhà bán lẻ hiện chịu áp lực phải tiếp cận nhóm khách hàng thận trọng trong bối cảnh lạm phát kéo dài. Nhiều chiến dịch đã chuyển hướng tập trung vào việc tặng quà mang tính cá nhân hóa và chu đáo thay vì chỉ dựa vào giá rẻ."
-      },
-      {
-        "heading": "Hiệu quả doanh số theo từng ngành hàng",
-        "body": "Các nghiên cứu chuẩn mực về truyền hình kết nối cho thấy các chiến lược lễ hội hiệu quả có thể thúc đẩy mạnh mẽ hiệu suất kinh doanh. Các thương hiệu mỹ phẩm ghi nhận mức tăng doanh số gấp 3,2 lần so với các chiến dịch không phải dịp lễ hội. Trong khi đó, các cửa hàng bách hóa đạt mức tăng doanh số gấp 2,4 lần theo ghi nhận từ đơn vị đo lường."
-      },
-      {
-        "heading": "Sự thay đổi chi tiêu ở các danh mục khác",
-        "body": "Bên ngoài ngành bán lẻ, xu hướng chi tiêu theo danh mục có sự dao động rõ rệt hơn theo thời gian. Ngành ô tô đã giảm tỷ trọng từ 16% chi tiêu quảng cáo truyền hình tuyến tính cho lễ hội vào năm 2023 xuống chỉ còn 7,7% vào năm 2025 do chuyển dịch sang nền tảng phát trực tuyến. Quảng cáo thực phẩm và đồ uống cũng sụt giảm giữa năm 2024 và năm 2025 khi các thương hiệu lớn thắt chặt ngân sách."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần nhận thức rõ việc người tiêu dùng và các đối thủ đang đẩy mạnh các chiến dịch mua sắm và truyền thông từ rất sớm, đòi hỏi kế hoạch ngân sách và nội dung quý 4 phải được chuẩn bị từ tháng 9 thay vì chờ đến sát dịp lễ.",
-    "ifIgnored": "Nếu bỏ qua xu hướng khởi động sớm, thương hiệu sẽ bỏ lỡ giai đoạn tiếp cận nhóm khách hàng bắt đầu lên kế hoạch mua sắm từ sớm và đánh mất thị phần vào tay các đối thủ cạnh tranh đã triển khai từ tháng 9.",
-    "actionChecklist": [
-      "Đẩy sớm thời điểm ra mắt các thông điệp và chiến dịch ưu đãi mùa lễ hội bắt đầu từ tháng 9.",
-      "Phân bổ lại ngân sách hợp lý giữa truyền hình tuyến tính và các nền tảng phát trực tuyến.",
-      "Tích hợp các thông điệp quà tặng cá nhân hóa để thu hút nhóm người tiêu dùng thận trọng vì lạm phát.",
-      "Đo lường kỹ lưỡng tỷ lệ tăng trưởng doanh số thực tế để điều chỉnh tần suất hiển thị của quảng cáo."
-    ],
-    "id": "real-2026-11-17-xu-huong-quang-cao-0f4464",
-    "publishedAt": "17/11/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/holiday-tv-ads-from-retailers-arrive-earlier-more-frequently-in-2026/874883/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/VpdLS_rE1Vw4EopTwqgJ3meBSjYrPYCkf1ZFxRXBX3w/g:nowe:0:142/c:2121:1198/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDg2NjY2ODQyLmpwZw==.webp",
       "credit": "Ảnh: Marketing Dive"
     }
   },
