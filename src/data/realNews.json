@@ -2,6 +2,69 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Tỷ lệ CTR của Google AI vượt tìm kiếm thường trên các trang nội dung, ngoại trừ trang chủ",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google SEO",
+      "AI Overviews",
+      "CTR Tìm Kiếm",
+      "Search Console"
+    ],
+    "summary": "Phân tích từ 143 website của Siege Media cho thấy tỷ lệ nhấp (CTR) của Google AI Overviews thấp hơn tìm kiếm thông thường khi tính chung toàn trang, nhưng lại cao hơn ở các trang nội dung cụ thể. Trang chủ là yếu tố chính kéo giảm CTR tổng thể do bị mất lưu lượng tìm kiếm từ khóa thương hiệu.",
+    "keyNumbers": [
+      {
+        "value": "1,07% so với 1,46%",
+        "label": "CTR trung vị của AI Overviews so với tìm kiếm thường"
+      },
+      {
+        "value": "1,4 lần",
+        "label": "Tỷ lệ CTR AI vượt tìm kiếm thường ở bài blog và hướng dẫn"
+      },
+      {
+        "value": "-14%",
+        "label": "Mức giảm trung vị của lượt nhấp tìm kiếm thông thường"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Bức tranh tổng thể về tỷ lệ nhấp của Google AI",
+        "body": "Dữ liệu khảo sát từ 143 website từ tháng 9 đến tháng 11 cho thấy CTR trung vị của tính năng AI đạt 1,07%, thấp hơn mức 1,46% của tìm kiếm thông thường. Tỷ lệ CTR AI trên toàn trang chỉ bằng 0,83 lần so với CTR không phải AI. Tuy nhiên, có 43% số trang web được phân tích ghi nhận tỷ lệ nhấp vào liên kết AI cao hơn các liên kết tìm kiếm truyền thống. Ngoài ra, lượng nhấp từ AI tăng trung vị 1% trong khi lượt nhấp tìm kiếm thông thường giảm 14% so với giai đoạn mùa hè."
+      },
+      {
+        "heading": "Hiệu suất vượt trội trên các trang bài viết và nội dung",
+        "body": "Khi so sánh trên cùng một loại trang, CTR của liên kết AI chiến thắng tìm kiếm thông thường ở hầu hết phân khúc ngoại trừ trang chủ. Đối với các bài viết blog và bài hướng dẫn, CTR của AI đạt gấp 1,4 lần so với tỷ lệ tìm kiếm thông thường trên chính trang đó. Các trang thực hiện nhiệm vụ như trang điều hướng hay trang danh mục ghi nhận CTR AI thô cao nhất. Dù trang blog và trang so sánh có CTR thô thấp hơn, chúng vẫn đạt hiệu suất CTR AI cao hơn CTR thường."
+      },
+      {
+        "heading": "Trang chủ kéo tụt chỉ số CTR tổng thể của website",
+        "body": "Trang chủ thu hút 10% tổng số lượt hiển thị AI nhưng lại chịu mức sụt giảm hiệu suất nặng nề nhất. Lưu lượng tìm kiếm thông thường vào trang chủ chủ yếu đến từ từ khóa thương hiệu với CTR trung bình lên tới 4,18%. Do tính năng AI làm thay đổi cách hiển thị, CTR AI của trang chủ ngành B2B SaaS chỉ đạt 0,06 lần so với CTR thường. Sự suy giảm nghiêm trọng này tại trang chủ chính là nguyên nhân khiến chỉ số CTR AI tính chung trên toàn website bị kéo xuống thấp."
+      },
+      {
+        "heading": "Sự khác biệt rõ rệt theo từng ngành nghề kinh doanh",
+        "body": "Tỷ lệ CTR của AI dao động quanh mức 1% đối với năm trong số bảy ngành công nghiệp được nghiên cứu. Tại các ngành tài chính, dịch vụ gia đình, bất động sản và thương mại điện tử, CTR AI đạt mức cao hơn CTR tìm kiếm thông thường. Ngược lại, các ngành giáo dục, B2B SaaS và sức khỏe ghi nhận CTR AI thấp hơn thông thường. Điển hình như ngành tài chính có CTR thường chỉ đạt 0,49% nên mức 1% của AI là sự cải thiện lớn, trong khi ngành sức khỏe có CTR thường lên tới 2,61%."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing nếu chỉ nhìn vào báo cáo CTR tổng thể trên Google Search Console sẽ đánh giá sai hiệu quả của AI SEO. Việc bóc tách dữ liệu theo loại trang giúp nhận diện đúng các bài viết nội dung đang tối ưu tốt và điều chỉnh lại kỳ vọng lưu lượng từ khóa thương hiệu trỏ về trang chủ.",
+    "ifIgnored": "Doanh nghiệp có thể vội vã cắt giảm ngân sách SEO nội dung do lầm tưởng AI làm giảm hiệu quả truy cập chung. Đồng thời, việc bỏ qua đà sụt giảm 14% của lượt nhấp tìm kiếm thông thường sẽ khiến thương hiệu bị động trước làn sóng thay đổi hành vi tìm kiếm của người dùng.",
+    "actionChecklist": [
+      "Phân loại dữ liệu Search Console theo đường dẫn URL để so sánh CTR AI và CTR thường trên từng nhóm trang riêng biệt.",
+      "Bóc tách lưu lượng từ khóa thương hiệu trỏ vào trang chủ để đánh giá mức độ ảnh hưởng do AI Overviews gây ra.",
+      "Đẩy mạnh sản xuất nội dung blog và bài viết hướng dẫn vì đây là nhóm trang có CTR AI cao gấp 1,4 lần tìm kiếm thường.",
+      "Theo dõi xu hướng lưu lượng truy cập theo từng tháng thay vì so sánh cùng kỳ năm ngoái do dữ liệu AI Search Console chỉ bắt đầu từ ngày 18/05."
+    ],
+    "id": "real-2026-12-07-ty-le-ctr-cua-ebb8de",
+    "publishedAt": "07/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-ctr-by-page-type.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Google Search Console hiển thị dữ liệu click từ AI và công bố cơ chế chọn nguồn trích dẫn",
     "isHot": false,
     "illustration": "zero-click",
@@ -59,65 +122,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-ai-clicks-featured-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google làm rõ vai trò của dữ liệu có cấu trúc trong AI Mode và AI Overviews",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "SEO kỹ thuật",
-      "AI Search",
-      "Dữ liệu có cấu trúc",
-      "Google Shopping"
-    ],
-    "summary": "Google khẳng định AI Mode không đọc trực tiếp mã JSON-LD thô của website tại thời điểm người dùng truy vấn. Nền tảng sẽ quét và làm sạch dữ liệu có cấu trúc thành các thực thể được lập chỉ mục trước khi AI Overviews sử dụng để trả lời. Doanh nghiệp không cần tạo loại schema riêng biệt cho AI mà cần tập trung chuẩn hóa độ chính xác của dữ liệu hiện có.",
-    "keyNumbers": [
-      {
-        "value": "4",
-        "label": "lý do dữ liệu có cấu trúc vượt trội hơn việc để mô hình LLM tự bóc tách"
-      },
-      {
-        "value": "6",
-        "label": "thuộc tính hội thoại mới trong nguồn cấp dữ liệu Merchant Center hỗ trợ AI"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cơ chế xử lý dữ liệu của AI Mode và AI Overviews",
-        "body": "Nhiều người làm tiếp thị lầm tưởng AI Mode đọc trực tiếp thẻ JSON-LD trên trang ngay khi xuất hiện truy vấn tìm kiếm. Đại diện Google tại sự kiện Search Central Live Zurich đã bác bỏ quan điểm này. Hệ thống sẽ thu thập schema.org, tiến hành lọc và chuẩn hóa dữ liệu thành các thực thể đã lập chỉ mục. Cả kết quả nhiều định dạng truyền thống lẫn câu trả lời của AI Overviews đều truy xuất dữ liệu từ kho thực thể trung gian này."
-      },
-      {
-        "heading": "Lý do dữ liệu có cấu trúc vẫn vượt trội hơn bóc tách tự động",
-        "body": "Google chỉ ra việc dựa hoàn toàn vào mô hình ngôn ngữ lớn để trích xuất văn bản xác suất trên quy mô toàn web là không hiệu quả. Dữ liệu có cấu trúc giúp xác định chính xác giá bán thực tế, đơn vị tiền tệ, thuế và thời hạn kết thúc chương trình khuyến mãi. Thẻ đánh dấu còn cung cấp các định dạng cố định như chuẩn ngày ISO-8601 hay định danh ổn định cho nội dung người dùng tạo. Chi phí xử lý phân tích cú pháp của mã schema gần như bằng không so với chi phí suy luận tốn kém của LLM."
-      },
-      {
-        "heading": "Định hướng tối ưu hóa công cụ tìm kiếm và AI",
-        "body": "Thông điệp từ Google nhấn mạnh làm SEO tốt vẫn là nền tảng để tối ưu hóa công cụ tạo câu trả lời bằng AI. Dữ liệu có cấu trúc chính xác và chất lượng cao phục vụ đồng thời cho cả tìm kiếm cổ điển lẫn AI Mode. Sự khác biệt lớn nhất khi AI Mode xuất hiện là nhu cầu bổ sung thêm nhiều trường thông tin chi tiết hơn để phục vụ các câu hỏi mang tính sắc thái phức tạp. Doanh nghiệp chỉ cần tiếp tục duy trì và mở rộng các loại schema chuẩn mà Google đang hỗ trợ."
-      },
-      {
-        "heading": "Tối ưu hóa dữ liệu sản phẩm và chính sách đổi trả",
-        "body": "Đối với mảng thương mại điện tử, Google khuyến khích tích hợp 6 thuộc tính hội thoại trong bảng cấp dữ liệu Merchant Center để AI hiểu rõ chi tiết sản phẩm. Google cũng lưu ý việc lặp lại chính sách giao hàng và hoàn trả bằng văn bản HTML trên hàng loạt trang gây lãng phí tài nguyên thu thập dữ liệu và làm phình dung lượng trang. Nền tảng sắp hỗ trợ cú pháp cross-page @id, cho phép khai báo chính sách một lần duy nhất tại trang tổ chức và tham chiếu sang các trang sản phẩm."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không cần lãng phí ngân sách thuê ngoài để viết các loại schema riêng cho AI, nhưng buộc phải siết chặt quy chuẩn dữ liệu sản phẩm. Nếu thông tin giá, khuyến mãi và tồn kho trên website bị sai lệch cấu trúc, AI Overviews sẽ trích xuất sai hoặc loại bỏ hoàn toàn sản phẩm của bạn khỏi câu trả lời gợi ý mua hàng.",
-    "ifIgnored": "Doanh nghiệp sẽ mất hoàn toàn cơ hội xuất hiện trong các câu trả lời tổng hợp của AI Mode, đồng thời mã nguồn website bị phình to làm chậm tốc độ thu thập dữ liệu của bot Google.",
-    "actionChecklist": [
-      "Kiểm tra và chuẩn hóa các trường giá bán, thuế, tiền tệ và ngày kết thúc ưu đãi theo chuẩn ISO-8601 trong JSON-LD hiện tại.",
-      "Bổ sung đủ 6 thuộc tính hội thoại mới vào nguồn cấp dữ liệu sản phẩm trên Google Merchant Center.",
-      "Rà soát mã nguồn trang sản phẩm, loại bỏ các đoạn văn bản chính sách hoàn trả trùng lặp gây nặng trang.",
-      "Chuẩn bị cấu trúc dữ liệu chính sách đổi trả tập trung trên trang Organization để sẵn sàng liên kết @id khi Google mở tính năng."
-    ],
-    "id": "real-2026-12-04-google-lam-ro-vai-186df5",
-    "publishedAt": "04/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
