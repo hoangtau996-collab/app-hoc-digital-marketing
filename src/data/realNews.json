@@ -1,5 +1,191 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Thực trạng AI trong mua sắm: Người dùng tham khảo nhiều nhưng tỷ lệ chốt đơn tự động rất thấp",
+    "isHot": false,
+    "illustration": "ai-budget",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Marketing",
+      "Thương mại điện tử",
+      "Hành vi người dùng",
+      "AI Agents"
+    ],
+    "summary": "Dù hơn một nửa người mua sắm sử dụng AI để hỗ trợ chọn lựa trong dịp Black Friday, tỷ lệ các tác nhân AI (AI agents) tự động hoàn tất đơn hàng vẫn cực kỳ khiêm tốn. Dữ liệu thực tế cho thấy khoảng cách lớn giữa việc dùng AI để nghiên cứu và việc để AI thay thế hoàn toàn quy trình thanh toán.",
+    "keyNumbers": [
+      {
+        "value": "1/6.150",
+        "label": "Tỷ lệ đơn hàng do AI agents thực hiện"
+      },
+      {
+        "value": "53% - 57%",
+        "label": "Tỷ lệ người dùng sử dụng AI để hỗ trợ mua sắm"
+      },
+      {
+        "value": "0,27%",
+        "label": "Tỷ lệ đơn hàng từ người dùng tham khảo AI"
+      }
+    ],
+    "content": [
+      {
+        "heading": "AI chủ yếu đóng vai trò tư vấn",
+        "body": "Các khảo sát từ National Retail Federation, ICSC và PYMNTS Intelligence cho thấy từ 53% đến 57% người mua sắm sử dụng AI để so sánh giá, tìm kiếm ưu đãi hoặc kiểm tra tình trạng hàng hóa. Tuy nhiên, rất ít người sẵn sàng để AI tự động hoàn tất giao dịch. Chỉ có khoảng 9% người dùng dự định để AI chốt đơn và 6% cảm thấy thoải mái với việc này."
+      },
+      {
+        "heading": "Khoảng cách giữa nghiên cứu và chốt đơn",
+        "body": "Dữ liệu từ Triple Whale ghi nhận 94.553 đơn hàng đến từ người dùng có tham khảo AI, chiếm 0,27% tổng số 35.114.181 đơn hàng. Mặc dù tỷ lệ này thấp, nhưng nhóm khách hàng này lại mang lại giá trị chuyển đổi cao hơn 72% và doanh thu trên mỗi lượt truy cập cao hơn 103% so với khách hàng thông thường."
+      },
+      {
+        "heading": "Tỷ lệ thực hiện đơn hàng của AI agents",
+        "body": "Các AI agents (tự động duyệt web, điền giỏ hàng và thanh toán) vẫn chiếm tỷ trọng rất nhỏ. Trên các nền tảng Shopify, AI agents chỉ thực hiện 5.708 đơn hàng trên tổng số hơn 35 triệu đơn, tương đương tỷ lệ 1/6.150. Doanh thu từ các đơn hàng này chỉ đạt 845.000 USD trên tổng số 3,8 tỷ USD, chiếm 0,02% tổng doanh thu."
+      },
+      {
+        "heading": "Hành vi của AI agents",
+        "body": "Dữ liệu từ Microsoft Clarity cho thấy cứ 1.100 lượt truy cập của người thật thì có 1 lượt truy cập từ AI agents. Phần lớn các yêu cầu từ AI agents tập trung vào việc xem trang sản phẩm và tìm kiếm thông tin thay vì thực hiện thanh toán. Dù giá trị giỏ hàng trung bình của AI agents cao hơn (148 USD so với 108 USD), đây vẫn chưa phải là kênh tạo doanh thu chủ đạo."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần điều chỉnh kỳ vọng về việc 'tự động hóa hoàn toàn' trong phễu mua hàng. Thay vì tập trung vào việc để AI chốt đơn, hãy tối ưu hóa nội dung để AI dễ dàng 'đề xuất' sản phẩm của bạn tới người dùng trong giai đoạn nghiên cứu.",
+    "ifIgnored": "Nếu bỏ qua việc tối ưu hóa cho AI tìm kiếm và tư vấn, thương hiệu sẽ mất đi cơ hội tiếp cận nhóm khách hàng có giá trị chuyển đổi cao (những người dùng AI để nghiên cứu trước khi mua).",
+    "actionChecklist": [
+      "Kiểm tra dữ liệu GA4 để xác định lưu lượng truy cập đến từ các công cụ AI.",
+      "Tối ưu hóa thông tin sản phẩm (giá, tồn kho, đặc tính) để AI dễ dàng trích xuất dữ liệu.",
+      "Tập trung ngân sách quảng cáo vào việc hiển thị đúng lúc người dùng đang dùng AI để so sánh giá.",
+      "Đánh giá lại hiệu quả của các chatbot tự động trên website trong việc hỗ trợ chốt đơn thực tế."
+    ],
+    "id": "real-2026-12-07-thuc-trang-ai-trong-a75932",
+    "publishedAt": "07/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robot-shopping-cart-featured-600426-1600x840-1.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Dự báo thị trường quảng cáo 2026: Tăng trưởng tích cực nhưng đối mặt rủi ro từ AI",
+    "isHot": false,
+    "illustration": "ai-budget",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Dự báo quảng cáo",
+      "AI Marketing",
+      "Chiến lược ngân sách",
+      "Rủi ro kỹ thuật"
+    ],
+    "summary": "Thị trường quảng cáo toàn cầu năm 2026 ghi nhận mức tăng trưởng vượt kỳ vọng lên 11%, đạt 1,3 nghìn tỷ USD. Tuy nhiên, các chuyên gia cảnh báo về sự bất ổn do rủi ro an ninh mạng và sự phụ thuộc quá mức vào hạ tầng AI.",
+    "keyNumbers": [
+      {
+        "value": "11%",
+        "label": "Tăng trưởng doanh thu quảng cáo toàn cầu 2026"
+      },
+      {
+        "value": "1,3 nghìn tỷ USD",
+        "label": "Tổng doanh thu quảng cáo toàn cầu 2026"
+      },
+      {
+        "value": "21,5%",
+        "label": "Tăng trưởng doanh thu mạng xã hội 2026"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Sự phục hồi bất ngờ của thị trường",
+        "body": "Báo cáo từ WPP Media cho thấy doanh thu quảng cáo toàn cầu đạt 1,3 nghìn tỷ USD trong năm 2026, tăng 11% so với dự báo 8,9% hồi giữa năm. Kết quả này đạt được bất chấp những biến động kinh tế từ xung đột địa chính trị và giá nhiên liệu tăng cao. Dù vậy, đà tăng trưởng được dự báo sẽ hạ nhiệt dần trong những năm tới, với mức 6,7% vào năm 2031."
+      },
+      {
+        "heading": "Xu hướng quảng cáo dựa trên AI",
+        "body": "Quảng cáo đang chuyển dịch sang hình thức chủ động thông qua các chatbot và tác nhân AI cá nhân hóa. Retail media đang bùng nổ với dự kiến đạt 213,5 tỷ USD doanh thu, trong khi doanh thu từ tìm kiếm tạo sinh (generative search) dự kiến vượt 120 tỷ USD vào năm 2031. Các thương hiệu cần duy trì xây dựng thương hiệu thông qua con người để đảm bảo khả năng nhận diện trong mắt các tác nhân AI."
+      },
+      {
+        "heading": "Sự thống trị của mạng xã hội",
+        "body": "Mạng xã hội tiếp tục chiếm ưu thế với doanh thu 453,9 tỷ USD, tương đương hơn 1/3 tổng doanh thu quảng cáo toàn cầu. Tuy nhiên, phân khúc này sẽ bắt đầu chậm lại từ năm 2027 do áp lực pháp lý và sự hội tụ với truyền hình. Riêng mảng video xã hội sẽ đạt 156,6 tỷ USD trong năm nay, vượt qua doanh thu truyền hình và streaming vào năm 2027."
+      },
+      {
+        "heading": "Rủi ro từ sự bất ổn của hạ tầng kỹ thuật",
+        "body": "Sự phụ thuộc vào AI mang đến rủi ro lớn về an ninh mạng và lỗi lập trình. Một sự gián đoạn hạ tầng toàn cầu kéo dài 72 giờ do AI có thể làm giảm tới 1,2 điểm phần trăm tăng trưởng doanh thu quảng cáo hàng năm. Các doanh nghiệp hiện vẫn thiếu kế hoạch dự phòng nếu các kênh kỹ thuật số bị đình trệ đột ngột."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần cân nhắc lại việc phân bổ ngân sách quá tập trung vào các kênh phụ thuộc hoàn toàn vào hạ tầng AI, đồng thời ưu tiên xây dựng tài sản thương hiệu độc lập để không bị 'bỏ quên' bởi các AI agent.",
+    "ifIgnored": "Nếu bỏ qua các rủi ro về hạ tầng kỹ thuật, chiến dịch của bạn có nguy cơ bị đóng băng hoàn toàn khi xảy ra sự cố mạng hoặc lỗi hệ thống AI, gây thiệt hại trực tiếp đến doanh thu và dữ liệu khách hàng.",
+    "actionChecklist": [
+      "Xây dựng kế hoạch dự phòng (contingency plan) cho các kênh quảng cáo khi xảy ra sự cố hạ tầng mạng.",
+      "Đánh giá lại tỷ trọng ngân sách giữa quảng cáo hiệu suất (AI-driven) và xây dựng thương hiệu (human-led).",
+      "Tối ưu hóa dữ liệu khách hàng để tăng khả năng hiển thị trên các giao diện tìm kiếm tạo sinh.",
+      "Theo dõi sát sao các quy định pháp lý về mạng xã hội để điều chỉnh chiến lược nội dung video dài hạn."
+    ],
+    "id": "real-2026-12-07-du-bao-thi-truong-3e7efd",
+    "publishedAt": "07/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/fSXsS7WgdJz3dJCXkusdUFZU7xZw9lRiz5IZCoiPcWA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9haV9zZWN1cml0eV8uanBn.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Chiến lược tối ưu hóa tìm kiếm AI cho năm 2027: Sự kiện trực tuyến từ Search Engine Journal",
+    "isHot": true,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Search",
+      "SEO 2027",
+      "Chiến lược tìm kiếm",
+      "AI Marketing"
+    ],
+    "summary": "Search Engine Journal tổ chức sự kiện trực tuyến miễn phí vào ngày 9 tháng 12 để cập nhật các chiến thuật tìm kiếm AI và cách chuyển đổi lượt hiển thị thành khách hàng tiềm năng cho năm 2027. Đây là cơ hội để các nhà quản lý Marketing đánh giá lại các chiến thuật cũ và xây dựng kế hoạch tìm kiếm hiệu quả trong kỷ nguyên AI.",
+    "keyNumbers": [
+      {
+        "value": "9 tháng 12",
+        "label": "Ngày diễn ra sự kiện"
+      },
+      {
+        "value": "3",
+        "label": "Số lượng phiên thảo luận"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Đánh giá lại chiến thuật tìm kiếm AI năm 2026",
+        "body": "Phiên thảo luận đầu tiên tập trung vào việc phân tích những chiến thuật nào đã thực sự mang lại trích dẫn AI trong năm 2026. Các chuyên gia sẽ giúp đội ngũ Marketing xác định những phương pháp cần duy trì và những gì nên loại bỏ để tối ưu hóa ngân sách. Đây là bước quan trọng để lọc bỏ các thông tin nhiễu trước khi lập kế hoạch cho năm mới."
+      },
+      {
+        "heading": "Dự báo và chuẩn bị cho năm 2027",
+        "body": "Phiên thứ hai tập trung vào các dự đoán quan trọng về cách AI hỗ trợ khách hàng lựa chọn thương hiệu. Các chuyên gia sẽ thảo luận về việc làm thế nào để duy trì vai trò của con người khi AI đảm nhận các công việc thường nhật. Trọng tâm là kết nối các đề cập từ AI với các hành động cụ thể như cuộc gọi, đặt chỗ và doanh thu."
+      },
+      {
+        "heading": "Chuyển đổi hiển thị thành khách hàng thực tế",
+        "body": "Phiên cuối cùng giải quyết thách thức đo lường khi hành trình khách hàng không thể theo dõi hoàn toàn qua các công cụ phân tích truyền thống. Nội dung thảo luận sẽ xoay quanh việc xây dựng nội dung dựa trên ngôn ngữ tự nhiên và các câu hỏi thực tế của khách hàng. Điều này giúp tận dụng các cơ hội tìm kiếm mà công cụ từ khóa thông thường có thể bỏ lỡ."
+      },
+      {
+        "heading": "Tương tác trực tiếp với chuyên gia",
+        "body": "Người tham dự có cơ hội đặt câu hỏi trực tiếp cho các chuyên gia trong suốt sự kiện. Việc đăng ký một lần duy nhất sẽ bao gồm quyền truy cập vào cả ba phiên thảo luận và các bản ghi sau sự kiện. Đây là cơ hội để giải quyết các khó khăn cụ thể mà doanh nghiệp đang gặp phải trong việc lập kế hoạch tìm kiếm."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing điều chỉnh trọng tâm ngân sách từ các phương pháp SEO truyền thống sang các chiến thuật tối ưu hóa cho AI Search, đồng thời cải thiện khả năng đo lường các chuyển đổi không qua click.",
+    "ifIgnored": "Doanh nghiệp có nguy cơ lãng phí ngân sách vào các chiến thuật SEO đã lỗi thời và mất khả năng hiển thị khi AI trở thành kênh dẫn dắt khách hàng chính trong năm 2027.",
+    "actionChecklist": [
+      "Đăng ký tham gia sự kiện trực tuyến vào ngày 9 tháng 12",
+      "Liệt kê các chiến thuật SEO hiện tại không mang lại kết quả rõ ràng để xem xét loại bỏ",
+      "Chuẩn bị các câu hỏi về đo lường chuyển đổi không qua click để thảo luận tại sự kiện",
+      "Rà soát lại bộ từ khóa hiện tại dựa trên ngôn ngữ tự nhiên của khách hàng"
+    ],
+    "deadline": "2026-12-09",
+    "id": "real-2026-12-07-chien-luoc-toi-uu-3beaeb",
+    "publishedAt": "07/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/sej-live.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Tỷ lệ CTR của Google AI vượt tìm kiếm thường trên các trang nội dung, ngoại trừ trang chủ",
@@ -122,132 +308,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-ai-clicks-featured-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Mô hình phễu từ khóa mất tác dụng trước công nghệ tìm kiếm AI",
-    "isHot": false,
-    "illustration": "zero-click",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "SEO AI",
-      "Google Search",
-      "Ý định tìm kiếm",
-      "Chiến lược nội dung"
-    ],
-    "summary": "Mô hình phân loại từ khóa theo từng tầng phễu không còn phù hợp khi các công cụ tìm kiếm AI tích hợp toàn bộ hành trình cân nhắc vào một câu hỏi. Thay vì nhấp vào website, người dùng ngày càng hoàn tất quá trình đánh giá ngay trên giao diện tóm tắt thông tin của AI.",
-    "keyNumbers": [
-      {
-        "value": "3 lần",
-        "label": "độ dài trung bình truy vấn AI Mode so với tìm kiếm truyền thống"
-      },
-      {
-        "value": "8%",
-        "label": "tỷ lệ nhấp vào web khi có tóm tắt AI, so với 15% khi không có"
-      },
-      {
-        "value": "1%",
-        "label": "lượt nhấp vào các liên kết trích dẫn bên trong phần tóm tắt AI"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Sự sụp đổ của giả định gắn từ khóa với tầng phễu",
-        "body": "Các công cụ SEO phổ biến hiện nay phân chia truy vấn thành 4 nhóm gồm thông tin, điều hướng, thương mại và giao dịch dựa trên tài liệu nghiên cứu từ năm 2002. Tuy nhiên, các khung phân loại này chưa từng được thiết kế để chỉ ra khách hàng đang đứng ở giai đoạn nào trong phễu mua hàng. Một cuộc điều tra năm 2024 vào endpoint của Google cũng cho thấy hệ thống nội bộ chia tới 8 loại truy vấn khác nhau. Việc gắn nhãn tầng phễu cho từ khóa là do người làm tiếp thị tự suy diễn để tiện làm báo cáo, nhưng lại mang đến định hướng nội dung sai lệch khi lập kế hoạch xuất bản."
-      },
-      {
-        "heading": "Truy vấn phức hợp xóa bỏ ranh giới từng giai đoạn",
-        "body": "Với các giao diện tìm kiếm mới, người dùng không còn tìm kiếm theo từng từ khóa ngắn rời rạc. Dữ liệu từ Google cho thấy độ dài trung bình của một lượt tìm kiếm qua AI Mode dài gấp 3 lần so với truy vấn truyền thống. Một câu lệnh duy nhất hiện nay có thể gộp chung câu hỏi danh mục, kiểm tra tính tương thích, yêu cầu kỹ thuật và cả giới hạn ngân sách. Điều này khiến việc cố gắng gán một truy vấn vào một tầng phễu cố định trở nên bất khả thi."
-      },
-      {
-        "heading": "Cơ chế truy xuất fan-out và hiện tượng không nhấp chuột",
-        "body": "Tính năng AI Overviews sử dụng kỹ thuật query fan-out để tự động mở rộng một chủ đề thành nhiều truy vấn phụ và quét dữ liệu từ nhiều nguồn khác nhau. Hệ thống AI chỉ quan tâm việc trang web có dữ liệu trả lời câu hỏi hay không, thay vì kiểm tra bài viết đó thuộc tầng phễu nào. Nghiên cứu từ Pew Research Center chỉ ra người dùng thấy tóm tắt AI chỉ nhấp vào kết quả truyền thống ở mức 8% số phiên, thấp hơn hẳn mức 15% khi không có AI. Tỷ lệ nhấp thẳng vào các liên kết nằm trong phần tóm tắt của AI thậm chí chỉ đạt 1%."
-      },
-      {
-        "heading": "Hệ quả tiêu cực từ cách viết bài chia theo phễu",
-        "body": "Lối viết bài theo phễu khiến các nội dung đầu phễu thường bị lược bỏ giá cả và chi tiết kỹ thuật vì người viết sợ tạo cảm giác thúc ép bán hàng. Ngược lại, nội dung cuối phễu lại tràn ngập các khẩu hiệu quảng cáo mang tính thuyết phục một chiều, thiếu dữ liệu khách quan để hệ thống AI xác minh. Khi website né tránh các câu hỏi so sánh thực tế, AI sẽ tự động lấy dữ liệu từ các bên thứ ba để bù đắp. Báo cáo của Pew ghi nhận Wikipedia, YouTube và Reddit là những nguồn được trích dẫn nhiều nhất trong cả phần tóm tắt AI lẫn kết quả thông thường."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing sẽ đối mặt với tình trạng lưu lượng truy cập tự nhiên sụt giảm nghiêm trọng khi hành vi zero-click gia tăng. Các báo cáo phân bổ nguồn truy cập trong GA4 sẽ mất tính chính xác vì khách hàng đã hoàn tất việc cân nhắc trước khi thực hiện lần nhấp chuột đầu tiên.",
-    "ifIgnored": "Doanh nghiệp sẽ tiếp tục lãng phí ngân sách sản xuất các bài viết chung chung bị AI bỏ qua, đồng thời mất hoàn toàn quyền kiểm soát thông điệp thương hiệu khi AI tự lấy thông tin từ đối thủ và diễn đàn.",
-    "actionChecklist": [
-      "Xóa bỏ cột phân loại tầng phễu trong kế hoạch nội dung và thay bằng danh sách các câu hỏi phục vụ quyết định mua hàng.",
-      "Bổ sung thông số kỹ thuật, khung giá thực tế và điều kiện áp dụng vào các bài viết dạng thông tin.",
-      "Viết lại các bài so sánh sản phẩm theo hướng khách quan, nêu rõ nhược điểm để hệ thống AI dễ trích xuất dữ liệu đối chiếu.",
-      "Xây dựng sự hiện diện và theo dõi đánh giá thương hiệu trên các kênh bên thứ ba như YouTube và các cộng đồng thảo luận."
-    ],
-    "id": "real-2026-12-04-mo-hinh-pheu-tu-f2a614",
-    "publishedAt": "04/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/tangled-lines-featured-596720-1600x840-1.webp",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google Search Console mở báo cáo Generative AI: Cách đo lường và tối ưu traffic từ AI Search",
-    "isHot": false,
-    "illustration": "zero-click",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Search Console",
-      "AI Overviews",
-      "Tỷ lệ nhấp CTR",
-      "SEO AI"
-    ],
-    "summary": "Google Search Console đã chính thức hiển thị dữ liệu lượt nhấp và CTR riêng cho các tính năng AI Overviews và AI Mode trong mục Hiệu suất tìm kiếm. Dữ liệu thực tế cho thấy lưu lượng truy cập từ AI đang tăng trưởng nhanh, đặc biệt là trên thiết bị di động với tỷ lệ nhấp vượt trội so với tìm kiếm web truyền thống.",
-    "keyNumbers": [
-      {
-        "value": "19,8%",
-        "label": "tỷ trọng nhấp từ AI Search trong tháng 11/2026"
-      },
-      {
-        "value": "2,7x",
-        "label": "CTR AI trên di động cao hơn tìm kiếm web"
-      },
-      {
-        "value": "5,4x",
-        "label": "chênh lệch CTR giữa hướng dẫn thực hành và định nghĩa chung"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Dữ liệu riêng cho AI Overviews xuất hiện trong Google Search Console",
-        "body": "Google hiện cho phép nhà quản trị theo dõi chi tiết số lượt hiển thị, số lượt nhấp và CTR từ các tính năng Generative AI trực tiếp trong báo cáo Hiệu suất tìm kiếm. Dữ liệu trong báo cáo này được ghi nhận từ tháng 5/2026 với thời gian lưu trữ tối đa 16 tháng. Đây là công cụ đo lường quan trọng giúp doanh nghiệp tách biệt hiệu quả giữa các liên kết web 10 dòng truyền thống và các câu trả lời tổng hợp bằng AI."
-      },
-      {
-        "heading": "Lưu lượng tìm kiếm từ tính năng AI tăng trưởng mạnh",
-        "body": "Số liệu phân tích thực tế cho thấy tỷ trọng lượt nhấp từ tính năng Generative AI đã tăng từ 7,8% trong tháng 6/2026 lên 19,8% tổng lượt nhấp tìm kiếm vào tháng 11/2026. Đáng chú ý, tỷ lệ CTR trung bình từ Generative AI trong 3 tháng gần nhất đạt 0,89%, vượt mức 0,68% của tìm kiếm web thông thường. Điều này chứng minh người dùng không chỉ đọc câu trả lời tóm tắt mà vẫn chủ động nhấp vào nguồn trích dẫn khi nội dung đáp ứng đúng nhu cầu."
-      },
-      {
-        "heading": "Thiết bị di động là tâm điểm của tương tác AI Search",
-        "body": "Trên thiết bị di động, CTR từ Generative AI đạt mức 1,60%, cao gấp 2,7 lần so với tỷ lệ 0,59% của tìm kiếm web di động thông thường. Đồng thời, có tới 21,9% tổng số lượt nhấp từ di động hiện đến trực tiếp từ các tính năng AI của Google. Giao diện màn hình nhỏ gọn của smartphone khiến phần tóm tắt AI chiếm trọn khung hình đầu tiên, thúc đẩy người dùng tương tác ngay với các đường dẫn đính kèm."
-      },
-      {
-        "heading": "Định nghĩa chung bị tóm tắt, hướng dẫn chuyên sâu nhận lượt nhấp",
-        "body": "Nội dung mang tính giải thích khái niệm đơn thuần ghi nhận tới 16.437 lượt hiển thị nhưng CTR chỉ đạt 0,5% do AI đã tự động tổng hợp đầy đủ câu trả lời. Ngược lại, bài hướng dẫn triển khai thực tế ghi nhận CTR đạt 2,7%, cao gấp 5,4 lần so với bài định nghĩa. Các trang có CTR cao nhất luôn là các bài phân tích dữ liệu gốc độc quyền với CTR 5,2% mang về 92 lượt nhấp, hoặc bài thể hiện quan điểm chuyên gia sâu sắc đạt CTR 6,5%."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không thể tiếp tục đánh giá hiệu quả SEO bằng bảng xếp hạng từ khóa truyền thống hay chỉ số CTR tổng hợp. Việc hiểu rõ trang nào đang đóng vai trò làm dữ liệu nền tảng cho AI và trang nào thực sự kéo được traffic sẽ giúp định hình lại ngân sách sản xuất nội dung, tránh lãng phí tiền bạc vào các bài viết định nghĩa chung chung vốn bị AI thâu tóm hoàn toàn.",
-    "ifIgnored": "Doanh nghiệp sẽ tiếp tục đổ tiền sản xuất nội dung dạng định nghĩa hoặc tin tức bề nổi mà không tạo ra traffic thực tế vì AI Overviews đã hiển thị hết câu trả lời trên trang kết quả. Bạn cũng sẽ bỏ lỡ cơ hội tối ưu hóa kênh di động, nơi gần một phần tư lượt nhấp đang dịch chuyển hoàn toàn sang các khối câu trả lời AI.",
-    "actionChecklist": [
-      "Truy cập Google Search Console và xuất tệp báo cáo trong mục Performance > Search results > Generative AI để đánh giá tỷ trọng nhấp từ AI.",
-      "So sánh chỉ số CTR giữa tab Devices của Generative AI và Web Search để đo lường mức độ tương tác trên thiết bị di động.",
-      "Lọc các trang có trên 200 lượt hiển thị trong báo cáo AI để xác định những bài viết có CTR dưới 0,5% và trên 2,0%.",
-      "Chuyển dịch ngân sách viết bài từ dạng giải thích định nghĩa sang các nghiên cứu dữ liệu gốc, cẩm nang thực hành và bài phân tích của chuyên gia."
-    ],
-    "id": "real-2026-12-04-google-search-console-mo-b60e4e",
-    "publishedAt": "04/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/click-report-288.jpeg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -553,69 +613,6 @@
     "source": "Marketing Dive",
     "image": {
       "url": "https://imgproxy.divecdn.com/yukRQJPIgdoU-lSaHoIn5zgOmLTAWkOOgdOxnRu87bg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YWdyYW1fYW1hem9uLnBuZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "TikTok Shop & Ads",
-    "platformIcon": "Video",
-    "title": "Quảng cáo trả phí trở thành động lực tăng trưởng lớn nhất của nội dung nhà sáng tạo",
-    "isHot": false,
-    "illustration": "creative-fatigue",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Creator Marketing",
-      "Paid Media",
-      "Phân bổ ngân sách",
-      "Sản xuất nội dung"
-    ],
-    "summary": "Chi tiêu cho quảng cáo trả phí chạy vào nội dung của nhà sáng tạo hiện chiếm tỷ trọng lớn nhất trong ngân sách tiếp thị creator. Doanh nghiệp đang rút dần ngân sách từ các kênh truyền thống và quảng cáo hiệu xuất để đổ vào mô hình kết hợp nội dung sáng tạo với ngân sách trả phí.",
-    "keyNumbers": [
-      {
-        "value": "44%",
-        "label": "Tỷ trọng ngân sách trả phí cho nội dung creator năm 2026"
-      },
-      {
-        "value": "116 tỷ USD",
-        "label": "Quy mô thị trường creator do thương hiệu tài trợ năm 2026"
-      },
-      {
-        "value": "12%",
-        "label": "Tỷ trọng thuê creator sản xuất nội dung, phân khúc tăng nhanh nhất"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Quảng cáo trả phí chiếm ưu thế trong ngân sách nhà sáng tạo",
-        "body": "Báo cáo từ Madison & Wall cho thấy quảng cáo trả phí thúc đẩy nội dung nhà sáng tạo chiếm 44% tổng ngân sách, tương đương 52 tỷ USD trong năm 2026. Mô hình này đã vượt xa hình thức bài đăng tài trợ truyền thống vốn chỉ chiếm 28% thị phần, tương đương 33 tỷ USD. Các thương hiệu lựa chọn đổ tiền chạy quảng cáo cho nội dung nhà sáng tạo có sẵn để đạt quy mô tiếp cận lớn mà không mang lại cảm giác khiên cưỡng như quảng cáo TV. Việc thuật toán nền tảng liên tục thay đổi khiến lượng tiếp cận tự nhiên trở nên kém ổn định, thúc đẩy doanh nghiệp phải dùng ngân sách paid media để đảm bảo hiệu quả."
-      },
-      {
-        "heading": "Dịch chuyển ngân sách từ các kênh tiếp thị truyền thống",
-        "body": "Thị trường tiếp thị nhà sáng tạo do doanh nghiệp tài trợ dự kiến tăng 15% trong năm nay lên 116 tỷ USD và đạt 178 tỷ USD vào năm 2030. Tốc độ này nhanh gấp hai lần tăng trưởng chung của toàn bộ thị trường quảng cáo. Để có ngân sách cho xu hướng này, các nhãn hàng không mở rộng tổng chi tiêu mà chủ yếu cắt giảm từ các kênh khác. Ngân sách đang được rút bớt từ truyền thông truyền thống, quảng cáo tìm kiếm kỹ thuật số, paid social và quảng cáo tự động lập trình. Sự chuyển dịch này biến nhà sáng tạo thành một mắt xích cốt lõi trong chuỗi cung ứng truyền thông thương mại."
-      },
-      {
-        "heading": "Creator trở thành xưởng sản xuất nội dung thay thế agency",
-        "body": "Hình thức thuê nhà sáng tạo đóng vai trò như một đơn vị sản xuất nội dung hiện chiếm 12% thị trường và là phân khúc có tốc độ tăng trưởng nhanh nhất. Doanh nghiệp chi trả trực tiếp để creator tạo ra hình ảnh, video phục vụ chiến dịch thay vì thông qua các đơn vị sản xuất truyền thống. Sự thay đổi này trực tiếp rút bớt ngân sách của các agency sáng tạo bên thứ ba và xưởng phim thương mại. Trong khi đó, các đơn vị trung gian tiếp thị, quản lý talent và nền tảng công nghệ giữ lại khoảng 8% tổng đầu tư cho hạ tầng, và 7% còn lại thuộc về các hoạt động sự kiện hoặc thỏa thuận hình ảnh."
-      },
-      {
-        "heading": "Dự báo quy mô và những thách thức tăng trưởng đến năm 2030",
-        "body": "Chi tiêu truyền thông cho nhà sáng tạo dự kiến sẽ đạt 83 tỷ USD vào năm 2030. Tuy nhiên, ngành tiếp thị này đang đối mặt với nhiều trở ngại trong giai đoạn phát triển tiếp theo. Sự phân mảnh thị trường, định giá không nhất quán và tắc nghẽn hợp đồng pháp lý đang làm chậm tiến độ triển khai. Bên cạnh đó, việc đo lường hiệu quả chưa chuẩn hóa cùng sự mệt mỏi của người tiêu dùng đối với nội dung quảng cáo từ nhà sáng tạo cũng là bài toán đòi hỏi nhà quản lý phải thay đổi chiến lược."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần tái cơ cấu lại ngân sách tiếp thị, giảm bớt chi phí sản xuất quảng cáo đắt đỏ theo kiểu truyền thống để chuyển sang hợp tác với creator. Cần ưu tiên ngân sách paid media để amplify các nội dung UGC có hiệu suất tốt thay vì chỉ phụ thuộc vào lượng tiếp cận tự nhiên của creator.",
-    "ifIgnored": "Nếu tiếp tục phụ thuộc vào bài đăng tài trợ tự nhiên hoặc chi ngân sách lớn cho agency sản xuất quảng cáo kiểu cũ, chiến dịch của bạn sẽ đối mặt với chi phí sản xuất cao nhưng lượt tiếp cận thấp do thuật toán giảm tương tác tự nhiên.",
-    "actionChecklist": [
-      "Rà soát lại tỷ trọng ngân sách sản xuất nội dung để chuyển một phần sang thuê creator làm clip ngắn",
-      "Cấu hình tài khoản quảng cáo để sẵn sàng chạy Spark Ads hoặc Whitelist Ads trên các clip UGC có tương tác tốt",
-      "Cắt giảm tỷ trọng chi tiêu ở các kênh quảng cáo hiển thị kém hiệu quả để tập trung cho paid creator media",
-      "Xây dựng lại bộ chỉ số đo lường hiệu quả ROI riêng cho nội dung nhà sáng tạo có gắn ngân sách trả phí"
-    ],
-    "id": "real-2026-11-18-quang-cao-tra-phi-54cf46",
-    "publishedAt": "18/11/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/paid-media-now-plays-largest-role-in-brand-funded-creator-growth-report/875032/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/OsipEDvXo_v0JqcXNOy4qKlVR3fQEapGl6IvEeR_qKI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNjE4MzQyMTUwLmpwZw==.webp",
       "credit": "Ảnh: Marketing Dive"
     }
   },
