@@ -35,6 +35,8 @@ import {
   onAuthStateChanged,
   saveUserProgressToCloud,
   getUserProgressFromCloud,
+  listenToMyStudentProgress,
+  saveLastLessonToCloud,
   signOut,
   recordRealTrafficVisit,
   listenToRealTraffic,
@@ -966,6 +968,10 @@ export default function App() {
     ? `${currentUser.id || ''}|${normalizeEmail(currentUser.email)}`
     : '';
 
+  // Chuyên đề học viên mở gần nhất, theo bản ghi trên đám mây (mọi thiết bị).
+  // Dạng { course: 'main' | 'trade', moduleId, deviceId, at }.
+  const [cloudLastLesson, setCloudLastLesson] = useState(null);
+
   useEffect(() => {
     const user = currentUser;
     const docMang = (key) => {
@@ -977,6 +983,8 @@ export default function App() {
         return [];
       }
     };
+
+    setCloudLastLesson(null);
 
     // Bước 1: tiến độ trên máy này, gán ngay để giao diện không phải chờ mạng.
     setCompletedModules(docMang(getProgressStorageKey(user)));
@@ -1001,8 +1009,31 @@ export default function App() {
       const cloudTrade = Array.isArray(cloud?.completedTradeModules) ? cloud.completedTradeModules : [];
       setCompletedModules((prev) => hop(prev, cloudMain));
       setCompletedTradeModules((prev) => hop(prev, cloudTrade));
+      if (cloud?.lastLesson) setCloudLastLesson(cloud.lastLesson);
     });
-    return () => { huy = true; };
+
+    // Bước 3: NGHE LIÊN TỤC. Thiết bị khác học xong bài thì máy này tự cập
+    // nhật sau vài giây, không cần tải lại trang.
+    //
+    // CHỈ gán state khi đám mây có bài máy này CHƯA có; không thì trả nguyên
+    // `prev` để React bỏ qua. Bắt buộc như vậy: mỗi lần gán mảng mới là effect
+    // lưu chạy, ghi lên đám mây, đám mây lại bắn snapshot — trả mảng mới vô
+    // điều kiện ở đây là thành vòng lặp ghi bất tận.
+    const themNeuMoi = (prev, them) => {
+      const cu = Array.isArray(prev) ? prev : [];
+      return them.some((id) => !cu.includes(id)) ? hop(cu, them) : prev;
+    };
+    const huyNghe = listenToMyStudentProgress(user.id, user.email, (cloud) => {
+      if (huy) return;
+      setCompletedModules((prev) => themNeuMoi(prev, cloud.completedModules));
+      setCompletedTradeModules((prev) => themNeuMoi(prev, cloud.completedTradeModules));
+      setCloudLastLesson(cloud.lastLesson || null);
+    });
+
+    return () => {
+      huy = true;
+      if (typeof huyNghe === 'function') huyNghe();
+    };
     // Cố ý chỉ phụ thuộc `progressOwnerKey` — xem giải thích ở trên.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [progressOwnerKey]);
@@ -1109,6 +1140,86 @@ export default function App() {
   }, [selectedModuleId, selectedTradeModuleId]);
 
   const [migrationNotice, setMigrationNotice] = useState('');
+
+  /* ================= HỌC TIẾP TRÊN THIẾT BỊ KHÁC ==================
+   *
+   * Tiến độ chỉ tính khi ĐẠT bài kiểm tra, nên học viên đọc dở một chuyên đề
+   * trên điện thoại rồi mở laptop thì không có dấu vết nào — họ phải tự nhớ
+   * mình đang ở đâu. Ở đây ghi lại chuyên đề đang mở lên đám mây, và thiết bị
+   * KHÁC sẽ hiện băng mời "Học tiếp".
+   *
+   * Mỗi thiết bị có một mã riêng (localStorage) để biết bản ghi đến từ đâu:
+   * chính máy vừa mở bài thì không tự mời mình học tiếp.
+   */
+  const [maThietBi] = useState(() => {
+    try {
+      let id = localStorage.getItem('dmm_device_id');
+      if (!id) {
+        id = `tb-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+        localStorage.setItem('dmm_device_id', id);
+      }
+      return id;
+    } catch (e) {
+      return `tb-tam-${Math.random().toString(36).slice(2, 8)}`;
+    }
+  });
+
+  // Chuyên đề đang mở trên máy này. Quản trị viên không ghi: họ vào để soát
+  // nội dung, ghi lại chỉ làm nhiễu.
+  const dangHoc = isAdmin
+    ? null
+    : activeTab === 'course' && selectedModule
+      ? { course: 'main', moduleId: selectedModule.id }
+      : activeTab === 'trade' && isTradeCourseUnlocked && selectedTradeModuleId
+        ? { course: 'trade', moduleId: selectedTradeModuleId }
+        : null;
+  const dangHocKey = dangHoc ? `${dangHoc.course}:${dangHoc.moduleId}` : '';
+
+  useEffect(() => {
+    if (!dangHocKey || !currentUser?.email) return undefined;
+    // Chỉ tính khi ở lại chuyên đề ít nhất 3 giây: bấm lướt qua danh sách
+    // không phải là "đang học", và không đáng một lượt ghi lên máy chủ.
+    const timer = setTimeout(() => {
+      const [course, moduleId] = dangHocKey.split(':');
+      const banGhi = { course, moduleId, deviceId: maThietBi, at: new Date().toISOString() };
+      setCloudLastLesson(banGhi);
+      saveLastLessonToCloud(currentUser.email, banGhi);
+    }, 3000);
+    return () => clearTimeout(timer);
+  }, [dangHocKey, currentUser?.email, maThietBi]);
+
+  // Bấm "Để sau" thì không mời lại đúng lượt học đó nữa (lượt mới thì mời).
+  const [hocTiepDaBoQua, setHocTiepDaBoQua] = useState(() => {
+    try { return localStorage.getItem('dmm_resume_dismissed') || ''; } catch (e) { return ''; }
+  });
+
+  const hocTiep = (() => {
+    const ll = cloudLastLesson;
+    if (!currentUser || isAdmin || !ll?.moduleId || !ll.at) return null;
+    if (ll.deviceId === maThietBi) return null;
+    // Đang ở trong một bài thì không chen ngang.
+    if (isFocusMode) return null;
+    if (hocTiepDaBoQua === `${ll.moduleId}@${ll.at}`) return null;
+
+    if (ll.course === 'trade') {
+      if (!isTradeCourseUnlocked || completedTradeModules.includes(ll.moduleId)) return null;
+      const m = TRADE_MODULES.find((x) => x.id === ll.moduleId);
+      if (!m) return null;
+      return { ...ll, nhan: `Trade Marketing — Chuyên đề ${String(m.number).padStart(2, '0')}: ${m.title}` };
+    }
+    // Đã đạt chuyên đề đó rồi thì không còn là "học dở".
+    if (!duocHocMain || completedModules.includes(ll.moduleId)) return null;
+    const m = COURSE_MODULES.find((x) => x.id === ll.moduleId);
+    if (!m) return null;
+    return { ...ll, nhan: `Chuyên đề ${m.number}: ${m.title}` };
+  })();
+
+  const boQuaHocTiep = () => {
+    if (!hocTiep) return;
+    const key = `${hocTiep.moduleId}@${hocTiep.at}`;
+    setHocTiepDaBoQua(key);
+    try { localStorage.setItem('dmm_resume_dismissed', key); } catch (e) { /* bỏ qua */ }
+  };
 
   /* ================= ĐỊA CHỈ TRÌNH DUYỆT ==================
 
@@ -2206,6 +2317,41 @@ export default function App() {
           canEdit={isAdmin}
           onEdit={() => setIsCoverEditorOpen(true)}
         />
+      )}
+
+      {/* Mời học tiếp chuyên đề đang học dở trên thiết bị khác. */}
+      {hocTiep && (
+        <div className="max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-4">
+          <div className="app-toast-banner p-3.5 sm:p-4 rounded-2xl text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-2xl">
+            <span className="font-semibold leading-relaxed">
+              Bạn đang học dở <strong className="font-extrabold">{hocTiep.nhan}</strong> trên thiết bị khác.
+              Học tiếp ngay tại đây?
+            </span>
+            <span className="flex items-center gap-2 shrink-0">
+              <button
+                onClick={() => {
+                  if (hocTiep.course === 'trade') {
+                    setActiveTab('trade');
+                    setSelectedTradeModuleId(hocTiep.moduleId);
+                  } else {
+                    setActiveTab('course');
+                    handleProtectedSelectModule(hocTiep.moduleId);
+                  }
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="bg-amber-500 hover:bg-amber-400 text-slate-950 px-3 py-1.5 rounded-xl text-xs font-black transition cursor-pointer"
+              >
+                Học tiếp
+              </button>
+              <button
+                onClick={boQuaHocTiep}
+                className="bg-slate-700 hover:bg-slate-600 text-white px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer"
+              >
+                Để sau
+              </button>
+            </span>
+          </div>
+        </div>
       )}
 
       {/* Guest Progress / Auth Protection Toast Banner */}

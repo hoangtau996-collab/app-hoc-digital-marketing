@@ -1234,6 +1234,76 @@ export async function getUserProgressFromCloud(userId, email) {
 }
 
 /**
+ * NGHE tiến độ của chính học viên theo thời gian thực.
+ *
+ * Vì sao cần: đọc một lần lúc đăng nhập thì hai thiết bị cùng mở không thấy
+ * nhau — học xong bài trên điện thoại, laptop đang mở vẫn hiện bài đó chưa
+ * học cho tới khi tải lại trang. Nghe liên tục thì laptop tự cập nhật sau vài
+ * giây.
+ *
+ * Nghe cả hai tài liệu (theo email và theo uid) rồi gộp, cùng lý do với
+ * getUserProgressFromCloud. Gọi callback với
+ *   { completedModules, completedTradeModules, lastLesson }
+ * `lastLesson` lấy bản có `at` mới nhất trong hai tài liệu.
+ */
+export function listenToMyStudentProgress(userId, email, callback) {
+  const emailKey = cleanEmailKey(email);
+  const emailId = emailKey && emailKey.replace(/[^a-z0-9]/g, '_');
+  const ids = [...new Set([emailId, userId].filter(Boolean))];
+  if (ids.length === 0) return () => {};
+
+  const banGhi = {};
+  const phat = () => {
+    const ds = Object.values(banGhi);
+    const lastLesson = ds
+      .map((d) => d.lastLesson)
+      .filter((l) => l && l.moduleId && l.at)
+      .sort((a, b) => String(b.at).localeCompare(String(a.at)))[0] || null;
+    callback({
+      completedModules: danhSachChuyenDe(ds.flatMap((d) => danhSachChuyenDe(d.completedModules))),
+      completedTradeModules: danhSachChuyenDe(ds.flatMap((d) => danhSachChuyenDe(d.completedTradeModules))),
+      lastLesson
+    });
+  };
+
+  const huy = ids.map((id) => {
+    try {
+      return onSnapshot(
+        doc(db, 'students', id),
+        (snap) => {
+          banGhi[id] = snap.exists() ? (snap.data() || {}) : {};
+          phat();
+        },
+        (err) => console.warn('Không nghe được tiến độ', id, err)
+      );
+    } catch (e) {
+      console.warn('listenToMyStudentProgress error', e);
+      return () => {};
+    }
+  });
+  return () => huy.forEach((h) => { if (typeof h === 'function') h(); });
+}
+
+/**
+ * Ghi chuyên đề học viên đang học dở, để thiết bị khác mời "Học tiếp".
+ * Chỉ ghi vào tài liệu theo email (bản chính). Nuốt lỗi: đây là tiện ích,
+ * hỏng thì học viên vẫn học bình thường.
+ */
+export async function saveLastLessonToCloud(email, lastLesson) {
+  const cleanEmail = cleanEmailKey(email);
+  if (!cleanEmail || !lastLesson?.moduleId) return;
+  try {
+    await setDoc(
+      doc(db, 'students', cleanEmail.replace(/[^a-z0-9]/g, '_')),
+      { email: cleanEmail, lastLesson },
+      { merge: true }
+    );
+  } catch (e) {
+    console.warn('Không ghi được bài đang học', e);
+  }
+}
+
+/**
  * Fetch all registered student accounts from Cloud Firestore & Direct REST Cloud
  */
 export async function getAllRegisteredStudentsFromCloud() {
