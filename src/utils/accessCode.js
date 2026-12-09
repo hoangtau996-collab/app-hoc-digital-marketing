@@ -113,11 +113,41 @@ export const LOI_MA = {
   hong: 'Mã có lỗi dữ liệu, vui lòng liên hệ Ban Quản Trị.',
 };
 
+/**
+ * Đọc ngày đăng ký về mốc thời gian (ms), hoặc NaN nếu không đọc được.
+ *
+ * Bắt buộc tự đọc dạng "ngày/tháng/năm": hồ sơ cũ lưu bằng
+ * `toLocaleDateString('vi-VN')` (vd "9/12/2026" = 9 tháng 12). `Date.parse`
+ * hiểu chuỗi đó theo kiểu Mỹ (12 tháng 9), còn "25/10/2026" thì không đọc được
+ * — nên cùng một học viên lúc được miễn mã, lúc không, tuỳ ngày đăng ký và
+ * trình duyệt. Nhận cả Timestamp của Firestore ({ seconds }) và số ms.
+ */
+export function docNgayDangKy(value) {
+  if (value === null || value === undefined || value === '') return NaN;
+  if (typeof value === 'number') return Number.isFinite(value) ? value : NaN;
+  if (typeof value === 'object') {
+    if (typeof value.toMillis === 'function') return value.toMillis();
+    if (Number.isFinite(value.seconds)) return value.seconds * 1000;
+    return NaN;
+  }
+  const s = String(value).trim();
+  const vn = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if (vn) {
+    const [, d, m, y] = vn;
+    return Date.parse(`${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}T00:00:00+07:00`);
+  }
+  return Date.parse(s);
+}
+
 /** Học viên này thuộc lớp cũ, được miễn mã. */
 export function duocMienMa(user, moc = MOC_YEU_CAU_MA) {
   if (!user) return false;
 
-  const dangKyLuc = Date.parse(user.createdAt || '');
+  // Ngày tạo tài khoản của Firebase Auth đứng trước: nó giống hệt nhau trên
+  // mọi thiết bị. `createdAt` trong hồ sơ từng bị ghi đè theo ngày học gần
+  // nhất, nên dùng nó trước là máy cũ được miễn, máy mới bị bắt nhập mã.
+  const authLuc = docNgayDangKy(user.authCreatedAt);
+  const dangKyLuc = Number.isFinite(authLuc) ? authLuc : docNgayDangKy(user.createdAt);
 
   // KHÔNG đọc được ngày đăng ký thì MIỄN, không phải chặn.
   //

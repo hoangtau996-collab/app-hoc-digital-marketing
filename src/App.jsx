@@ -59,7 +59,7 @@ import {
   fetchAccessCodesByIds
 } from './firebase';
 import AccessCodeGate from './components/AccessCodeGate';
-import { tinhQuyenHoc } from './utils/accessCode';
+import { tinhQuyenHoc, chuanHoaMa } from './utils/accessCode';
 import { hasRealPhone } from './utils/industryOptions';
 import { sendGraduationEmail } from './utils/studentEmail';
 import { isModuleUnlocked, getGateMessage } from './utils/moduleGating';
@@ -395,6 +395,12 @@ export default function App() {
           name: typeof parsed.name === 'string' && parsed.name.trim() ? parsed.name : (typeof parsed.email === 'string' && parsed.email.includes('@') ? parsed.email.split('@')[0].toUpperCase() : 'HỌC VIÊN'),
           phone: typeof parsed.phone === 'string' ? parsed.phone : 'Chưa có SĐT',
           industry: typeof parsed.industry === 'string' ? parsed.industry : 'Digital Marketing',
+          // Giữ ngày đăng ký ngay từ nhịp đầu: thiếu nó thì phép tính miễn mã
+          // ra kết quả khác với lúc listener đăng nhập trả lời xong, và màn
+          // nhập mã loé lên rồi biến mất (hoặc ngược lại).
+          createdAt: typeof parsed.createdAt === 'string' ? parsed.createdAt : '',
+          authCreatedAt: typeof parsed.authCreatedAt === 'string' ? parsed.authCreatedAt : '',
+          avatarUrl: typeof parsed.avatarUrl === 'string' ? parsed.avatarUrl : '',
           // Luôn khởi tạo là 'student', KHÔNG đọc role từ localStorage.
           //
           // Đây chính là chỗ trước đây cho phép tự phong: chỉ cần sửa một dòng
@@ -501,6 +507,9 @@ export default function App() {
         // Trị, mà đó lại đúng là chỗ để đi sửa những hồ sơ thiếu này.
         setNeedsProfileCompletion(resolvedRole !== 'admin' && !hasRealPhone(knownPhone));
 
+        const authCreatedMs = Date.parse(user.metadata?.creationTime || '');
+        const authCreatedAt = Number.isFinite(authCreatedMs) ? new Date(authCreatedMs).toISOString() : '';
+
         const studentUser = {
           id: user.uid,
           email: user.email || (existingUser?.email || ''),
@@ -508,7 +517,18 @@ export default function App() {
           phone: existingUser?.phone || cloudProfile?.phone || 'Chưa cập nhật',
           industry: existingUser?.industry || cloudProfile?.industry || 'Digital Marketing',
           avatarUrl: existingUser?.avatarUrl || cloudProfile?.avatarUrl || '',
-          createdAt: existingUser?.createdAt || cloudProfile?.createdAt || new Date().toLocaleDateString('vi-VN'),
+          // Ngày đăng ký lấy từ Firebase Auth trước tiên — giống nhau trên mọi
+          // thiết bị. Trước đây máy mới (không có localStorage) đọc `createdAt`
+          // trên máy chủ, thứ đã bị ghi đè thành ngày học gần nhất, nên học
+          // viên lớp cũ bị bắt nhập mã trên laptop nhưng không bị trên điện
+          // thoại. `authCreatedAt` tách riêng để duocMienMa biết đâu là nguồn
+          // chắc chắn.
+          authCreatedAt,
+          createdAt:
+            authCreatedAt ||
+            (localMatchesUser ? existingUser?.createdAt : '') ||
+            cloudProfile?.createdAt ||
+            new Date().toISOString(),
           // Đây là NƠI DUY NHẤT cấp quyền quản trị trong toàn ứng dụng, và chỉ
           // cấp sau khi máy chủ xác nhận (xem resolveAdminRole).
           role: resolvedRole
@@ -522,20 +542,12 @@ export default function App() {
           localStorage.setItem('dmm_active_user', JSON.stringify(studentUser));
         } catch (e) {}
 
-        // Fetch cloud progress from Cloud Firestore.
-        // Hợp nhất chứ không ghi đè: học viên có thể đã học vài chuyên đề ở
-        // chế độ khách ngay trên máy này trước khi đăng nhập, ghi đè thẳng bằng
-        // dữ liệu đám mây sẽ xoá mất phần đó.
-        if (cloudProfile && Array.isArray(cloudProfile.completedModules)) {
-          setCompletedModules((prev) =>
-            Array.from(new Set([...(Array.isArray(prev) ? prev : []), ...cloudProfile.completedModules]))
-          );
-        }
-        if (cloudProfile && Array.isArray(cloudProfile.completedTradeModules)) {
-          setCompletedTradeModules((prev) =>
-            Array.from(new Set([...(Array.isArray(prev) ? prev : []), ...cloudProfile.completedTradeModules]))
-          );
-        }
+        // Tiến độ học KHÔNG hợp nhất ở đây nữa. Việc đó dồn về một chỗ duy
+        // nhất: effect "NẠP TIẾN ĐỘ" bên dưới, chạy theo tài khoản. Hợp nhất ở
+        // đây vô ích — ngay lượt commit sau, effect nạp đọc localStorage (máy
+        // mới thì rỗng) và đè mất phần vừa kéo về, rồi còn ghi mảng rỗng đó
+        // ngược lên máy chủ. Đó chính là lỗi "học trên điện thoại, mở laptop
+        // phải học lại từ đầu".
 
         // Kéo bản khảo sát từ đám mây về máy này. Cần bước này vì trạng thái
         // "đã làm khảo sát chưa" đọc từ localStorage: học viên đã trả lời trên
@@ -743,25 +755,64 @@ export default function App() {
     }
 
     setDangTaiQuyen(true);
-    const huy = listenToMyEnrollments(currentUser.email, (ds) => {
-      // `null` nghĩa là đọc hỏng. Để nguyên danh sách cũ thay vì xoá trắng:
-      // mạng chập chờn một nhịp không phải lý do để khoá người đang học.
-      if (ds !== null) setLuotNhapMa(ds);
-      setDangTaiQuyen(false);
-    });
-    return () => { if (typeof huy === 'function') huy(); };
+    // Listener của Firestore chết hẳn sau lỗi đầu tiên. Trước đây lỗi lúc mở
+    // trang (mạng 4G yếu, phiên đăng nhập chưa kịp nạp) là học viên có mã hợp
+    // lệ bị đập màn nhập mã cho tới khi tải lại trang — "khi hiện khi không".
+    // Nay đăng ký lại tối đa 3 lần, giữ trạng thái "đang tải" trong lúc thử.
+    let daDung = false;
+    let huyNghe = null;
+    let henGio = null;
+    let soLanThu = 0;
+    const nghe = () => {
+      huyNghe = listenToMyEnrollments(currentUser.email, (ds) => {
+        if (daDung) return;
+        if (ds !== null) {
+          soLanThu = 0;
+          setLuotNhapMa(ds);
+          setDangTaiQuyen(false);
+          return;
+        }
+        // `null` = đọc hỏng. Giữ nguyên danh sách cũ, không xoá trắng.
+        if (soLanThu < 3) {
+          soLanThu += 1;
+          if (typeof huyNghe === 'function') huyNghe();
+          henGio = setTimeout(nghe, 1500 * soLanThu);
+        } else {
+          setDangTaiQuyen(false);
+        }
+      });
+    };
+    nghe();
+    return () => {
+      daDung = true;
+      clearTimeout(henGio);
+      if (typeof huyNghe === 'function') huyNghe();
+    };
   }, [currentUser?.email]);
+
+  // Khoá theo DANH SÁCH MÃ chứ không theo mảng lượt nhập: mỗi snapshot là một
+  // mảng mới dù nội dung y hệt, phụ thuộc vào mảng là tải lại mã liên tục.
+  const khoaMaCanTai = [...new Set(luotNhapMa.map((l) => chuanHoaMa(l?.ma)).filter(Boolean))]
+    .sort()
+    .join(',');
+  const [khoaMaDaTai, setKhoaMaDaTai] = useState('');
 
   useEffect(() => {
     let huy = false;
-    const ds = luotNhapMa.map((l) => l.ma).filter(Boolean);
-    if (ds.length === 0) { setMaTheoId({}); return; }
+    if (!khoaMaCanTai) { setMaTheoId({}); setKhoaMaDaTai(''); return; }
 
-    fetchAccessCodesByIds(ds).then((ket) => {
-      if (!huy) setMaTheoId(ket);
+    fetchAccessCodesByIds(khoaMaCanTai.split(',')).then((ket) => {
+      if (huy) return;
+      setMaTheoId(ket);
+      setKhoaMaDaTai(khoaMaCanTai);
     });
     return () => { huy = true; };
-  }, [luotNhapMa]);
+  }, [khoaMaCanTai]);
+
+  // Đã có lượt nhập nhưng chưa đọc xong bản ghi mã. Thiếu cờ này thì giữa hai
+  // nhịp đó danh sách mã còn rỗng, phép tính ra "chưa có quyền" và màn nhập mã
+  // loé lên với chính người vừa có mã hợp lệ — trên 4G nhịp đó kéo dài vài giây.
+  const dangTaiMa = khoaMaCanTai !== khoaMaDaTai;
 
   const quyenHoc = tinhQuyenHoc({
     user: currentUser,
@@ -776,7 +827,7 @@ export default function App() {
   // Chặn đường vào học. Đứng SAU bước hoàn tất hồ sơ: hỏi số điện thoại trước
   // rồi mới hỏi mã, vì nếu mã hỏng thì Ban Quản Trị còn có đường gọi lại.
   const canNhapMa =
-    !!currentUser && !needsProfileCompletion && !dangTaiQuyen && !quyenHoc.duocVao;
+    !!currentUser && !needsProfileCompletion && !dangTaiQuyen && !dangTaiMa && !quyenHoc.duocVao;
 
 
   // Điều kiện bắt buộc để mở khoá Trade Marketing: hoàn thành TOÀN BỘ khoá
@@ -902,41 +953,72 @@ export default function App() {
   // tiến độ đó sang khoá của họ, và payload gửi lên Firestore cũng mang theo
   // luôn. Một người vừa tạo tài khoản có thể "tốt nghiệp" ngay mà chưa học buổi
   // nào, còn tiến độ thật của người kia thì bị nhân bản sai chỗ.
-  useEffect(() => {
-    const key = getProgressStorageKey(currentUser);
-    let loadedModules = [];
-    try {
-      const saved = localStorage.getItem(key);
-      const parsed = saved ? JSON.parse(saved) : [];
-      loadedModules = Array.isArray(parsed) ? parsed : [];
-    } catch (e) {
-      loadedModules = [];
-    }
-    setCompletedModules(loadedModules);
-    skipNextProgressSaveRef.current = true;
+  //
+  // ĐỒNG BỘ GIỮA CÁC THIẾT BỊ — lý do effect này chạy theo TÀI KHOẢN chứ không
+  // theo object `currentUser`:
+  //
+  // Bản trước phụ thuộc `[currentUser]`. Listener đăng nhập luôn dựng một
+  // object mới (cùng người), nên effect chạy lại, đọc localStorage — trên máy
+  // mới thì rỗng — đè mất tiến độ vừa kéo từ đám mây về, rồi còn ghi mảng rỗng
+  // ngược lên máy chủ. Hậu quả: học trên điện thoại, mở laptop là học lại từ
+  // đầu. Nay chỉ chạy khi thật sự đổi người, và luôn HỢP NHẤT máy + đám mây.
+  const progressOwnerKey = currentUser
+    ? `${currentUser.id || ''}|${normalizeEmail(currentUser.email)}`
+    : '';
 
+  useEffect(() => {
+    const user = currentUser;
+    const docMang = (key) => {
+      try {
+        const saved = localStorage.getItem(key);
+        const parsed = saved ? JSON.parse(saved) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    };
+
+    // Bước 1: tiến độ trên máy này, gán ngay để giao diện không phải chờ mạng.
+    setCompletedModules(docMang(getProgressStorageKey(user)));
+    setCompletedTradeModules(docMang(getTradeProgressStorageKey(user)));
+    skipNextProgressSaveRef.current = true;
+    skipNextTradeSaveRef.current = true;
+    setSelectedTradeModuleId(null);
+
+    if (!user) return undefined;
+
+    // Bước 2: kéo tiến độ trên đám mây về và HỢP NHẤT (không ghi đè). Dùng
+    // dạng hàm để giữ cả bài học viên vừa hoàn thành trong lúc chờ mạng.
+    // Mảng mới kích hoạt các effect lưu bên dưới: chúng ghi bản hợp nhất xuống
+    // máy và đẩy phần chỉ máy này có lên đám mây (arrayUnion — chỉ cộng thêm),
+    // đồng thời đăng ký hồ sơ học viên như trước.
+    let huy = false;
+    const hop = (prev, them) =>
+      Array.from(new Set([...(Array.isArray(prev) ? prev : []), ...them]));
+    getUserProgressFromCloud(user.id, user.email).then((cloud) => {
+      if (huy) return;
+      const cloudMain = Array.isArray(cloud?.completedModules) ? cloud.completedModules : [];
+      const cloudTrade = Array.isArray(cloud?.completedTradeModules) ? cloud.completedTradeModules : [];
+      setCompletedModules((prev) => hop(prev, cloudMain));
+      setCompletedTradeModules((prev) => hop(prev, cloudTrade));
+    });
+    return () => { huy = true; };
+    // Cố ý chỉ phụ thuộc `progressOwnerKey` — xem giải thích ở trên.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [progressOwnerKey]);
+
+  // Ghi hồ sơ đang đăng nhập xuống máy mỗi khi hồ sơ đổi (ảnh, tên...). Tách
+  // riêng khỏi effect nạp tiến độ để đổi hồ sơ không kéo theo nạp lại tiến độ.
+  useEffect(() => {
     try {
       if (currentUser) {
         localStorage.setItem('dmm_active_user', JSON.stringify(currentUser));
         localStorage.setItem('dmm_student_name', currentUser.name);
-
-        // Dùng `loadedModules` chứ không dùng biến state `completedModules`:
-        // trong lượt chạy này state vẫn đang giữ giá trị của tài khoản trước.
-        let loadedTrade = [];
-        try {
-          const t = localStorage.getItem(getTradeProgressStorageKey(currentUser));
-          const p = t ? JSON.parse(t) : [];
-          loadedTrade = Array.isArray(p) ? p : [];
-        } catch (e) {}
-        recordStudentAccountToCloud(buildStudentPayload(currentUser, {
-          completedModules: loadedModules,
-          completedTradeModules: loadedTrade
-        }));
       } else {
         localStorage.removeItem('dmm_active_user');
       }
     } catch (e) {
-      console.error("Error loading user progress", e);
+      console.error("Error persisting active user", e);
     }
   }, [currentUser]);
 
@@ -975,21 +1057,8 @@ export default function App() {
     }
   }, [completedModules, currentUser]);
 
-  // Nạp tiến độ Trade của đúng tài khoản đang đăng nhập.
-  // LUÔN gán state kể cả khi chưa có dữ liệu lưu — nếu chỉ gán khi tìm thấy,
-  // học viên mới trên máy dùng chung sẽ giữ nguyên tiến độ của người trước rồi
-  // effect lưu bên dưới ghi đè tiến độ đó sang khoá của họ.
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem(getTradeProgressStorageKey(currentUser));
-      const parsed = saved ? JSON.parse(saved) : [];
-      setCompletedTradeModules(Array.isArray(parsed) ? parsed : []);
-    } catch (e) {
-      setCompletedTradeModules([]);
-    }
-    skipNextTradeSaveRef.current = true;
-    setSelectedTradeModuleId(null);
-  }, [currentUser]);
+  // (Nạp tiến độ Trade đã gộp vào effect "ĐỒNG BỘ GIỮA CÁC THIẾT BỊ" ở trên,
+  // cùng cờ bỏ qua và cùng bước hợp nhất với đám mây.)
 
   // Lưu tiến độ Trade, đồng bộ lên Firestore để đổi máy không mất.
   useEffect(() => {
@@ -2277,7 +2346,13 @@ export default function App() {
               // trước đây cũng rơi vào đây và đọc thấy "mã của bạn chỉ mở khoá
               // Trade" — một câu sai với người chưa có mã nào. Khách được xem
               // tổng quan; bấm vào chuyên đề thì cổng đăng nhập lo phần còn lại.
-              currentUser && !duocHocMain ? (
+              // Đang đọc quyền học (mạng chậm): báo đúng là đang kiểm tra, thay
+              // vì hiện câu "mã chưa mở khoá" sai với người có mã hợp lệ.
+              currentUser && !duocHocMain && (dangTaiQuyen || dangTaiMa) ? (
+                <div className="max-w-xl mx-auto text-center py-16 px-6 text-sm text-slate-300">
+                  Đang kiểm tra quyền học của bạn...
+                </div>
+              ) : currentUser && !duocHocMain ? (
                 <div className="max-w-xl mx-auto text-center py-16 px-6 space-y-4">
                   <div className="text-5xl">🔒</div>
                   <h2 className="text-xl font-extrabold text-white">

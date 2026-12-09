@@ -32,8 +32,34 @@ import {
   orderBy,
   limit,
   where,
-  runTransaction
+  runTransaction,
+  arrayUnion
 } from 'firebase/firestore';
+
+/**
+ * Danh sách id chuyên đề sạch: chỉ giữ chuỗi/số, bỏ trùng.
+ */
+function danhSachChuyenDe(value) {
+  if (!Array.isArray(value)) return [];
+  return [...new Set(value.filter((v) => typeof v === 'string' || typeof v === 'number'))];
+}
+
+/**
+ * Ngày tạo tài khoản theo Firebase Auth — nguồn DUY NHẤT đáng tin, giống hệt
+ * nhau trên mọi thiết bị.
+ *
+ * Vì sao cần: `createdAt` trước đây bị ghi lại bằng "bây giờ" ở MỖI lượt lưu
+ * tiến độ, nên trên máy chủ nó trôi dần thành ngày học gần nhất. Điện thoại
+ * đọc ngày cũ trong localStorage → được miễn mã (lớp cũ); máy tính mới đọc
+ * ngày đã trôi trên máy chủ → bị bắt nhập mã. Đó là lý do màn mã kích hoạt
+ * "khi hiện khi không" tuỳ thiết bị.
+ */
+function ngayTaoTaiKhoanAuth(cleanEmail) {
+  const u = auth.currentUser;
+  if (!u || String(u.email || '').trim().toLowerCase() !== cleanEmail) return '';
+  const t = Date.parse(u.metadata?.creationTime || '');
+  return Number.isFinite(t) ? new Date(t).toISOString() : '';
+}
 
 // Default Firebase Configuration for P MARCOM Academy
 // Support environment variables VITE_FIREBASE_* with fallback defaults
@@ -345,10 +371,21 @@ export async function recordStudentAccountToCloud(studentData) {
     email: cleanEmail,
     industry: studentData.industry || 'Kinh doanh',
     avatarUrl: studentData.avatarUrl || '',
-    completedModules: Array.isArray(studentData.completedModules) ? studentData.completedModules : [],
-    createdAt: studentData.createdAt || new Date().toISOString(),
     updatedAt: new Date().toISOString()
   };
+
+  // Ngày đăng ký: ưu tiên ngày tạo tài khoản của Firebase Auth. KHÔNG còn tự
+  // điền "bây giờ" khi thiếu — chính cái mặc định đó làm ngày đăng ký trên máy
+  // chủ trôi theo mỗi lượt học (xem ngayTaoTaiKhoanAuth).
+  const createdAt = ngayTaoTaiKhoanAuth(cleanEmail) || studentData.createdAt || '';
+  if (createdAt) payload.createdAt = createdAt;
+
+  // Tiến độ chỉ CỘNG THÊM, không bao giờ ghi đè.
+  //
+  // Trước đây gửi nguyên mảng của máy hiện tại: máy tính mới đăng nhập (mảng
+  // rỗng) ghi đè luôn tiến độ đã học trên điện thoại — học viên bị bắt học lại
+  // từ đầu. Firestore dùng arrayUnion; mảng rỗng thì không gửi gì.
+  const daHoc = danhSachChuyenDe(studentData.completedModules);
 
   // Chỉ ghi kèm `role` khi tài khoản đang là quản trị viên.
   //
@@ -366,27 +403,40 @@ export async function recordStudentAccountToCloud(studentData) {
     let usersList = existingStr ? JSON.parse(existingStr) : [];
     const index = usersList.findIndex(u => u.email && u.email.toLowerCase() === cleanEmail);
     if (index >= 0) {
-      usersList[index] = { ...usersList[index], ...payload };
+      const cu = usersList[index];
+      usersList[index] = {
+        ...cu,
+        ...payload,
+        completedModules: danhSachChuyenDe([...danhSachChuyenDe(cu.completedModules), ...daHoc])
+      };
     } else {
-      usersList.push(payload);
+      usersList.push({ ...payload, completedModules: daHoc });
     }
     localStorage.setItem('dmm_users_db', JSON.stringify(usersList));
   } catch (e) {}
 
   // 2. Direct Cloud REST API Sync
+  //
+  // PATCH chứ không PUT: PUT thay cả nút, xoá mất các trường máy này không gửi.
+  // Chỉ gửi kèm tiến độ khi có — bản sao lưu này không làm được arrayUnion.
   try {
+    const restBody = JSON.stringify(daHoc.length > 0 ? { ...payload, completedModules: daHoc } : payload);
     fetch(`${PUBLIC_SYNC_URL}/${safeId}.json`, {
-      method: 'PUT',
+      method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
+      body: restBody
     }).catch(() => {});
 
     fetch(`${PUBLIC_SYNC_URL_ALT}/${safeId}.json`, {
-      method: 'PUT',
+      method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
+      body: restBody
     }).catch(() => {});
   } catch (e) {}
+
+  const firestorePayload = daHoc.length > 0
+    ? { ...payload, completedModules: arrayUnion(...daHoc) }
+    : payload;
 
   // 3. Cloud Firestore Native Writes
   //
@@ -395,10 +445,10 @@ export async function recordStudentAccountToCloud(studentData) {
   // học viên yên tâm bỏ đi còn hồ sơ chỉ nằm ở localStorage máy họ — quản trị
   // viên không bao giờ thấy, và không ai biết là đã mất.
   try {
-    await setDoc(doc(db, 'students', safeId), payload, { merge: true });
-    await setDoc(doc(db, 'registrations', safeId), payload, { merge: true });
+    await setDoc(doc(db, 'students', safeId), firestorePayload, { merge: true });
+    await setDoc(doc(db, 'registrations', safeId), firestorePayload, { merge: true });
     if (studentData.id && studentData.id !== safeId) {
-      await setDoc(doc(db, 'students', studentData.id), payload, { merge: true });
+      await setDoc(doc(db, 'students', studentData.id), firestorePayload, { merge: true });
     }
     console.log("🟢 Đã ghi hồ sơ học viên lên Firestore:", cleanEmail);
     return { ok: true };
@@ -1110,14 +1160,16 @@ export async function saveUserProgressToCloud(userId, progressData) {
     ? progressData.email.trim().toLowerCase().replace(/[^a-z0-9]/g, '_') 
     : userId;
 
+  const daHoc = danhSachChuyenDe(progressData?.completedModules);
+  const daHocTrade = danhSachChuyenDe(progressData?.completedTradeModules);
+
   try {
-    if (progressData.email) {
-      const cleanEmail = progressData.email.trim().toLowerCase();
+    if (progressData.email && daHoc.length > 0) {
       fetch(`${PUBLIC_SYNC_URL}/${safeId}.json`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          completedModules: progressData.completedModules || [],
+          completedModules: daHoc,
           updatedAt: new Date().toISOString()
         })
       }).catch(() => {});
@@ -1125,11 +1177,17 @@ export async function saveUserProgressToCloud(userId, progressData) {
   } catch (e) {}
 
   try {
+    // Tiến độ chỉ cộng thêm (arrayUnion) — một máy có ít bài hơn không bao giờ
+    // xoá được bài đã học trên máy khác. Bỏ `createdAt`: ngày đăng ký do
+    // recordStudentAccountToCloud lo, ghi ở đây là làm nó trôi theo ngày học.
+    // eslint-disable-next-line no-unused-vars
+    const { completedModules: _m, completedTradeModules: _t, createdAt: _c, ...hoSo } = progressData;
+    const payload = { ...hoSo, updatedAt: serverTimestamp() };
+    if (daHoc.length > 0) payload.completedModules = arrayUnion(...daHoc);
+    if (daHocTrade.length > 0) payload.completedTradeModules = arrayUnion(...daHocTrade);
+
     const userDocRef = doc(db, 'students', safeId);
-    await setDoc(userDocRef, {
-      ...progressData,
-      updatedAt: serverTimestamp()
-    }, { merge: true });
+    await setDoc(userDocRef, payload, { merge: true });
   } catch (e) {
     console.warn("Failed to save progress to Cloud Firestore", e);
   }
@@ -1149,17 +1207,30 @@ export async function getUserProgressFromCloud(userId, email) {
   const emailKey = cleanEmailKey(email);
   const candidates = [...new Set([userId, emailKey && emailKey.replace(/[^a-z0-9]/g, '_')].filter(Boolean))];
 
-  try {
-    for (const id of candidates) {
+  // Đọc TẤT CẢ các tài liệu rồi gộp, không dừng ở tài liệu đầu tiên tìm thấy.
+  //
+  // Một học viên có hai tài liệu: theo uid và theo email. Tiến độ khoá Trade
+  // chỉ ghi vào tài liệu theo email, nên dừng ở tài liệu uid (đứng trước) là
+  // máy mới không bao giờ thấy tiến độ Trade. Mỗi lượt đọc bọc lỗi riêng: một
+  // tài liệu bị từ chối không được kéo theo cả tài liệu kia.
+  const docs = [];
+  for (const id of candidates) {
+    try {
       const docSnap = await getDoc(doc(db, 'students', id));
-      if (docSnap.exists()) {
-        return docSnap.data();
-      }
+      if (docSnap.exists()) docs.push({ id, data: docSnap.data() || {} });
+    } catch (e) {
+      console.warn("Failed to fetch cloud progress for", id, e);
     }
-  } catch (e) {
-    console.warn("Failed to fetch cloud progress, fallback to cache", e);
   }
-  return null;
+  if (docs.length === 0) return null;
+
+  // Trường hồ sơ: tài liệu theo email là bản chính, đè lên bản theo uid.
+  const emailId = emailKey && emailKey.replace(/[^a-z0-9]/g, '_');
+  docs.sort((a, b) => (a.id === emailId ? 1 : 0) - (b.id === emailId ? 1 : 0));
+  const merged = Object.assign({}, ...docs.map((d) => d.data));
+  merged.completedModules = danhSachChuyenDe(docs.flatMap((d) => danhSachChuyenDe(d.data.completedModules)));
+  merged.completedTradeModules = danhSachChuyenDe(docs.flatMap((d) => danhSachChuyenDe(d.data.completedTradeModules)));
+  return merged;
 }
 
 /**
@@ -1870,12 +1941,18 @@ export async function fetchAccessCodesByIds(danhSachMa) {
   await Promise.all(
     ds.map(async (code) => {
       if (!code) return;
-      try {
-        const snap = await getDoc(doc(db, MA_COLLECTION, code));
-        if (snap.exists()) ket[code] = doiRaMa(code, snap.data());
-      } catch (e) {
-        // Đọc hỏng thì để trống. accessCode.js coi mã không đọc được là mã
-        // chết, tức là chặn — sai theo hướng chặt, đúng như ý đồ ở đó.
+      // Thử lại một lần khi lỗi mạng: một nhịp 4G chập chờn trước đây đủ làm
+      // mã hợp lệ bị coi là mã chết, và học viên đang học bị đập màn nhập mã.
+      for (let lan = 0; lan < 2; lan += 1) {
+        try {
+          const snap = await getDoc(doc(db, MA_COLLECTION, code));
+          if (snap.exists()) ket[code] = doiRaMa(code, snap.data());
+          return;
+        } catch (e) {
+          // Đọc hỏng cả hai lần thì để trống. accessCode.js coi mã không đọc
+          // được là mã chết, tức là chặn — sai theo hướng chặt, đúng ý đồ ở đó.
+          if (lan === 0) await new Promise((r) => setTimeout(r, 1200));
+        }
       }
     })
   );
