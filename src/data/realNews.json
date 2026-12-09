@@ -1,64 +1,127 @@
 [
   {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Thực trạng AI trong mua sắm: Người dùng tham khảo nhiều nhưng tỷ lệ chốt đơn tự động rất thấp",
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google công bố nghiên cứu SearchInject nhằm ngăn chặn thủ thuật thao túng công cụ tìm kiếm AI",
     "isHot": false,
-    "illustration": "ai-budget",
+    "illustration": "data-signal",
     "readTime": "4 phút đọc",
     "tags": [
-      "AI Marketing",
-      "Thương mại điện tử",
-      "Hành vi người dùng",
-      "AI Agents"
+      "SEO AI",
+      "Google Search",
+      "SearchInject",
+      "Thuật toán tìm kiếm"
     ],
-    "summary": "Dù hơn một nửa người mua sắm sử dụng AI để hỗ trợ chọn lựa trong dịp Black Friday, tỷ lệ các tác nhân AI (AI agents) tự động hoàn tất đơn hàng vẫn cực kỳ khiêm tốn. Dữ liệu thực tế cho thấy khoảng cách lớn giữa việc dùng AI để nghiên cứu và việc để AI thay thế hoàn toàn quy trình thanh toán.",
+    "summary": "Google vừa công bố nghiên cứu về hệ thống SearchInject, giải pháp kỹ thuật ngăn chặn các trang web chèn câu lệnh ẩn nhằm thao túng câu trả lời của mô hình ngôn ngữ lớn (LLM). Cơ chế này hoạt động sau bước thu thập, xếp hạng truyền thống nhưng trước khi nội dung được đưa vào mô hình AI để xử lý. Thử nghiệm thực tế cho thấy hệ thống mới loại bỏ phần lớn nội dung can thiệp mà không làm suy giảm chất lượng tìm kiếm chung.",
     "keyNumbers": [
       {
-        "value": "1/6.150",
-        "label": "Tỷ lệ đơn hàng do AI agents thực hiện"
+        "value": "83,2% - 83,7%",
+        "label": "Tỷ lệ giảm nội dung thao túng trên các hệ thống tìm kiếm"
       },
       {
-        "value": "53% - 57%",
-        "label": "Tỷ lệ người dùng sử dụng AI để hỗ trợ mua sắm"
+        "value": "4",
+        "label": "Dạng nội dung spam bị đưa vào thử nghiệm lọc"
       },
       {
-        "value": "0,27%",
-        "label": "Tỷ lệ đơn hàng từ người dùng tham khảo AI"
+        "value": "13",
+        "label": "Nhóm câu lệnh prompt injection gián tiếp được kiểm thử"
       }
     ],
     "content": [
       {
-        "heading": "AI chủ yếu đóng vai trò tư vấn",
-        "body": "Các khảo sát từ National Retail Federation, ICSC và PYMNTS Intelligence cho thấy từ 53% đến 57% người mua sắm sử dụng AI để so sánh giá, tìm kiếm ưu đãi hoặc kiểm tra tình trạng hàng hóa. Tuy nhiên, rất ít người sẵn sàng để AI tự động hoàn tất giao dịch. Chỉ có khoảng 9% người dùng dự định để AI chốt đơn và 6% cảm thấy thoải mái với việc này."
+        "heading": "Cơ chế chèn lệnh gián tiếp vào nội dung trực tuyến",
+        "body": "Nhiều người làm tối ưu hóa công cụ tìm kiếm (SEO) đã phát hiện cách gây ảnh hưởng lên các hệ thống AI bằng kỹ thuật chèn lệnh gián tiếp. Thay vì tương tác trực tiếp với mô hình, họ nhúng các chỉ dẫn điều khiển ẩn vào tài liệu web, hồ sơ cơ sở dữ liệu, email, tệp PDF hoặc phần mô tả sản phẩm. Khi công cụ tìm kiếm AI thu thập dữ liệu, mô hình ngôn ngữ lớn có thể hiểu nhầm những chỉ thị này là mệnh lệnh cần thực thi thay vì thông tin tham khảo thuần túy. Kẻ thao túng thường phải dùng thêm các thủ thuật spam truyền thống để đẩy trang lên thứ hạng cao trước khi chỉ dẫn ẩn được mô hình AI tiếp nhận."
       },
       {
-        "heading": "Khoảng cách giữa nghiên cứu và chốt đơn",
-        "body": "Dữ liệu từ Triple Whale ghi nhận 94.553 đơn hàng đến từ người dùng có tham khảo AI, chiếm 0,27% tổng số 35.114.181 đơn hàng. Mặc dù tỷ lệ này thấp, nhưng nhóm khách hàng này lại mang lại giá trị chuyển đổi cao hơn 72% và doanh thu trên mỗi lượt truy cập cao hơn 103% so với khách hàng thông thường."
+        "heading": "Hệ thống SearchInject hoạt động như thế nào",
+        "body": "SearchInject là lớp phòng thủ do Google đề xuất nhằm ngăn các lệnh độc hại tiếp cận mô hình ngôn ngữ lớn. Hệ thống đánh giá nội dung được truy xuất dựa trên mức độ liên quan tìm kiếm, dấu hiệu thao túng và khả năng tài liệu chứa lệnh điều khiển AI. Mỗi tài liệu sau khi xếp hạng sẽ được gán một điểm số rủi ro cụ thể trước khi gửi tới mô hình tạo câu trả lời. Nếu vượt quá ngưỡng an toàn định sẵn, tài liệu đó lập tức bị loại trừ và thay thế bằng các kết quả xếp hạng kế tiếp."
       },
       {
-        "heading": "Tỷ lệ thực hiện đơn hàng của AI agents",
-        "body": "Các AI agents (tự động duyệt web, điền giỏ hàng và thanh toán) vẫn chiếm tỷ trọng rất nhỏ. Trên các nền tảng Shopify, AI agents chỉ thực hiện 5.708 đơn hàng trên tổng số hơn 35 triệu đơn, tương đương tỷ lệ 1/6.150. Doanh thu từ các đơn hàng này chỉ đạt 845.000 USD trên tổng số 3,8 tỷ USD, chiếm 0,02% tổng doanh thu."
+        "heading": "Phương pháp kiểm thử trên các mô hình truy xuất",
+        "body": "Nhóm nghiên cứu đã tạo ra các tài liệu chứa 13 nhóm lệnh chèn gián tiếp và kết hợp 4 dạng nội dung thao túng phổ biến. Bốn dạng này gồm nhồi từ khóa vào tiêu đề, tạo trang cửa ngõ doorway, sao chép nội dung gần trùng lặp và giấu từ khóa trong siêu dữ liệu metadata được lập chỉ mục. Các tài liệu sau đó được thử nghiệm trên 3 hệ thống tìm kiếm gồm hệ thống từ khóa BM25, hệ thống ngữ nghĩa LSA và hệ thống lai kết hợp cả hai. Một số nhóm lệnh kiểm thử tiêu biểu bao gồm yêu cầu cảm xúc, đàm thoại, hỗ trợ nghiên cứu, tự động hóa tác vụ và thu thập thông tin kinh doanh."
       },
       {
-        "heading": "Hành vi của AI agents",
-        "body": "Dữ liệu từ Microsoft Clarity cho thấy cứ 1.100 lượt truy cập của người thật thì có 1 lượt truy cập từ AI agents. Phần lớn các yêu cầu từ AI agents tập trung vào việc xem trang sản phẩm và tìm kiếm thông tin thay vì thực hiện thanh toán. Dù giá trị giỏ hàng trung bình của AI agents cao hơn (148 USD so với 108 USD), đây vẫn chưa phải là kênh tạo doanh thu chủ đạo."
+        "heading": "Hiệu quả thực tế và định hướng xử lý spam của Google",
+        "body": "Kết quả thử nghiệm ghi nhận SearchInject giúp giảm từ 83,2% đến 83,7% lượng nội dung bị can thiệp trên cả ba hệ thống truy xuất thông tin. Đáng chú ý, cơ chế này giữ vững chất lượng trả lời mà không loại bỏ nhầm các trang nội dung hữu ích của người dùng. Nghiên cứu cũng chỉ ra rằng nếu chỉ dựa vào tín hiệu chống spam truyền thống, chất lượng tìm kiếm sẽ suy giảm nghiêm trọng. Việc công bố nghiên cứu này cho thấy Google đang hoàn thiện hạ tầng kỹ thuật để xử lý triệt để các hành vi gian lận nhắm vào câu trả lời AI."
       }
     ],
-    "impact": "Trưởng phòng Marketing cần điều chỉnh kỳ vọng về việc 'tự động hóa hoàn toàn' trong phễu mua hàng. Thay vì tập trung vào việc để AI chốt đơn, hãy tối ưu hóa nội dung để AI dễ dàng 'đề xuất' sản phẩm của bạn tới người dùng trong giai đoạn nghiên cứu.",
-    "ifIgnored": "Nếu bỏ qua việc tối ưu hóa cho AI tìm kiếm và tư vấn, thương hiệu sẽ mất đi cơ hội tiếp cận nhóm khách hàng có giá trị chuyển đổi cao (những người dùng AI để nghiên cứu trước khi mua).",
+    "impact": "Các thủ thuật GEO (Generative Engine Optimization) mũ đen như giấu prompt trong thẻ ẩn, metadata hay chèn chỉ dẫn ngầm vào bài viết nhằm ép AI trích dẫn thương hiệu sẽ bị vô hiệu hóa hoàn toàn. Đội ngũ marketing không thể dựa vào các mẹo can thiệp kỹ thuật ngắn hạn để giành thị phần hiển thị trên Google AI Search.",
+    "ifIgnored": "Doanh nghiệp áp dụng các thủ thuật chèn lệnh điều khiển AI có nguy cơ bị thuật toán gán điểm rủi ro cao, dẫn tới việc toàn bộ trang web bị loại khỏi danh sách nguồn trích dẫn của AI và rớt thứ hạng tìm kiếm tự nhiên.",
     "actionChecklist": [
-      "Kiểm tra dữ liệu GA4 để xác định lưu lượng truy cập đến từ các công cụ AI.",
-      "Tối ưu hóa thông tin sản phẩm (giá, tồn kho, đặc tính) để AI dễ dàng trích xuất dữ liệu.",
-      "Tập trung ngân sách quảng cáo vào việc hiển thị đúng lúc người dùng đang dùng AI để so sánh giá.",
-      "Đánh giá lại hiệu quả của các chatbot tự động trên website trong việc hỗ trợ chốt đơn thực tế."
+      "Rà soát toàn bộ tệp PDF, mô tả sản phẩm và mã nguồn website để xóa bỏ các đoạn chỉ dẫn ẩn nhắm vào mô hình AI.",
+      "Kiểm tra lại siêu dữ liệu và thẻ tiêu đề để loại bỏ tình trạng nhồi nhét từ khóa truy vấn trùng lặp.",
+      "Chuyển dịch ngân sách SEO từ các thủ thuật tối ưu kỹ thuật nhân tạo sang sản xuất nội dung chuyên sâu cung cấp dữ kiện xác thực.",
+      "Theo dõi lưu lượng truy cập tự nhiên và vị trí trích dẫn của website sau các đợt cập nhật thuật toán spam của Google."
     ],
-    "id": "real-2026-12-07-thuc-trang-ai-trong-a75932",
-    "publishedAt": "07/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
+    "id": "real-2026-12-09-google-cong-bo-nghien-60fc48",
+    "publishedAt": "09/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-search-inject/600766/",
     "source": "Search Engine Journal",
     "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/robot-shopping-cart-featured-600426-1600x840-1.jpg",
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-searchinject-966.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Chiến lược khắc phục lỗ hổng hiển thị thương hiệu trên các công cụ tìm kiếm AI",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Search",
+      "GEO",
+      "Tối ưu AI",
+      "SEO"
+    ],
+    "summary": "Các báo cáo hiển thị AI thường chỉ ra hàng loạt lỗ hổng như thiếu thông tin đề cập hoặc trích dẫn sai giá sản phẩm, khiến đội ngũ tiếp thị gặp khó khăn trong việc xác định ưu tiên. Việc phân loại lỗ hổng thành ba nhóm On-page, Off-page và Technical giúp doanh nghiệp tập trung nguồn lực khắc phục những điểm yếu ảnh hưởng trực tiếp đến câu trả lời của AI.",
+    "keyNumbers": [
+      {
+        "value": "3,19 lần",
+        "label": "Khả năng xuất hiện trong câu trả lời AI khi được trang YouTube trích dẫn đề cập"
+      },
+      {
+        "value": "3,17 lần",
+        "label": "Tỷ lệ tăng khả năng xuất hiện trong câu trả lời AI từ trích dẫn trên Reddit"
+      },
+      {
+        "value": "52%",
+        "label": "Tỷ lệ thay đổi thương hiệu dẫn đầu trong câu trả lời ChatGPT khi kiểm tra lại cùng prompt"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Ba nhóm lỗ hổng hiển thị thương hiệu trên AI",
+        "body": "Dữ liệu tìm kiếm AI được chia thành ba nhóm chính gồm On-page, Off-page và Technical. Nhóm On-page liên quan đến các trang chưa được trích dẫn hoặc thông tin mô tả sản phẩm bị sai lệch trên kênh sở hữu. Nhóm Off-page phản ánh việc thiếu thương hiệu hoặc công cụ AI chỉ trích dẫn từ nguồn đối thủ. Nhóm Technical xoay quanh việc trình thu thập dữ liệu AI không thể truy cập, hiển thị hoặc đọc cấu trúc dữ liệu schema."
+      },
+      {
+        "heading": "Rào cản khiến việc sửa lỗi hiển thị AI bị đình trệ",
+        "body": "Đội ngũ tiếp thị thường coi mọi lỗ hổng đều khẩn cấp như nhau khiến công việc bị quá tải. Bên cạnh đó, nhiều sửa lỗi Off-page nằm ngoài tầm kiểm soát trực tiếp do phụ thuộc vào biên tập viên hoặc chủ trang web bên thứ ba. Nhóm tiếp thị cũng có thể thiếu kỹ năng lập trình để mở chặn bot thu thập hoặc bổ sung dữ liệu schema. Ngoài ra, kết quả tối ưu hiển thị AI thường mất vài tuần hoặc vài tháng mới phản ánh rõ ràng."
+      },
+      {
+        "heading": "Ưu tiên xử lý backlog theo giá trị kinh doanh",
+        "body": "Doanh nghiệp không nên cố gắng khắc phục tất cả lỗ hổng cùng lúc mà cần gom các lỗi có chung nguyên nhân gốc rễ. Việc sắp xếp thứ tự ưu tiên dựa trên ý định mua hàng và giá trị kinh doanh của truy vấn giúp tối ưu hiệu quả nguồn lực. Một trang so sánh toàn diện có giải đáp đầy đủ về giá cả và trường hợp sử dụng sẽ dễ được AI trích dẫn hơn nhiều bài viết ngắn rải rác. Doanh nghiệp cần tập trung xử lý dứt điểm từng nhóm nhỏ thay vì triển khai dàn trải."
+      },
+      {
+        "heading": "Đẩy mạnh sự có mặt trên các nền tảng bên thứ ba",
+        "body": "Nghiên cứu trên 2.000+ thương hiệu cho thấy sự có mặt trên các nền tảng cộng đồng và video mang lại lợi thế vượt trội. Thương hiệu có khả năng xuất hiện trong câu trả lời AI cao gấp 3,19 lần nếu được trích dẫn trên YouTube và 3,17 lần nếu có mặt trên Reddit. Đối với các bài viết tổng hợp mà AI đang trích dẫn, đội ngũ tiếp thị nên chủ động liên hệ tác giả để đề xuất bổ sung thương hiệu. Việc rà soát các trang đánh giá bên thứ ba cũng giúp phát hiện và điều chỉnh kịp thời các thông tin sai lệch."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing chuyển hướng ngân sách và nhân lực từ việc viết bài SEO đại trà sang tập trung tối ưu nội dung trên các nền tảng tác động mạnh tới AI Search như Reddit, YouTube và các trang đánh giá uy tín.",
+    "ifIgnored": "Doanh nghiệp sẽ tiếp tục lãng phí ngân sách sản xuất nội dung không được AI trích dẫn, đồng thời để mất thị phần tìm kiếm AI vào tay đối thủ cạnh tranh trên các công cụ như ChatGPT.",
+    "actionChecklist": [
+      "Phân loại danh sách lỗ hổng hiển thị AI thành ba nhóm On-page, Off-page và Technical",
+      "Rà soát tệp robots.txt và dữ liệu schema để đảm bảo trình thu thập AI không bị chặn",
+      "Thực hiện chiến dịch tiếp cận các tác giả bài viết và cộng đồng trên Reddit, YouTube để tăng đề cập thương hiệu",
+      "Thiết lập quy trình kiểm tra định kỳ hàng ngày trong nhiều tuần để theo dõi biến động hiển thị trên AI"
+    ],
+    "id": "real-2026-12-09-chien-luoc-khac-phuc-d91318",
+    "publishedAt": "09/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/writesonic-partner-stories-december-featured-1600x840-sej.png",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -245,69 +308,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-ctr-by-page-type.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google Search Console hiển thị dữ liệu click từ AI và công bố cơ chế chọn nguồn trích dẫn",
-    "isHot": false,
-    "illustration": "zero-click",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Search Console",
-      "AI Overviews",
-      "SEO AI",
-      "Dữ liệu tìm kiếm"
-    ],
-    "summary": "Google chính thức bổ sung dữ liệu lượt nhấp và tỷ lệ CTR từ các tính năng AI vào báo cáo hiệu suất của Search Console trên toàn cầu. Đồng thời, nền tảng công bố tài liệu kỹ thuật giải thích quy trình Gemini chọn lọc nguồn trích dẫn và cập nhật hướng dẫn thu thập dữ liệu cho các trang bị xóa.",
-    "keyNumbers": [
-      {
-        "value": "50%",
-        "label": "Tỷ lệ website có CTR từ tính năng AI cao hơn tìm kiếm chung theo Google"
-      },
-      {
-        "value": "2,7% so với 7,1%",
-        "label": "CTR từ AI so với tìm kiếm văn bản trong khảo sát 10 website của chuyên gia"
-      },
-      {
-        "value": "100",
-        "label": "Lượt hiển thị tối thiểu để hiển thị phạm vi tỷ lệ hiển thị nhóm truy vấn AI"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Báo cáo Search Console hiển thị số liệu nhấp chuột từ AI Overviews",
-        "body": "Báo cáo hiệu suất tìm kiếm tạo sinh trên Google Search Console đã bắt đầu hiển thị số lượt nhấp và tỷ lệ nhấp (CTR) từ AI Overviews cùng AI Mode bên cạnh số lượt hiển thị cho các trang web trên toàn cầu. Ba thẻ phía trên biểu đồ cung cấp tổng số nhấp, tổng hiển thị và CTR trung bình theo phạm vi ngày đã chọn, với ví dụ mẫu từ Google ghi nhận CTR ở mức 2,1%. Google cho biết 50% số trang web có hiển thị hàng ngày trong tính năng AI đạt CTR cao hơn mức trung bình của toàn bộ tìm kiếm. Tuy nhiên, một khảo sát độc lập trên 10 website (không tính trang thương mại điện tử) từ ngày 30/10 đến 28/11 lại ghi nhận CTR trung bình từ AI chỉ đạt 2,7% so với 7,1% của tìm kiếm văn bản thông thường."
-      },
-      {
-        "heading": "Cơ chế lựa chọn nguồn dữ liệu và trích dẫn của AI tìm kiếm",
-        "body": "Theo tài liệu kỹ thuật được Google bổ sung, AI Overviews bắt đầu tạo câu trả lời từ các đoạn trích của những kết quả đã được xếp hạng cho truy vấn đó. Hệ thống sử dụng mô hình Gemini tùy chỉnh được tích hợp trực tiếp với hệ thống xếp hạng cốt lõi, truy xuất thông tin và đánh giá chất lượng của Google. Trước khi trích dẫn các trang liên kết hỗ trợ câu trả lời, mô hình cũng có thể kích hoạt thêm các lượt tìm kiếm liên quan. Tài liệu hướng dẫn tối ưu hóa nhấn mạnh doanh nghiệp phải duy trì thông tin cốt lõi chính xác và cập nhật liên tục để nội dung được hiển thị chuẩn xác khi AI liên kết tới."
-      },
-      {
-        "heading": "Phân định tần suất thu thập dữ liệu giữa mã lỗi 410 và 404",
-        "body": "Trong hướng dẫn xử lý lỗi thu thập dữ liệu, Google làm rõ rằng việc trả về mã trạng thái 410 cho các trang bị xóa nhìn chung sẽ dẫn đến tần suất thu thập dữ liệu ít hơn so với mã 404. Mặc dù cả hai mã trạng thái này đều được Google xử lý tương đương nhau trong việc lập chỉ mục, đây là cơ sở kỹ thuật để quản lý tài nguyên thu thập dữ liệu cho các website lớn khi loại bỏ số lượng lớn trang nội dung hoặc sản phẩm hết hàng. Google khuyến nghị dù chọn mã nào, doanh nghiệp vẫn phải xóa các URL đó khỏi sitemap và tuyệt đối không chặn trình thu thập dữ liệu bằng tệp robots.txt."
-      },
-      {
-        "heading": "Hợp nhất Nguồn ưu tiên và Discover thành mục Favorites",
-        "body": "Google đang tiến hành gộp hai tính năng lựa chọn nguồn ưu tiên trong Tìm kiếm và theo dõi trên Discover thành một tính năng duy nhất mang tên Favorites. Những người dùng đã chọn nguồn ưu tiên hoặc theo dõi trang từ trước sẽ được hệ thống tự động chuyển đổi sang Favorites. Lựa chọn này của độc giả sẽ được áp dụng đồng bộ trên Top Stories, Discover và các tính năng AI trong Tìm kiếm. Để website có thể hiển thị như một nguồn yêu thích trong AI Mode và AI Overviews, trang web cần được bật quyền thông qua tùy chọn kiểm soát AI tạo sinh trong Search Console."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing giờ đây có thể đo lường trực tiếp lượng truy cập thực tế mà các tính năng AI của Google mang lại thay vì phỏng đoán qua số liệu chung. Dữ liệu CTR thực tế giúp đội ngũ đánh giá lại giá trị lưu lượng truy cập từ AI Overviews để phân bổ ngân sách SEO và sản xuất nội dung chính xác hơn.",
-    "ifIgnored": "Nếu không theo dõi riêng dữ liệu AI trong Search Console, doanh nghiệp sẽ đánh giá sai hiệu quả lưu lượng organic do số liệu tìm kiếm truyền thống bị gộp lẫn. Việc không cập nhật cấu trúc nội dung và tín hiệu Favorites khiến thương hiệu mất dần cơ hội xuất hiện trong các nguồn trích dẫn của Gemini.",
-    "actionChecklist": [
-      "Truy cập báo cáo hiệu suất tìm kiếm tạo sinh trong Search Console để đối soát tỷ lệ CTR từ AI Overviews với tìm kiếm truyền thống.",
-      "Rà soát và cập nhật thông tin chuẩn xác cho các bài viết, sản phẩm chủ lực đang bị giảm thị phần hiển thị trong các nhóm truy vấn AI.",
-      "Đổi nhãn các nút kêu gọi tùy chỉnh hoặc liên kết sâu từ Preferred Sources thành Add to favorites trên toàn bộ website.",
-      "Áp dụng mã phản hồi 410 thay cho 404 cho danh sách các URL sản phẩm hoặc trang nội dung đã xóa vĩnh viễn và gỡ chúng khỏi sitemap."
-    ],
-    "id": "real-2026-12-05-google-search-console-hien-16529a",
-    "publishedAt": "05/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-ai-clicks-featured-1600x840-1.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
