@@ -2,6 +2,69 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Tối ưu hóa GEO đa ngôn ngữ giúp tăng gấp đôi tỷ lệ được AI tìm kiếm trích dẫn",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "SEO đa ngôn ngữ",
+      "Tối ưu GEO",
+      "Google AI Overviews",
+      "AI Search"
+    ],
+    "summary": "Nghiên cứu mới trên 1.136.972 lượt trích dẫn cho thấy các website phủ nội dung bằng cả tiếng Anh lẫn ngôn ngữ bản địa có tỷ lệ trích dẫn AI đạt 22,9%, so với 11,6% ở website đơn ngôn ngữ. Việc tối ưu hóa câu trả lời đa ngôn ngữ đang trở thành chìa khóa để duy trì hiển thị trên ChatGPT, Claude và Google AI Overviews.",
+    "keyNumbers": [
+      {
+        "value": "1.136.972",
+        "label": "lượt trích dẫn AI được phân tích"
+      },
+      {
+        "value": "22,9%",
+        "label": "tỷ lệ trích dẫn của web song ngữ"
+      },
+      {
+        "value": "95%",
+        "label": "trích dẫn truy vấn bản địa trỏ về trang đúng ngôn ngữ"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Thu thập câu hỏi thực tế của khách hàng theo từng ngôn ngữ",
+        "body": "Doanh nghiệp không nên suy đoán từ khóa tìm kiếm của thị trường quốc tế dựa trên bản dịch thô từ tiếng Anh. Hãy thu thập dữ liệu từ thanh tìm kiếm nội bộ trên website, câu hỏi gửi về bộ phận hỗ trợ và các cuộc trò chuyện bán hàng. Thử nghiệm trực tiếp các câu hỏi này trên ChatGPT, Claude và Google AI Overviews để kiểm tra đối thủ nào đang được trích dẫn. Phân tích 11.664 truy vấn thử nghiệm cho thấy 95% trích dẫn cho câu hỏi tiếng Tây Ban Nha trỏ trực tiếp về các trang bằng tiếng Tây Ban Nha, trong khi tỷ lệ này ở tiếng Anh là 77%."
+      },
+      {
+        "heading": "Lợi thế của việc phủ chủ đề song ngữ đối với thuật toán AI",
+        "body": "Nghiên cứu chỉ ra rằng việc chỉ dịch website mà không hoàn thiện nội dung chi tiết sẽ không mang lại lợi thế trích dẫn. Các website bao phủ đầy đủ chủ đề ở cả tiếng Anh và tiếng Tây Ban Nha được trích dẫn trên ChatGPT cao gấp 3 lần so với trang chỉ có một ngôn ngữ. Ngay cả với các truy vấn bằng tiếng Tây Ban Nha trên ChatGPT, website có nội dung song ngữ đạt tỷ lệ trích dẫn 21,8%, vượt trội so với mức 8,7% của website chỉ có tiếng Tây Ban Nha. Việc cung cấp thêm phiên bản tiếng Anh giúp các mô hình AI xác định nguồn tin có độ tin cậy cao hơn."
+      },
+      {
+        "heading": "Khắc phục khoảng trống thông tin giữa các phiên bản ngôn ngữ",
+        "body": "Nhiều doanh nghiệp thường đầu tư bài viết chuyên sâu, FAQ và bài đánh giá cho trang tiếng Anh nhưng chỉ để mô tả sản phẩm ngắn gọn ở trang ngôn ngữ khác. Khách hàng quốc tế do đó bị thiếu hụt lượng lớn thông tin cần thiết để đưa ra quyết định. Đội ngũ marketing cần rà soát và ưu tiên bản địa hóa các nội dung so sánh, hướng dẫn thực hành và nghiên cứu điển hình. Khi kiểm tra nội dung chuyển ngữ, cần đảm bảo thuật ngữ, ví dụ minh họa và quy định pháp lý phù hợp với bối cảnh địa phương."
+      },
+      {
+        "heading": "Chuẩn hóa hạ tầng kỹ thuật SEO cho các trang dịch",
+        "body": "Để công cụ tìm kiếm và các mô hình AI quét được nội dung, mỗi phiên bản ngôn ngữ phải sở hữu một đường dẫn URL riêng biệt. Việc cài đặt thẻ hreflang là bắt buộc để khai báo cho công cụ tìm kiếm biết quốc gia và ngôn ngữ mục tiêu của từng trang. Toàn bộ dữ liệu thẻ tiêu đề và mô tả meta cũng cần được dịch thuật hoàn chỉnh. Đội ngũ kỹ thuật cần đảm bảo các bot tìm kiếm có thể truy cập và cào dữ liệu mượt mà trên các trang ngôn ngữ mới."
+      }
+    ],
+    "impact": "Tăng diện tích hiển thị thương hiệu trên các công cụ tìm kiếm AI thế hệ mới (GEO), giúp thu hút khách hàng quốc tế và người dùng nước ngoài tại Việt Nam mà không phụ thuộc hoàn toàn vào chi phí quảng cáo trả phí.",
+    "ifIgnored": "Doanh nghiệp sẽ mất toàn bộ lượng truy cập tự nhiên từ AI Search cho các đối thủ cạnh tranh đã tối ưu GEO đa ngôn ngữ, đồng thời lãng phí ngân sách dịch thuật do trang web không được bot AI thu thập và trích dẫn.",
+    "actionChecklist": [
+      "Thử nghiệm 20 câu hỏi phổ biến của khách hàng trên ChatGPT và Google AI Overviews bằng tiếng Anh và tiếng Việt để kiểm tra tỷ lệ xuất hiện.",
+      "Rà soát các trang sản phẩm chủ lực để phát hiện khoảng trống nội dung giữa phiên bản tiếng Việt và tiếng Anh.",
+      "Kiểm tra cấu hình kỹ thuật SEO gồm URL riêng, thẻ hreflang và thẻ meta cho tất cả phiên bản ngôn ngữ trên website.",
+      "Bổ sung phần FAQ và bài viết so sánh chuyên sâu vào các trang ngôn ngữ phụ thay vì chỉ dịch thô mô tả sản phẩm."
+    ],
+    "id": "real-2026-12-10-toi-uu-hoa-geo-cf15f2",
+    "publishedAt": "10/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://www.searchenginejournal.com/wp-content/uploads/2026/12/version-a-–-ai-answer-queries-77.png",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Google công bố nghiên cứu SearchInject nhằm ngăn chặn thủ thuật thao túng công cụ tìm kiếm AI",
     "isHot": false,
     "illustration": "data-signal",
@@ -186,66 +249,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/fSXsS7WgdJz3dJCXkusdUFZU7xZw9lRiz5IZCoiPcWA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9haV9zZWN1cml0eV8uanBn.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Chiến lược tối ưu hóa tìm kiếm AI cho năm 2027: Sự kiện trực tuyến từ Search Engine Journal",
-    "isHot": true,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Search",
-      "SEO 2027",
-      "Chiến lược tìm kiếm",
-      "AI Marketing"
-    ],
-    "summary": "Search Engine Journal tổ chức sự kiện trực tuyến miễn phí vào ngày 9 tháng 12 để cập nhật các chiến thuật tìm kiếm AI và cách chuyển đổi lượt hiển thị thành khách hàng tiềm năng cho năm 2027. Đây là cơ hội để các nhà quản lý Marketing đánh giá lại các chiến thuật cũ và xây dựng kế hoạch tìm kiếm hiệu quả trong kỷ nguyên AI.",
-    "keyNumbers": [
-      {
-        "value": "9 tháng 12",
-        "label": "Ngày diễn ra sự kiện"
-      },
-      {
-        "value": "3",
-        "label": "Số lượng phiên thảo luận"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Đánh giá lại chiến thuật tìm kiếm AI năm 2026",
-        "body": "Phiên thảo luận đầu tiên tập trung vào việc phân tích những chiến thuật nào đã thực sự mang lại trích dẫn AI trong năm 2026. Các chuyên gia sẽ giúp đội ngũ Marketing xác định những phương pháp cần duy trì và những gì nên loại bỏ để tối ưu hóa ngân sách. Đây là bước quan trọng để lọc bỏ các thông tin nhiễu trước khi lập kế hoạch cho năm mới."
-      },
-      {
-        "heading": "Dự báo và chuẩn bị cho năm 2027",
-        "body": "Phiên thứ hai tập trung vào các dự đoán quan trọng về cách AI hỗ trợ khách hàng lựa chọn thương hiệu. Các chuyên gia sẽ thảo luận về việc làm thế nào để duy trì vai trò của con người khi AI đảm nhận các công việc thường nhật. Trọng tâm là kết nối các đề cập từ AI với các hành động cụ thể như cuộc gọi, đặt chỗ và doanh thu."
-      },
-      {
-        "heading": "Chuyển đổi hiển thị thành khách hàng thực tế",
-        "body": "Phiên cuối cùng giải quyết thách thức đo lường khi hành trình khách hàng không thể theo dõi hoàn toàn qua các công cụ phân tích truyền thống. Nội dung thảo luận sẽ xoay quanh việc xây dựng nội dung dựa trên ngôn ngữ tự nhiên và các câu hỏi thực tế của khách hàng. Điều này giúp tận dụng các cơ hội tìm kiếm mà công cụ từ khóa thông thường có thể bỏ lỡ."
-      },
-      {
-        "heading": "Tương tác trực tiếp với chuyên gia",
-        "body": "Người tham dự có cơ hội đặt câu hỏi trực tiếp cho các chuyên gia trong suốt sự kiện. Việc đăng ký một lần duy nhất sẽ bao gồm quyền truy cập vào cả ba phiên thảo luận và các bản ghi sau sự kiện. Đây là cơ hội để giải quyết các khó khăn cụ thể mà doanh nghiệp đang gặp phải trong việc lập kế hoạch tìm kiếm."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing điều chỉnh trọng tâm ngân sách từ các phương pháp SEO truyền thống sang các chiến thuật tối ưu hóa cho AI Search, đồng thời cải thiện khả năng đo lường các chuyển đổi không qua click.",
-    "ifIgnored": "Doanh nghiệp có nguy cơ lãng phí ngân sách vào các chiến thuật SEO đã lỗi thời và mất khả năng hiển thị khi AI trở thành kênh dẫn dắt khách hàng chính trong năm 2027.",
-    "actionChecklist": [
-      "Đăng ký tham gia sự kiện trực tuyến vào ngày 9 tháng 12",
-      "Liệt kê các chiến thuật SEO hiện tại không mang lại kết quả rõ ràng để xem xét loại bỏ",
-      "Chuẩn bị các câu hỏi về đo lường chuyển đổi không qua click để thảo luận tại sự kiện",
-      "Rà soát lại bộ từ khóa hiện tại dựa trên ngôn ngữ tự nhiên của khách hàng"
-    ],
-    "deadline": "2026-12-09",
-    "id": "real-2026-12-07-chien-luoc-toi-uu-3beaeb",
-    "publishedAt": "07/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/sej-live.webp",
-      "credit": "Ảnh: Search Engine Journal"
     }
   },
   {
