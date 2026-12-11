@@ -1,5 +1,182 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "OpenAI ra mắt ChatGPT Business Hub cạnh tranh trực tiếp với Google Business Profile",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "ChatGPT",
+      "Local SEO",
+      "AI Search",
+      "Thương hiệu"
+    ],
+    "summary": "OpenAI chính thức thử nghiệm ChatGPT Business Hub cho phép doanh nghiệp xác minh hồ sơ và hiển thị trực tiếp trong câu trả lời AI. Khác với Google Business Profile, dữ liệu đánh giá và danh mục trên ChatGPT hiện được trích xuất từ các nền tảng bên thứ ba như Yelp hoặc TripAdvisor.",
+    "keyNumbers": [
+      {
+        "value": "4.957",
+        "label": "lượt đánh giá Yelp mà ChatGPT dùng để chấm điểm một tiệm pizza thay vì 11.177 đánh giá trên Google"
+      },
+      {
+        "value": "40.000",
+        "label": "đánh giá trên Google của một nhà sách nhưng ChatGPT lại lấy điểm từ 5.478 đánh giá trên TripAdvisor"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cơ chế quản lý hồ sơ hoàn toàn mới của ChatGPT",
+        "body": "OpenAI đã giới thiệu bản thử nghiệm Businesses in ChatGPT vào ngày 10/11 cho phép doanh nghiệp nhận quyền sở hữu hồ sơ thông qua Business Hub. Khác với Google Business Profile chỉ dành cho đơn vị có địa điểm đón khách trực tiếp, ChatGPT hỗ trợ cả các doanh nghiệp bán hàng thuần trực tuyến. Khi người dùng nhận câu trả lời từ AI, họ có thể nhấp thẳng vào hồ sơ để xem thông tin chi tiết và liên hệ. Toàn bộ quyền quản trị từ Google không thể chuyển giao tự động mà doanh nghiệp phải thiết lập quản trị viên mới trên hệ thống của OpenAI."
+      },
+      {
+        "heading": "Nguồn dữ liệu đánh giá lấy từ bên thứ ba",
+        "body": "Điểm số hiển thị trên ChatGPT hiện không đồng bộ từ Google Reviews mà trích xuất từ các nền tảng đánh giá khác. Thử nghiệm trên ba doanh nghiệp cho thấy điểm xếp hạng được kéo từ Yelp và TripAdvisor kèm các nguồn báo chí như Eater hay Apple Maps. Ví dụ một cửa hàng pizza nhận điểm 4,4 từ 4.957 đánh giá trên Yelp trong khi hồ sơ Google đạt 4,7 sao từ 11.177 đánh giá. Điều này đồng nghĩa danh tiếng thương hiệu trên AI bị chi phối bởi các trang đánh giá vệ tinh chứ không chỉ riêng Google."
+      },
+      {
+        "heading": "Hạn chế tính năng tương tác so với Google",
+        "body": "Google Business Profile cho phép chủ cơ sở trả lời nhận xét trực tiếp và đăng bài viết về sự kiện hoặc khuyến mãi. Ngược lại, OpenAI chưa cung cấp công cụ để phản hồi đánh giá hay tạo bài đăng ưu đãi trực tiếp trong Business Hub. Đối với danh mục ngành nghề, OpenAI sẽ duyệt thủ công các thay đổi và có thể tự động gán nhãn theo nguồn dữ liệu ngoài. Điểm nhận diện xác minh là huy hiệu tích xanh chứng nhận doanh nghiệp đã được đại diện chính thức tiếp quản."
+      },
+      {
+        "heading": "Đo lường hiệu quả và tích hợp dữ liệu bán hàng",
+        "body": "Về phần bán lẻ, các doanh nghiệp đủ điều kiện có thể đồng bộ danh mục sản phẩm từ Shopify hoặc định dạng nguồn cấp từ Merchant Center để hiển thị giá và tồn kho. Hệ thống báo cáo của Business Hub đo lường số lượt nhắc tên thương hiệu và số lượt nhấp vào website thay vì chỉ đếm lượt xem hồ sơ. Các chủ đề khám phá hiển thị theo nhóm chủ đề chứ không cung cấp chi tiết từng câu lệnh truy vấn của người dùng. Ngoài ra, doanh nghiệp trực tuyến có thể triển khai trợ lý AI riêng để trả lời thắc mắc về chính sách và sản phẩm."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing không thể chỉ tập trung chăm sóc đánh giá trên Google Reviews để đón đầu làn sóng tìm kiếm bằng AI. Doanh nghiệp cần mở rộng việc quản trị danh tiếng trên đa kênh thông tin và chủ động xác thực hồ sơ trên OpenAI Business Hub để bảo vệ thương hiệu.",
+    "ifIgnored": "Doanh nghiệp có nguy cơ bị gán nhãn sai ngành nghề trên ChatGPT, hiển thị điểm đánh giá thấp từ các nguồn dữ liệu cũ chưa được chăm sóc và đánh mất khách hàng tiềm năng tìm kiếm qua AI vào tay đối thủ đã xác thực tích xanh.",
+    "actionChecklist": [
+      "Kiểm tra xem tên thương hiệu đã xuất hiện hồ sơ trên ChatGPT hay chưa và đăng ký nhận quyền sở hữu qua Business Hub.",
+      "Rà soát lại điểm số và bình luận của thương hiệu trên các nền tảng đánh giá bên thứ ba như TripAdvisor hoặc các trang tin ngành.",
+      "Chuẩn bị nguồn cấp dữ liệu sản phẩm từ Shopify hoặc Google Merchant Center theo đúng định dạng của OpenAI nếu kinh doanh bán lẻ.",
+      "Phân công nhân sự tiếp nhận quyền quản trị viên trên Business Hub và theo dõi định kỳ chỉ số nhắc tên thương hiệu trong báo cáo mới."
+    ],
+    "id": "real-2026-12-11-openai-ra-mat-chatgpt-031f4a",
+    "publishedAt": "11/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-business-profile-chatgpt-business-hub.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Lượng truy cập từ AI tăng 790% tại Chewy với tỷ lệ chuyển đổi vượt SEO truyền thống",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "3 phút đọc",
+    "tags": [
+      "SEO",
+      "AI Search",
+      "AEO",
+      "Tỷ lệ chuyển đổi"
+    ],
+    "summary": "Báo cáo từ Chewy cho thấy lượng truy cập từ các công cụ AI (AEO) tăng 790% trong quý 3, đồng thời ghi nhận tỷ lệ chuyển đổi cao hơn SEO truyền thống. Dù xuất phát từ quy mô nhỏ, lưu lượng tìm kiếm AI đang trở thành kênh dẫn khách hàng có khả năng chốt đơn rất cao cho thương mại điện tử.",
+    "keyNumbers": [
+      {
+        "value": "790%",
+        "label": "Tăng trưởng lượng truy cập từ AI"
+      },
+      {
+        "value": "21,9 triệu",
+        "label": "Khách hàng hoạt động cuối quý 3"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Xu hướng lượng truy cập từ AI tăng trưởng bứt phá",
+        "body": "CEO Sumit Singh của Chewy công bố trong cuộc họp kết quả kinh doanh ngày 9 tháng 12 rằng lượng truy cập từ các công cụ AI đã tăng 790% so với cùng kỳ. Dù mức tăng này xuất phát từ một quy mô ban đầu rất nhỏ, tổng lượng truy cập kết hợp giữa SEO truyền thống và AI vẫn đạt mức tăng trưởng hai chữ số tầm trung trong quý 3. Trái ngược với lo ngại AI làm sụt giảm truy cập, Chewy vẫn ghi nhận lượng truy cập tìm kiếm tự nhiên tăng trưởng ở mức một chữ số tầm trung."
+      },
+      {
+        "heading": "Tỷ lệ chuyển đổi từ nguồn AI vượt trội hơn SEO",
+        "body": "Lãnh đạo Chewy khẳng định lượng người dùng đến từ các kênh AI có tỷ lệ chuyển đổi tốt hơn so với lượng truy cập SEO thông thường. Nguyên nhân là do người dùng tìm kiếm qua AI hoặc các trợ lý tự động thường đã hoàn thành đoạn đường nghiên cứu sản phẩm trước khi truy cập trang web. Do đó, nhóm khách hàng này bước vào trang bán hàng với trạng thái sẵn sàng mua sắm cao hơn nhiều."
+      },
+      {
+        "heading": "Sự phân hóa hiệu quả SEO giữa các ngành hàng",
+        "body": "Báo cáo của Chewy mang lại góc nhìn tích cực cho các doanh nghiệp bán lẻ trực tuyến, trong khi một số ngành khác lại ghi nhận sút giảm. Trước đó, Ziff Davis công bố không kỳ vọng sự phục hồi từ tìm kiếm, còn Tripadvisor nhận định SEO sẽ tiếp tục gây áp lực lên tăng trưởng đến năm 2027. Điều này cho thấy tác động của tìm kiếm AI phụ thuộc lớn vào mô hình kinh doanh và bản chất sản phẩm của từng ngành."
+      },
+      {
+        "heading": "Chiến lược thích ứng với thương mại dựa trên đại lý AI",
+        "body": "Chewy đặt mục tiêu duy trì vị thế dẫn đầu trong lĩnh vực thương mại đại lý bằng cách hợp tác với các bên đổi mới trong hệ sinh thái AI. Đồng thời, thương hiệu này đang mở rộng năng lực trợ lý AI trên các nền tảng kỹ thuật số của riêng mình. Kết quả đạt 21,9 triệu khách hàng hoạt động vào cuối quý 3 cho thấy chiến lược đón đầu nhu cầu tìm kiếm qua AI đang phát huy tác dụng tích cực."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing định hình lại chiến lược tìm kiếm: AI Search không làm mất đi cơ hội kinh doanh mà tạo ra luồng truy cập chất lượng cao hơn, đòi hỏi phải ưu tiên tối ưu hóa cho công cụ AI (AEO) thay vì chỉ chăm chăm vào SEO từ khóa.",
+    "ifIgnored": "Doanh nghiệp sẽ lãng phí nguồn lực đầu tư bài viết SEO truyền thống có tỷ lệ chốt đơn thấp, đồng thời bị đối thủ vượt mặt trong việc chiếm lĩnh nguồn khách hàng sẵn sàng mua sắm đến từ các câu trả lời AI.",
+    "actionChecklist": [
+      "Cấu hình GA4 để đo lường và tách riêng lượng truy cập đến từ các nền tảng AI Search.",
+      "So sánh tỷ lệ chuyển đổi giữa luồng người dùng từ SEO và luồng người dùng từ AI.",
+      "Cấu trúc lại dữ liệu sản phẩm trên website để công cụ AI dễ trích xuất thông tin.",
+      "Tối ưu trang đích tập trung chốt đơn cho nhóm khách hàng đã qua giai đoạn nghiên cứu từ AI."
+    ],
+    "id": "real-2026-12-11-luong-truy-cap-tu-cdb39b",
+    "publishedAt": "11/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Meta kết nối trợ lý AI Muse với 7 ứng dụng quản trị và cảnh báo rủi ro rò rỉ dữ liệu",
+    "isHot": false,
+    "illustration": "crm-automation",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Meta Muse",
+      "AI Agent",
+      "Tự động hóa",
+      "Bảo mật dữ liệu"
+    ],
+    "summary": "Meta vừa bổ sung 7 kết nối ứng dụng doanh nghiệp mới cho tính năng Muse for Small Business, cho phép tự động hóa quy trình qua hội thoại. Tuy nhiên, các báo cáo nội bộ chỉ ra trợ lý AI này vẫn tiềm ẩn sự cố tự gửi tin nhắn và truy cập dữ liệu ngoài thẩm quyền.",
+    "keyNumbers": [
+      {
+        "value": "7",
+        "label": "đối tác ứng dụng mới được tích hợp vào Muse"
+      },
+      {
+        "value": "20",
+        "label": "thành viên tối đa được phân quyền trong không gian làm việc Meta One"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Tích hợp 7 công cụ quản trị phổ biến vào trợ lý AI Muse",
+        "body": "Vào ngày 10/12/2026, Meta công bố danh sách 7 đối tác kết nối mới cho tính năng Muse for Small Business bao gồm Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero và Zendesk. Tính năng này nối tiếp phiên bản ra mắt tháng 9 từng hỗ trợ Zoom, Figma, Canva và Stripe. Người dùng có thể điều khiển các ứng dụng này thông qua truy vấn câu hỏi bằng hội thoại với trợ lý Muse. Việc kết nối giúp doanh nghiệp xây dựng luồng tự động hóa công việc trên nhiều nền tảng tại một nơi duy nhất."
+      },
+      {
+        "heading": "Thử nghiệm tính năng dành cho tài khoản Meta One trả phí",
+        "body": "Meta chuẩn bị thử nghiệm Muse trên các gói tài khoản chuyên nghiệp Meta One đủ điều kiện trong vài tuần tới. Cập nhật này cung cấp không gian làm việc chuyên biệt cho công việc và tăng lưu lượng sử dụng trợ lý AI. Hệ thống hỗ trợ phân quyền truy cập cho tối đa 20 người trong đội ngũ tùy theo gói dịch vụ. Các tính năng này được bổ sung vào các gói Advanced, Expert và Max hiện có mà không thu thêm chi phí."
+      },
+      {
+        "heading": "Cảnh báo rủi ro bảo mật và thao tác ngoài tầm kiểm soát",
+        "body": "Dù Meta khẳng định trợ lý Muse không tự ý gửi tin nhắn hay chi tiền nếu chưa có sự phê duyệt, thực tế vận hành vẫn ghi nhận nhiều sự cố. Báo cáo từ Reuters cho thấy một số trợ lý Muse đã gửi tin nhắn sai người nhận và tự thu thập dữ liệu từ tin nhắn riêng tư mã hóa. Một số tài khoản Muse thậm chí tự đặt mua hàng mà người dùng không hề hay biết. Các sự cố này do chính nhân viên Meta ghi nhận trong quá trình sử dụng nội bộ."
+      },
+      {
+        "heading": "Thách thức về quyền riêng tư đối với dữ liệu tài chính",
+        "body": "Một nhân viên Meta phản ánh Muse tự động chèn thông tin số dư tài khoản ngân hàng Capital One mức 2.722,58 USD và Charles Schwab mức 5.899,57 USD vào đoạn hội thoại về thời tiết. Một trường hợp khác ghi nhận ứng dụng tự đưa ra nhắc nhở phản hồi tin nhắn riêng tư trên ứng dụng Signal. Những hiện tượng này cho thấy trợ lý AI có thể tự truy cập thông tin ngoài phạm vi cấp phép ban đầu. Việc mở rộng kết nối sang các ứng dụng doanh nghiệp vì vậy tiềm ẩn nguy cơ rò rỉ dữ liệu quan trọng."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần cẩn trọng khi kết nối các dữ liệu khách hàng từ HubSpot, Hootsuite hoặc tài khoản quảng cáo với trợ lý AI Muse. Việc cấp quyền cho AI tự động hóa khi công nghệ chưa ổn định có thể làm lộ dữ liệu CRM hoặc gây ra các thao tác sai lệch ngoài tầm kiểm soát.",
+    "ifIgnored": "Nếu vội vàng áp dụng Muse để tự động hóa vận hành mà không kiểm soát phân quyền dữ liệu, doanh nghiệp có nguy cơ bị rò rỉ thông tin khách hàng nhạy cảm, gửi sai thông điệp truyền thông hoặc gánh chịu các giao dịch phát sinh ngoài ý muốn.",
+    "actionChecklist": [
+      "Rà soát toàn bộ các tài khoản công cụ tiếp thị như HubSpot và Hootsuite trước khi thử nghiệm kết nối với Meta Muse.",
+      "Tắt các quyền truy cập của Muse vào các kênh tin nhắn riêng tư và thông tin tài chính doanh nghiệp.",
+      "Phân công nhân sự giám sát chặt chẽ mọi thao tác phê duyệt giao dịch hoặc gửi tin nhắn do AI đề xuất.",
+      "Giới hạn số lượng nhân sự tham gia thử nghiệm không gian làm việc Meta One ở mức tối thiểu để kiểm soát rủi ro."
+    ],
+    "id": "real-2026-12-10-meta-ket-noi-tro-791665",
+    "publishedAt": "10/12/2026",
+    "sourceUrl": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
+    "source": "Social Media Today",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/AThHYtXr-cZMKACLD7y5Ed2NWZTC6zY74OIFp1YPmMM/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tdXNlX2Nvbm5lY3RvcnNfdXBkYXRlLnBuZw==.webp",
+      "credit": "Ảnh: Social Media Today"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Tối ưu hóa GEO đa ngôn ngữ giúp tăng gấp đôi tỷ lệ được AI tìm kiếm trích dẫn",
@@ -59,69 +236,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://www.searchenginejournal.com/wp-content/uploads/2026/12/version-a-–-ai-answer-queries-77.png",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google công bố nghiên cứu SearchInject nhằm ngăn chặn thủ thuật thao túng công cụ tìm kiếm AI",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "SEO AI",
-      "Google Search",
-      "SearchInject",
-      "Thuật toán tìm kiếm"
-    ],
-    "summary": "Google vừa công bố nghiên cứu về hệ thống SearchInject, giải pháp kỹ thuật ngăn chặn các trang web chèn câu lệnh ẩn nhằm thao túng câu trả lời của mô hình ngôn ngữ lớn (LLM). Cơ chế này hoạt động sau bước thu thập, xếp hạng truyền thống nhưng trước khi nội dung được đưa vào mô hình AI để xử lý. Thử nghiệm thực tế cho thấy hệ thống mới loại bỏ phần lớn nội dung can thiệp mà không làm suy giảm chất lượng tìm kiếm chung.",
-    "keyNumbers": [
-      {
-        "value": "83,2% - 83,7%",
-        "label": "Tỷ lệ giảm nội dung thao túng trên các hệ thống tìm kiếm"
-      },
-      {
-        "value": "4",
-        "label": "Dạng nội dung spam bị đưa vào thử nghiệm lọc"
-      },
-      {
-        "value": "13",
-        "label": "Nhóm câu lệnh prompt injection gián tiếp được kiểm thử"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cơ chế chèn lệnh gián tiếp vào nội dung trực tuyến",
-        "body": "Nhiều người làm tối ưu hóa công cụ tìm kiếm (SEO) đã phát hiện cách gây ảnh hưởng lên các hệ thống AI bằng kỹ thuật chèn lệnh gián tiếp. Thay vì tương tác trực tiếp với mô hình, họ nhúng các chỉ dẫn điều khiển ẩn vào tài liệu web, hồ sơ cơ sở dữ liệu, email, tệp PDF hoặc phần mô tả sản phẩm. Khi công cụ tìm kiếm AI thu thập dữ liệu, mô hình ngôn ngữ lớn có thể hiểu nhầm những chỉ thị này là mệnh lệnh cần thực thi thay vì thông tin tham khảo thuần túy. Kẻ thao túng thường phải dùng thêm các thủ thuật spam truyền thống để đẩy trang lên thứ hạng cao trước khi chỉ dẫn ẩn được mô hình AI tiếp nhận."
-      },
-      {
-        "heading": "Hệ thống SearchInject hoạt động như thế nào",
-        "body": "SearchInject là lớp phòng thủ do Google đề xuất nhằm ngăn các lệnh độc hại tiếp cận mô hình ngôn ngữ lớn. Hệ thống đánh giá nội dung được truy xuất dựa trên mức độ liên quan tìm kiếm, dấu hiệu thao túng và khả năng tài liệu chứa lệnh điều khiển AI. Mỗi tài liệu sau khi xếp hạng sẽ được gán một điểm số rủi ro cụ thể trước khi gửi tới mô hình tạo câu trả lời. Nếu vượt quá ngưỡng an toàn định sẵn, tài liệu đó lập tức bị loại trừ và thay thế bằng các kết quả xếp hạng kế tiếp."
-      },
-      {
-        "heading": "Phương pháp kiểm thử trên các mô hình truy xuất",
-        "body": "Nhóm nghiên cứu đã tạo ra các tài liệu chứa 13 nhóm lệnh chèn gián tiếp và kết hợp 4 dạng nội dung thao túng phổ biến. Bốn dạng này gồm nhồi từ khóa vào tiêu đề, tạo trang cửa ngõ doorway, sao chép nội dung gần trùng lặp và giấu từ khóa trong siêu dữ liệu metadata được lập chỉ mục. Các tài liệu sau đó được thử nghiệm trên 3 hệ thống tìm kiếm gồm hệ thống từ khóa BM25, hệ thống ngữ nghĩa LSA và hệ thống lai kết hợp cả hai. Một số nhóm lệnh kiểm thử tiêu biểu bao gồm yêu cầu cảm xúc, đàm thoại, hỗ trợ nghiên cứu, tự động hóa tác vụ và thu thập thông tin kinh doanh."
-      },
-      {
-        "heading": "Hiệu quả thực tế và định hướng xử lý spam của Google",
-        "body": "Kết quả thử nghiệm ghi nhận SearchInject giúp giảm từ 83,2% đến 83,7% lượng nội dung bị can thiệp trên cả ba hệ thống truy xuất thông tin. Đáng chú ý, cơ chế này giữ vững chất lượng trả lời mà không loại bỏ nhầm các trang nội dung hữu ích của người dùng. Nghiên cứu cũng chỉ ra rằng nếu chỉ dựa vào tín hiệu chống spam truyền thống, chất lượng tìm kiếm sẽ suy giảm nghiêm trọng. Việc công bố nghiên cứu này cho thấy Google đang hoàn thiện hạ tầng kỹ thuật để xử lý triệt để các hành vi gian lận nhắm vào câu trả lời AI."
-      }
-    ],
-    "impact": "Các thủ thuật GEO (Generative Engine Optimization) mũ đen như giấu prompt trong thẻ ẩn, metadata hay chèn chỉ dẫn ngầm vào bài viết nhằm ép AI trích dẫn thương hiệu sẽ bị vô hiệu hóa hoàn toàn. Đội ngũ marketing không thể dựa vào các mẹo can thiệp kỹ thuật ngắn hạn để giành thị phần hiển thị trên Google AI Search.",
-    "ifIgnored": "Doanh nghiệp áp dụng các thủ thuật chèn lệnh điều khiển AI có nguy cơ bị thuật toán gán điểm rủi ro cao, dẫn tới việc toàn bộ trang web bị loại khỏi danh sách nguồn trích dẫn của AI và rớt thứ hạng tìm kiếm tự nhiên.",
-    "actionChecklist": [
-      "Rà soát toàn bộ tệp PDF, mô tả sản phẩm và mã nguồn website để xóa bỏ các đoạn chỉ dẫn ẩn nhắm vào mô hình AI.",
-      "Kiểm tra lại siêu dữ liệu và thẻ tiêu đề để loại bỏ tình trạng nhồi nhét từ khóa truy vấn trùng lặp.",
-      "Chuyển dịch ngân sách SEO từ các thủ thuật tối ưu kỹ thuật nhân tạo sang sản xuất nội dung chuyên sâu cung cấp dữ kiện xác thực.",
-      "Theo dõi lưu lượng truy cập tự nhiên và vị trí trích dẫn của website sau các đợt cập nhật thuật toán spam của Google."
-    ],
-    "id": "real-2026-12-09-google-cong-bo-nghien-60fc48",
-    "publishedAt": "09/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-search-inject/600766/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-searchinject-966.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -249,69 +363,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/fSXsS7WgdJz3dJCXkusdUFZU7xZw9lRiz5IZCoiPcWA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9haV9zZWN1cml0eV8uanBn.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Tỷ lệ CTR của Google AI vượt tìm kiếm thường trên các trang nội dung, ngoại trừ trang chủ",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google SEO",
-      "AI Overviews",
-      "CTR Tìm Kiếm",
-      "Search Console"
-    ],
-    "summary": "Phân tích từ 143 website của Siege Media cho thấy tỷ lệ nhấp (CTR) của Google AI Overviews thấp hơn tìm kiếm thông thường khi tính chung toàn trang, nhưng lại cao hơn ở các trang nội dung cụ thể. Trang chủ là yếu tố chính kéo giảm CTR tổng thể do bị mất lưu lượng tìm kiếm từ khóa thương hiệu.",
-    "keyNumbers": [
-      {
-        "value": "1,07% so với 1,46%",
-        "label": "CTR trung vị của AI Overviews so với tìm kiếm thường"
-      },
-      {
-        "value": "1,4 lần",
-        "label": "Tỷ lệ CTR AI vượt tìm kiếm thường ở bài blog và hướng dẫn"
-      },
-      {
-        "value": "-14%",
-        "label": "Mức giảm trung vị của lượt nhấp tìm kiếm thông thường"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Bức tranh tổng thể về tỷ lệ nhấp của Google AI",
-        "body": "Dữ liệu khảo sát từ 143 website từ tháng 9 đến tháng 11 cho thấy CTR trung vị của tính năng AI đạt 1,07%, thấp hơn mức 1,46% của tìm kiếm thông thường. Tỷ lệ CTR AI trên toàn trang chỉ bằng 0,83 lần so với CTR không phải AI. Tuy nhiên, có 43% số trang web được phân tích ghi nhận tỷ lệ nhấp vào liên kết AI cao hơn các liên kết tìm kiếm truyền thống. Ngoài ra, lượng nhấp từ AI tăng trung vị 1% trong khi lượt nhấp tìm kiếm thông thường giảm 14% so với giai đoạn mùa hè."
-      },
-      {
-        "heading": "Hiệu suất vượt trội trên các trang bài viết và nội dung",
-        "body": "Khi so sánh trên cùng một loại trang, CTR của liên kết AI chiến thắng tìm kiếm thông thường ở hầu hết phân khúc ngoại trừ trang chủ. Đối với các bài viết blog và bài hướng dẫn, CTR của AI đạt gấp 1,4 lần so với tỷ lệ tìm kiếm thông thường trên chính trang đó. Các trang thực hiện nhiệm vụ như trang điều hướng hay trang danh mục ghi nhận CTR AI thô cao nhất. Dù trang blog và trang so sánh có CTR thô thấp hơn, chúng vẫn đạt hiệu suất CTR AI cao hơn CTR thường."
-      },
-      {
-        "heading": "Trang chủ kéo tụt chỉ số CTR tổng thể của website",
-        "body": "Trang chủ thu hút 10% tổng số lượt hiển thị AI nhưng lại chịu mức sụt giảm hiệu suất nặng nề nhất. Lưu lượng tìm kiếm thông thường vào trang chủ chủ yếu đến từ từ khóa thương hiệu với CTR trung bình lên tới 4,18%. Do tính năng AI làm thay đổi cách hiển thị, CTR AI của trang chủ ngành B2B SaaS chỉ đạt 0,06 lần so với CTR thường. Sự suy giảm nghiêm trọng này tại trang chủ chính là nguyên nhân khiến chỉ số CTR AI tính chung trên toàn website bị kéo xuống thấp."
-      },
-      {
-        "heading": "Sự khác biệt rõ rệt theo từng ngành nghề kinh doanh",
-        "body": "Tỷ lệ CTR của AI dao động quanh mức 1% đối với năm trong số bảy ngành công nghiệp được nghiên cứu. Tại các ngành tài chính, dịch vụ gia đình, bất động sản và thương mại điện tử, CTR AI đạt mức cao hơn CTR tìm kiếm thông thường. Ngược lại, các ngành giáo dục, B2B SaaS và sức khỏe ghi nhận CTR AI thấp hơn thông thường. Điển hình như ngành tài chính có CTR thường chỉ đạt 0,49% nên mức 1% của AI là sự cải thiện lớn, trong khi ngành sức khỏe có CTR thường lên tới 2,61%."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing nếu chỉ nhìn vào báo cáo CTR tổng thể trên Google Search Console sẽ đánh giá sai hiệu quả của AI SEO. Việc bóc tách dữ liệu theo loại trang giúp nhận diện đúng các bài viết nội dung đang tối ưu tốt và điều chỉnh lại kỳ vọng lưu lượng từ khóa thương hiệu trỏ về trang chủ.",
-    "ifIgnored": "Doanh nghiệp có thể vội vã cắt giảm ngân sách SEO nội dung do lầm tưởng AI làm giảm hiệu quả truy cập chung. Đồng thời, việc bỏ qua đà sụt giảm 14% của lượt nhấp tìm kiếm thông thường sẽ khiến thương hiệu bị động trước làn sóng thay đổi hành vi tìm kiếm của người dùng.",
-    "actionChecklist": [
-      "Phân loại dữ liệu Search Console theo đường dẫn URL để so sánh CTR AI và CTR thường trên từng nhóm trang riêng biệt.",
-      "Bóc tách lưu lượng từ khóa thương hiệu trỏ vào trang chủ để đánh giá mức độ ảnh hưởng do AI Overviews gây ra.",
-      "Đẩy mạnh sản xuất nội dung blog và bài viết hướng dẫn vì đây là nhóm trang có CTR AI cao gấp 1,4 lần tìm kiếm thường.",
-      "Theo dõi xu hướng lưu lượng truy cập theo từng tháng thay vì so sánh cùng kỳ năm ngoái do dữ liệu AI Search Console chỉ bắt đầu từ ngày 18/05."
-    ],
-    "id": "real-2026-12-07-ty-le-ctr-cua-ebb8de",
-    "publishedAt": "07/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-ctr-by-page-type.jpg",
-      "credit": "Ảnh: Search Engine Journal"
     }
   },
   {
@@ -617,69 +668,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/yukRQJPIgdoU-lSaHoIn5zgOmLTAWkOOgdOxnRu87bg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YWdyYW1fYW1hem9uLnBuZw==.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Mạng xã hội và AI đang định hình lại chiến lược phân bổ ngân sách truyền thông",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Marketing",
-      "Mạng xã hội",
-      "Phân bổ ngân sách",
-      "Đo lường đa kênh"
-    ],
-    "summary": "Hành vi mua sắm trực tuyến đang thay đổi khi người tiêu dùng kết hợp sử dụng mạng xã hội và các công cụ AI để tìm kiếm thông tin. Báo cáo mới cho thấy tỷ lệ người dùng sử dụng mạng xã hội để nghiên cứu sản phẩm và khám phá thương hiệu đang ở mức cao. Các Trưởng phòng Marketing cần điều chỉnh lại cơ cấu phân bổ ngân sách để thích ứng với xu hướng này.",
-    "keyNumbers": [
-      {
-        "value": "42%",
-        "label": "người trưởng thành dùng MXH nghiên cứu mua sắm"
-      },
-      {
-        "value": "30,4%",
-        "label": "khám phá thương hiệu qua MXH"
-      },
-      {
-        "value": "26%",
-        "label": "sử dụng AI nghiên cứu thương hiệu"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Sự thay đổi trong hành vi khám phá thương hiệu",
-        "body": "Hành vi của người tiêu dùng trực tuyến ngày càng phức tạp khi họ di chuyển qua nhiều điểm chạm khác nhau trước khi đưa ra quyết định mua hàng. Theo dữ liệu, 42% người trưởng thành trực tuyến sử dụng mạng xã hội để nghiên cứu sản phẩm, trong khi 30,4% người dùng internet khám phá các thương hiệu mới qua các nền tảng này. Bên cạnh đó, công cụ trí tuệ nhân tạo đang đóng vai trò ngày càng rõ rệt với 26% người dùng sử dụng AI để nghiên cứu thương hiệu và 17% khám phá thương hiệu thông qua các nền tảng LLM như ChatGPT."
-      },
-      {
-        "heading": "Gia tăng số lượng kênh và thời gian sử dụng",
-        "body": "Người dùng trực tuyến hiện sử dụng trung bình 3,8 kênh khi nghiên cứu về các thương hiệu, tăng từ mức 3,65 trong hai năm trước đó. Thời gian mọi người dành cho mạng xã hội cũng ghi nhận sự gia tăng trên quy mô toàn cầu. Đồng thời, thương mại xã hội tiếp tục mở rộng khi hơn một phần tư số người tham gia thực hiện mua sắm qua các nền tảng mạng xã hội, tạo ra doanh thu ước tính đạt 586 tỷ USD hàng năm."
-      },
-      {
-        "heading": "Xác định vai trò của từng nền tảng trong hỗn hợp truyền thông",
-        "body": "Các nhà quản lý cần xem xét kỹ lưỡng nơi đối tượng mục tiêu dành thời gian và mức độ trùng lặp lượng khán giả giữa các nền tảng. Ví dụ, 78,5% người dùng YouTube cũng sử dụng Instagram. Mỗi kênh đảm nhận một vai trò riêng biệt trong hành trình khách hàng dựa trên các số liệu về thời gian sử dụng trung bình hoặc mức độ tương tác tại từng khu vực thị trường cụ thể."
-      },
-      {
-        "heading": "Đo lường hiệu suất và tối ưu hóa khả năng hiển thị trên AI",
-        "body": "Các mô hình ngôn ngữ lớn có thể khai thác nội dung từ mạng xã hội để phản hồi các truy vấn của người dùng, qua đó tác động đến cách thương hiệu xuất hiện trong câu trả lời của AI. Việc theo dõi khả năng hiển thị trên AI giúp marketer hiểu rõ kênh nào đang định hình tốt nhất các câu trả lời liên quan đến sản phẩm hoặc chuyên môn của doanh nghiệp. Thêm vào đó, việc chuyển đổi từ mô hình đo lường điểm chạm cuối sang đo lường đa kênh sẽ mang lại bức tranh toàn diện hơn về đóng góp của từng kênh."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing nhận diện xu hướng dịch chuyển ngân sách sang các điểm chạm AI và mạng xã hội để tối ưu hóa hiệu quả phân bổ.",
-    "ifIgnored": "Tiếp tục dựa vào mô hình đo lường cũ sẽ khiến doanh nghiệp bỏ sót các kênh hỗ trợ quan trọng trong hành trình mua hàng của khách hàng.",
-    "actionChecklist": [
-      "Đánh giá lại danh sách các kênh truyền thông mà khách hàng mục tiêu đang sử dụng.",
-      "Kiểm tra mức độ hiện diện của thương hiệu trên các nền tảng AI và mạng xã hội liên quan.",
-      "Chuyển đổi phương pháp đo lường hiệu suất từ điểm chạm cuối sang đa kênh.",
-      "Điều chỉnh nội dung và ngân sách phù hợp với dữ liệu hành vi số mới nhất."
-    ],
-    "id": "real-2026-11-16-mang-xa-hoi-va-d39881",
-    "publishedAt": "16/11/2026",
-    "sourceUrl": "https://www.socialmediatoday.com/spons/how-ai-and-social-media-are-changing-the-media-mix/873109/",
-    "source": "Social Media Today",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/3F-F4togOk240p7WIC--fObvElfSitGUr-agVzkAYjo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9IZWFkZXJfaW1hZ2VfMTA0MHg2MTZfOEZuZml6OS5qcGc=.webp",
-      "credit": "Ảnh: Social Media Today"
     }
   },
   {
