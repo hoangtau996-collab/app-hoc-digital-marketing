@@ -1,5 +1,130 @@
 [
   {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google triển khai lọc nội dung AI rác trên Discover và hoàn tất đợt phạt spam mới",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google SEO",
+      "AI Search",
+      "Thuật toán Google"
+    ],
+    "summary": "Google vừa hoàn tất đợt cập nhật spam tháng 12 chỉ sau một ngày triển khai trên phạm vi toàn cầu. Cùng thời điểm, hãng công bố tín hiệu siết chặt nội dung do AI tạo ra chất lượng thấp trên Google Discover và đưa ra dữ liệu về xu hướng truy vấn dài.",
+    "keyNumbers": [
+      {
+        "value": "3 lần",
+        "label": "Mức tăng các truy vấn dài hơn 15 từ trên Google"
+      },
+      {
+        "value": "1,07%",
+        "label": "CTR trung vị từ nguồn AI Overviews trên 143 website"
+      },
+      {
+        "value": "5 lần",
+        "label": "Tốc độ tăng trưởng các tìm kiếm mang tính cá nhân hoá"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cập nhật spam tháng 12 hoàn tất thần tốc trong một ngày",
+        "body": "Đợt cập nhật chống spam toàn cầu áp dụng cho tất cả ngôn ngữ bắt đầu từ ngày 08/12 và chính thức kết thúc vào ngày 09/12. Google cảnh báo rằng nếu thứ hạng trang web bị sụt giảm do liên kết kém chất lượng trong đợt này, việc gỡ phạt để lấy lại thứ hạng từ các liên kết đó là không thể. Doanh nghiệp cần nhiều tháng để hệ thống tự động ghi nhận lại nếu trang web khắc phục các vi phạm chính sách."
+      },
+      {
+        "heading": "Hành vi người dùng dịch chuyển mạnh sang các truy vấn dài",
+        "body": "Theo số liệu từ đại diện Google Search, các câu hỏi dài hơn 15 từ đã tăng gấp 3 lần trên toàn hệ thống tìm kiếm. Đồng thời, những truy vấn mang tính thói quen cá nhân hoá tăng trưởng hơn 5 lần kể từ đầu năm. Đây là cơ sở cốt lõi để các bản cập nhật gần đây tập trung mạnh vào các câu hỏi phức tạp thay vì từ khoá ngắn truyền thống."
+      },
+      {
+        "heading": "Google Discover chặn đứng nội dung AI kém chất lượng",
+        "body": "Tại sự kiện Zurich, Google xác nhận nguồn cấp Discover đã đồng bộ với các tín hiệu của Search nhằm loại bỏ triệt để nội dung rác do AI tạo ra. Hệ thống thiết lập một cổng kiểm duyệt khắt khe, thẳng tay loại bỏ các bài viết không vượt qua bài kiểm tra E-E-A-T. Google cũng làm rõ rằng AI Mode không đọc trực tiếp mã schema JSON-LD thô của trang tại thời điểm tìm kiếm, mà chuyển đổi dữ liệu thành các thực thể đã lập chỉ mục từ trước."
+      },
+      {
+        "heading": "Tối ưu trích dẫn AI đòi hỏi chiến lược xử lý sâu hơn chèn số liệu",
+        "body": "Nghiên cứu công bố tại NeurIPS cho thấy việc chỉ đơn thuần bổ sung trích dẫn, số liệu hay câu nói của chuyên gia chỉ giúp tăng tỷ lệ xuất hiện trong câu trả lời AI từ 57% lên khoảng 59% đến 61%. Ngược lại, việc chẩn đoán chính xác lý do nội dung bị bỏ qua và chỉnh sửa mục tiêu giúp tỷ lệ trích dẫn tăng lên khoảng 80%. Ngoài ra, phân tích trên 143 website của Siege Media ghi nhận CTR trung vị từ AI là 1,07% so với 1,46% của tìm kiếm thông thường, nhưng các trang nội dung chuyên sâu lại có tỷ lệ click qua AI cao hơn trang chủ."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing không thể tiếp tục dùng AI sản xuất hàng loạt bài viết ngắn để kéo traffic từ Discover hay Search. Đội ngũ SEO cần chuyển dịch mục tiêu từ các từ khóa ngắn sang việc giải quyết các câu hỏi chi tiết, phức tạp của người dùng để đón đầu lưu lượng từ AI Search.",
+    "ifIgnored": "Doanh nghiệp sẽ mất hoàn toàn lưu lượng từ Google Discover nếu tiếp tục xuất bản nội dung AI hời hợt thiếu tính xác thực, đồng thời lãng phí ngân sách xây dựng liên kết kém chất lượng vốn không còn khả năng phục hồi thứ hạng sau đợt quét.",
+    "actionChecklist": [
+      "Rà soát lại toàn bộ biến động thứ hạng và traffic trong các ngày 08 và 09/12 để xác định nguy cơ bị dính thuật toán spam.",
+      "Thắt chặt quy trình duyệt bài, bổ sung trải nghiệm thực tế và chuyên môn con người vào các bài viết có AI hỗ trợ để đáp ứng tiêu chuẩn E-E-A-T.",
+      "Mở rộng danh sách từ khóa mục tiêu sang các cụm truy vấn dài trên 15 từ và định dạng hỏi đáp chuyên sâu.",
+      "Tách báo cáo đo lường CTR từ nguồn AI theo từng loại URL cụ thể thay vì chỉ nhìn vào chỉ số trung bình của toàn trang web."
+    ],
+    "id": "real-2026-12-12-google-trien-khai-loc-8d0d41",
+    "publishedAt": "12/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-year-in-search-featured-1600x840-1.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google siết chặt nội dung đổi ngày đăng giả mạo trong tài liệu Rater Guidelines mới",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "SEO",
+      "Google Search",
+      "Rater Guidelines",
+      "Content Marketing"
+    ],
+    "summary": "Google vừa cập nhật tài liệu Search Quality Rater Guidelines với những quy chuẩn khắt khe nhắm vào hành vi làm giả ngày tháng đăng bài. Các trang đổi ngày để giả mạo nội dung mới mà không cập nhật thực chất sẽ bị xếp hạng Chất lượng Thấp hoặc Thấp nhất. Ngược lại, nội dung cũ nếu phục vụ đúng mục đích ban đầu và minh bạch thông tin vẫn có thể giữ đánh giá chất lượng cao.",
+    "keyNumbers": [
+      {
+        "value": "189",
+        "label": "tổng số trang tài liệu hướng dẫn mới"
+      },
+      {
+        "value": "182",
+        "label": "số trang của phiên bản trước đó"
+      },
+      {
+        "value": "15",
+        "label": "tháng là khoảng cách giữa hai lần cập nhật"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Chế tài hạ bậc cho thủ thuật làm mới ngày đăng",
+        "body": "Bản hướng dẫn mới của Google bổ sung riêng mục 9.4 dành cho nội dung lỗi thời. Tài liệu chỉ thị rõ cho đội ngũ đánh giá chất lượng gắn nhãn Low hoặc Lowest cho các trang hiển thị ngày đăng giả mạo. Đây là hành vi đổi ngày trên bài viết để đánh lừa người dùng rằng nội dung còn mới trong khi thực tế không có chỉnh sửa giá trị. Trước đây, phiên bản tháng 9/2025 chỉ ghi nhận thực trạng này bằng một ghi chú ngắn mà chưa đưa ra chế tài xử lý cụ thể."
+      },
+      {
+        "heading": "Phân loại rõ trang cần cập nhật và trang giữ nguyên",
+        "body": "Tài liệu chia tách hai nhóm bài viết dựa trên bản chất thông tin để đánh giá độ tươi mới. Nhóm bắt buộc cập nhật gồm trang chủ báo chí, thông tin liên hệ doanh nghiệp, bài hướng dẫn y tế và trang tra cứu bách khoa. Nhóm không nhất thiết phải làm mới bao gồm các bài báo mang tính thời sự tại thời điểm đăng, bài nghiên cứu chuyên ngành hoặc tạp chí. Google khẳng định việc cập nhật trang thường xuyên không đồng nghĩa với việc trang đó đạt chất lượng cao."
+      },
+      {
+        "heading": "Nội dung cũ vẫn được giữ mức chất lượng cao nhất",
+        "body": "Các bài viết cũ nếu đáp ứng tiêu chuẩn High hoặc Highest tại thời điểm tạo ra thì vẫn được giữ nguyên mức đánh giá này. Điều kiện tiên quyết là website phải cung cấp ngữ cảnh rõ ràng để độc giả không nhầm lẫn dữ liệu quá khứ với thực tại. Tuy nhiên, nếu thông tin cũ gây hại cho độc giả như phác đồ điều trị y tế lỗi thời nhưng lại trình bày như kiến thức y khoa hiện hành, trang web đó sẽ lập tức bị xếp vào mức Low hoặc Lowest."
+      },
+      {
+        "heading": "Hạ bậc các trang phóng đại sản phẩm gây hiểu lầm",
+        "body": "Bên cạnh yếu tố thời gian, mục 5.2.3 mới bổ sung quy định xử lý các trang có nội dung gây hiểu lầm ở mức độ nhẹ. Ví dụ cụ thể được đưa ra là trang bán hàng thổi phồng công dụng quá đà về một sản phẩm vô hại cũng có thể bị đánh giá mức Low. Bản hướng dẫn này đồng thời bổ sung thêm các tiêu chí chấm điểm truy vấn phức tạp kết hợp nhiều điều kiện để hệ thống hiểu sát hơn mong muốn của người tìm kiếm."
+      }
+    ],
+    "impact": "Nhiều đội ngũ SEO tại Việt Nam đang duy trì thói quen tự động cập nhật lại ngày xuất bản trên CMS để giữ thứ hạng tìm kiếm tự nhiên. Hướng dẫn mới của Google là tín hiệu trực tiếp để thuật toán truy quét thủ thuật này, đe dọa làm sụt giảm lưu lượng truy cập organic của những trang chỉ đổi ngày mà không nâng cấp nội dung.",
+    "ifIgnored": "Doanh nghiệp đối mặt nguy cơ hàng loạt bài viết trụ cột bị thuật toán gắn cờ chất lượng kém, kéo tụt thứ hạng từ khóa toàn trang và buộc phải tăng chi phí chạy quảng cáo Google Ads đắt đỏ để bù đắp lượng truy cập bị thiếu hụt.",
+    "actionChecklist": [
+      "Dừng ngay các plugin hoặc tính năng tự động đổi ngày bài viết trên hệ thống website doanh nghiệp.",
+      "Rà soát lại toàn bộ bài viết chuyển đổi cao, chỉ cập nhật ngày khi nội dung đã được chỉnh sửa thực chất.",
+      "Bổ sung ghi chú thời gian rõ ràng đối với các bài viết tài liệu cũ để phân biệt với dữ liệu hiện hành.",
+      "Kiểm tra lại trang chi tiết sản phẩm, loại bỏ các mô tả thổi phồng tính năng dễ bị đánh giá gây hiểu lầm."
+    ],
+    "id": "real-2026-12-11-google-siet-chat-noi-8c7cee",
+    "publishedAt": "11/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-rater-guidelines-date-stamp.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "OpenAI ra mắt ChatGPT Business Hub cạnh tranh trực tiếp với Google Business Profile",
@@ -174,132 +299,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/AThHYtXr-cZMKACLD7y5Ed2NWZTC6zY74OIFp1YPmMM/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tdXNlX2Nvbm5lY3RvcnNfdXBkYXRlLnBuZw==.webp",
       "credit": "Ảnh: Social Media Today"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Tối ưu hóa GEO đa ngôn ngữ giúp tăng gấp đôi tỷ lệ được AI tìm kiếm trích dẫn",
-    "isHot": false,
-    "illustration": "zero-click",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "SEO đa ngôn ngữ",
-      "Tối ưu GEO",
-      "Google AI Overviews",
-      "AI Search"
-    ],
-    "summary": "Nghiên cứu mới trên 1.136.972 lượt trích dẫn cho thấy các website phủ nội dung bằng cả tiếng Anh lẫn ngôn ngữ bản địa có tỷ lệ trích dẫn AI đạt 22,9%, so với 11,6% ở website đơn ngôn ngữ. Việc tối ưu hóa câu trả lời đa ngôn ngữ đang trở thành chìa khóa để duy trì hiển thị trên ChatGPT, Claude và Google AI Overviews.",
-    "keyNumbers": [
-      {
-        "value": "1.136.972",
-        "label": "lượt trích dẫn AI được phân tích"
-      },
-      {
-        "value": "22,9%",
-        "label": "tỷ lệ trích dẫn của web song ngữ"
-      },
-      {
-        "value": "95%",
-        "label": "trích dẫn truy vấn bản địa trỏ về trang đúng ngôn ngữ"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Thu thập câu hỏi thực tế của khách hàng theo từng ngôn ngữ",
-        "body": "Doanh nghiệp không nên suy đoán từ khóa tìm kiếm của thị trường quốc tế dựa trên bản dịch thô từ tiếng Anh. Hãy thu thập dữ liệu từ thanh tìm kiếm nội bộ trên website, câu hỏi gửi về bộ phận hỗ trợ và các cuộc trò chuyện bán hàng. Thử nghiệm trực tiếp các câu hỏi này trên ChatGPT, Claude và Google AI Overviews để kiểm tra đối thủ nào đang được trích dẫn. Phân tích 11.664 truy vấn thử nghiệm cho thấy 95% trích dẫn cho câu hỏi tiếng Tây Ban Nha trỏ trực tiếp về các trang bằng tiếng Tây Ban Nha, trong khi tỷ lệ này ở tiếng Anh là 77%."
-      },
-      {
-        "heading": "Lợi thế của việc phủ chủ đề song ngữ đối với thuật toán AI",
-        "body": "Nghiên cứu chỉ ra rằng việc chỉ dịch website mà không hoàn thiện nội dung chi tiết sẽ không mang lại lợi thế trích dẫn. Các website bao phủ đầy đủ chủ đề ở cả tiếng Anh và tiếng Tây Ban Nha được trích dẫn trên ChatGPT cao gấp 3 lần so với trang chỉ có một ngôn ngữ. Ngay cả với các truy vấn bằng tiếng Tây Ban Nha trên ChatGPT, website có nội dung song ngữ đạt tỷ lệ trích dẫn 21,8%, vượt trội so với mức 8,7% của website chỉ có tiếng Tây Ban Nha. Việc cung cấp thêm phiên bản tiếng Anh giúp các mô hình AI xác định nguồn tin có độ tin cậy cao hơn."
-      },
-      {
-        "heading": "Khắc phục khoảng trống thông tin giữa các phiên bản ngôn ngữ",
-        "body": "Nhiều doanh nghiệp thường đầu tư bài viết chuyên sâu, FAQ và bài đánh giá cho trang tiếng Anh nhưng chỉ để mô tả sản phẩm ngắn gọn ở trang ngôn ngữ khác. Khách hàng quốc tế do đó bị thiếu hụt lượng lớn thông tin cần thiết để đưa ra quyết định. Đội ngũ marketing cần rà soát và ưu tiên bản địa hóa các nội dung so sánh, hướng dẫn thực hành và nghiên cứu điển hình. Khi kiểm tra nội dung chuyển ngữ, cần đảm bảo thuật ngữ, ví dụ minh họa và quy định pháp lý phù hợp với bối cảnh địa phương."
-      },
-      {
-        "heading": "Chuẩn hóa hạ tầng kỹ thuật SEO cho các trang dịch",
-        "body": "Để công cụ tìm kiếm và các mô hình AI quét được nội dung, mỗi phiên bản ngôn ngữ phải sở hữu một đường dẫn URL riêng biệt. Việc cài đặt thẻ hreflang là bắt buộc để khai báo cho công cụ tìm kiếm biết quốc gia và ngôn ngữ mục tiêu của từng trang. Toàn bộ dữ liệu thẻ tiêu đề và mô tả meta cũng cần được dịch thuật hoàn chỉnh. Đội ngũ kỹ thuật cần đảm bảo các bot tìm kiếm có thể truy cập và cào dữ liệu mượt mà trên các trang ngôn ngữ mới."
-      }
-    ],
-    "impact": "Tăng diện tích hiển thị thương hiệu trên các công cụ tìm kiếm AI thế hệ mới (GEO), giúp thu hút khách hàng quốc tế và người dùng nước ngoài tại Việt Nam mà không phụ thuộc hoàn toàn vào chi phí quảng cáo trả phí.",
-    "ifIgnored": "Doanh nghiệp sẽ mất toàn bộ lượng truy cập tự nhiên từ AI Search cho các đối thủ cạnh tranh đã tối ưu GEO đa ngôn ngữ, đồng thời lãng phí ngân sách dịch thuật do trang web không được bot AI thu thập và trích dẫn.",
-    "actionChecklist": [
-      "Thử nghiệm 20 câu hỏi phổ biến của khách hàng trên ChatGPT và Google AI Overviews bằng tiếng Anh và tiếng Việt để kiểm tra tỷ lệ xuất hiện.",
-      "Rà soát các trang sản phẩm chủ lực để phát hiện khoảng trống nội dung giữa phiên bản tiếng Việt và tiếng Anh.",
-      "Kiểm tra cấu hình kỹ thuật SEO gồm URL riêng, thẻ hreflang và thẻ meta cho tất cả phiên bản ngôn ngữ trên website.",
-      "Bổ sung phần FAQ và bài viết so sánh chuyên sâu vào các trang ngôn ngữ phụ thay vì chỉ dịch thô mô tả sản phẩm."
-    ],
-    "id": "real-2026-12-10-toi-uu-hoa-geo-cf15f2",
-    "publishedAt": "10/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://www.searchenginejournal.com/wp-content/uploads/2026/12/version-a-–-ai-answer-queries-77.png",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Chiến lược khắc phục lỗ hổng hiển thị thương hiệu trên các công cụ tìm kiếm AI",
-    "isHot": false,
-    "illustration": "zero-click",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Search",
-      "GEO",
-      "Tối ưu AI",
-      "SEO"
-    ],
-    "summary": "Các báo cáo hiển thị AI thường chỉ ra hàng loạt lỗ hổng như thiếu thông tin đề cập hoặc trích dẫn sai giá sản phẩm, khiến đội ngũ tiếp thị gặp khó khăn trong việc xác định ưu tiên. Việc phân loại lỗ hổng thành ba nhóm On-page, Off-page và Technical giúp doanh nghiệp tập trung nguồn lực khắc phục những điểm yếu ảnh hưởng trực tiếp đến câu trả lời của AI.",
-    "keyNumbers": [
-      {
-        "value": "3,19 lần",
-        "label": "Khả năng xuất hiện trong câu trả lời AI khi được trang YouTube trích dẫn đề cập"
-      },
-      {
-        "value": "3,17 lần",
-        "label": "Tỷ lệ tăng khả năng xuất hiện trong câu trả lời AI từ trích dẫn trên Reddit"
-      },
-      {
-        "value": "52%",
-        "label": "Tỷ lệ thay đổi thương hiệu dẫn đầu trong câu trả lời ChatGPT khi kiểm tra lại cùng prompt"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Ba nhóm lỗ hổng hiển thị thương hiệu trên AI",
-        "body": "Dữ liệu tìm kiếm AI được chia thành ba nhóm chính gồm On-page, Off-page và Technical. Nhóm On-page liên quan đến các trang chưa được trích dẫn hoặc thông tin mô tả sản phẩm bị sai lệch trên kênh sở hữu. Nhóm Off-page phản ánh việc thiếu thương hiệu hoặc công cụ AI chỉ trích dẫn từ nguồn đối thủ. Nhóm Technical xoay quanh việc trình thu thập dữ liệu AI không thể truy cập, hiển thị hoặc đọc cấu trúc dữ liệu schema."
-      },
-      {
-        "heading": "Rào cản khiến việc sửa lỗi hiển thị AI bị đình trệ",
-        "body": "Đội ngũ tiếp thị thường coi mọi lỗ hổng đều khẩn cấp như nhau khiến công việc bị quá tải. Bên cạnh đó, nhiều sửa lỗi Off-page nằm ngoài tầm kiểm soát trực tiếp do phụ thuộc vào biên tập viên hoặc chủ trang web bên thứ ba. Nhóm tiếp thị cũng có thể thiếu kỹ năng lập trình để mở chặn bot thu thập hoặc bổ sung dữ liệu schema. Ngoài ra, kết quả tối ưu hiển thị AI thường mất vài tuần hoặc vài tháng mới phản ánh rõ ràng."
-      },
-      {
-        "heading": "Ưu tiên xử lý backlog theo giá trị kinh doanh",
-        "body": "Doanh nghiệp không nên cố gắng khắc phục tất cả lỗ hổng cùng lúc mà cần gom các lỗi có chung nguyên nhân gốc rễ. Việc sắp xếp thứ tự ưu tiên dựa trên ý định mua hàng và giá trị kinh doanh của truy vấn giúp tối ưu hiệu quả nguồn lực. Một trang so sánh toàn diện có giải đáp đầy đủ về giá cả và trường hợp sử dụng sẽ dễ được AI trích dẫn hơn nhiều bài viết ngắn rải rác. Doanh nghiệp cần tập trung xử lý dứt điểm từng nhóm nhỏ thay vì triển khai dàn trải."
-      },
-      {
-        "heading": "Đẩy mạnh sự có mặt trên các nền tảng bên thứ ba",
-        "body": "Nghiên cứu trên 2.000+ thương hiệu cho thấy sự có mặt trên các nền tảng cộng đồng và video mang lại lợi thế vượt trội. Thương hiệu có khả năng xuất hiện trong câu trả lời AI cao gấp 3,19 lần nếu được trích dẫn trên YouTube và 3,17 lần nếu có mặt trên Reddit. Đối với các bài viết tổng hợp mà AI đang trích dẫn, đội ngũ tiếp thị nên chủ động liên hệ tác giả để đề xuất bổ sung thương hiệu. Việc rà soát các trang đánh giá bên thứ ba cũng giúp phát hiện và điều chỉnh kịp thời các thông tin sai lệch."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing chuyển hướng ngân sách và nhân lực từ việc viết bài SEO đại trà sang tập trung tối ưu nội dung trên các nền tảng tác động mạnh tới AI Search như Reddit, YouTube và các trang đánh giá uy tín.",
-    "ifIgnored": "Doanh nghiệp sẽ tiếp tục lãng phí ngân sách sản xuất nội dung không được AI trích dẫn, đồng thời để mất thị phần tìm kiếm AI vào tay đối thủ cạnh tranh trên các công cụ như ChatGPT.",
-    "actionChecklist": [
-      "Phân loại danh sách lỗ hổng hiển thị AI thành ba nhóm On-page, Off-page và Technical",
-      "Rà soát tệp robots.txt và dữ liệu schema để đảm bảo trình thu thập AI không bị chặn",
-      "Thực hiện chiến dịch tiếp cận các tác giả bài viết và cộng đồng trên Reddit, YouTube để tăng đề cập thương hiệu",
-      "Thiết lập quy trình kiểm tra định kỳ hàng ngày trong nhiều tuần để theo dõi biến động hiển thị trên AI"
-    ],
-    "id": "real-2026-12-09-chien-luoc-khac-phuc-d91318",
-    "publishedAt": "09/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/writesonic-partner-stories-december-featured-1600x840-sej.png",
-      "credit": "Ảnh: Search Engine Journal"
     }
   },
   {
