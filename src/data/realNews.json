@@ -1,5 +1,64 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Dữ liệu mới cho thấy mức độ tương tác với ứng dụng AI Muse của Meta giảm mạnh sau ba tuần",
+    "isHot": false,
+    "illustration": "ai-budget",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Meta AI",
+      "Muse App",
+      "Sensor Tower",
+      "Thuật toán"
+    ],
+    "summary": "Dữ liệu từ Sensor Tower ghi nhận mức độ sử dụng ứng dụng trí tuệ nhân tạo Muse của Meta giảm sút đáng kể ở nhiều thị trường chỉ sau ba tuần ra mắt. Dù đạt lượng tải về cao ban đầu, ứng dụng này đang gặp khó khăn trong việc duy trì giá trị dài hạn cho người dùng do đòi hỏi thao tác lệnh thủ công.",
+    "keyNumbers": [
+      {
+        "value": "27",
+        "label": "Thị trường EU"
+      },
+      {
+        "value": "299 USD",
+        "label": "Giá thiết bị Muse Charm"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Sự sụt giảm lượng tương tác ban đầu",
+        "body": "Theo dữ liệu từ Sensor Tower, mức độ sử dụng ứng dụng trí tuệ nhân tạo Muse của Meta giảm mạnh đối với phần lớn người dùng vào tuần thứ ba sau khi tải xuống. Tại các thị trường đã ra mắt ít nhất 14 ngày, tốc độ tăng trưởng người dùng hoạt động hàng ngày trong tuần thứ ba đã giảm tốc rõ rệt. Cụ thể, các thị trường Canada, Japan, Singapore và Australia lần lượt ghi nhận mức giảm 207ppts, 106ppts, 96ppts và 129ppts theo tuần."
+      },
+      {
+        "heading": "Nghịch lý giữa lượt tải và giá trị thực tế",
+        "body": "Bất chấp tín hiệu sụt giảm tương tác, ứng dụng Muse trước đó từng ghi nhận hoạt động tải về khá vững chắc. Thống kê cho thấy Muse từng trở thành ứng dụng được tải về nhiều nhất tại 27 thị trường thuộc Liên minh Châu Âu sau khi ra mắt ban đầu. Đồng thời, Meta cũng thông báo doanh số ban đầu của thiết bị Muse Charm có giá 299 USD đã vượt mức nhu cầu dự kiến của thị trường."
+      },
+      {
+        "heading": "Thách thức về bài toán cá nhân hóa",
+        "body": "Nguyên nhân chính khiến Muse gặp khó khăn nằm ở việc Meta chưa thể chứng minh rõ ràng công dụng của AI đối với sự trao quyền cá nhân. Trong khi các nền tảng khác như Instagram và Facebook áp dụng thuật toán tự động học hỏi hành vi quá khứ để gợi ý nội dung, Muse lại yêu cầu người dùng phải đưa ra câu lệnh trực tiếp. Thói quen sử dụng thụ động được hình thành từ mạng xã hội khiến người dùng ít mặn mà với các công cụ đòi hỏi nhiều nỗ lực thủ công."
+      },
+      {
+        "heading": "Rào cản từ trải nghiệm người dùng",
+        "body": "Ứng dụng Muse hiện tại không thể tự dự đoán nhu cầu người dùng và đôi khi tạo ra cảm giác khó chịu khi đưa ra các gợi ý không đúng thời điểm. Ví dụ thực tế cho thấy một người dùng nhận được nhắc nhở về số dư tài khoản ngân hàng khi đang hỏi thông tin thời tiết. Dù hệ thống liên kết điều này với giới hạn chi tiêu, người dùng lại cảm thấy những phản hồi như vậy là không tự nhiên và gây bất an."
+      }
+    ],
+    "impact": "Cung cấp góc nhìn thực tế cho Trưởng phòng Marketing về hành vi người dùng đối với các công cụ AI đòi hỏi tương tác thủ công thay vì tự động hóa.",
+    "ifIgnored": "Bỏ qua xu hướng dịch chuyển hành vi này có thể khiến chiến lược tích hợp các công cụ AI thủ công vào phễu tiếp thị thiếu hiệu quả.",
+    "actionChecklist": [
+      "Đánh giá lại mức độ phức tạp khi yêu cầu khách hàng tương tác với các ứng dụng AI.",
+      "Nghiên cứu dữ liệu hành vi người dùng từ các bên thứ ba như Sensor Tower khi lập kế hoạch.",
+      "Tránh phụ thuộc vào các công cụ đòi hỏi người dùng phải nhập câu lệnh quá chi tiết.",
+      "Tập trung tối ưu hóa các điểm chạm tự động hóa thay vì bắt khách hàng tự tìm kiếm giải pháp."
+    ],
+    "id": "real-2026-12-13-du-lieu-moi-cho-8440d6",
+    "publishedAt": "13/12/2026",
+    "sourceUrl": "https://www.socialmediatoday.com/news/muse-is-failing-to-hold-user-attention/877174/",
+    "source": "Social Media Today",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/CpBkxL30e98bCAI2ZH5vVrRpE3s-Sn9YKiwUTQ_p8dY/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tZXRhX211c2UucG5n.webp",
+      "credit": "Ảnh: Social Media Today"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Bắt sóng nhu cầu từ YouTube trước khi từ khóa tìm kiếm tăng giá thầu",
@@ -607,66 +666,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/08BsmqkrNxGyK2RROv77ARRazsC4u6WkIM6hgYizXfs/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lZGl0c19pcGFkLnBuZw==.webp",
       "credit": "Ảnh: Social Media Today"
-    }
-  },
-  {
-    "boQua": false,
-    "category": "Meta Ads",
-    "platformIcon": "Facebook",
-    "title": "Instagram tích hợp liên kết tiếp thị liên kết Amazon vào Reels và bài viết",
-    "isHot": false,
-    "illustration": "affiliate-commission",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "Instagram",
-      "Amazon",
-      "Affiliate",
-      "Social Commerce"
-    ],
-    "summary": "Instagram hợp tác với Amazon cho phép nhà sáng tạo gắn liên kết tiếp thị liên kết vào nội dung Reels và bài viết bảng tin. Tính năng này giúp người xem mua sắm trực tiếp qua ứng dụng Amazon Shopping khi xem video hoặc bài đăng.",
-    "keyNumbers": [
-      {
-        "value": "30",
-        "label": "Sản phẩm tối đa mỗi Reel"
-      },
-      {
-        "value": "20",
-        "label": "Sản phẩm tối đa mỗi bài đăng"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cơ chế hoạt động của liên kết Amazon trên Instagram",
-        "body": "Instagram đã bổ sung tính năng kiếm tiền mới thông qua việc hợp tác với Amazon. Sự kết hợp này cho phép các nhà sáng tạo nội dung gắn liên kết tiếp thị liên kết cho các sản phẩm có trên Amazon vào các bài đăng dạng video ngắn Reels và bài viết trên bảng tin. Người dùng khi xem nội dung có thể nhìn thấy các liên kết nhấp được ở góc dưới bên trái màn hình để thực hiện thao tác mua hàng một cách dễ dàng."
-      },
-      {
-        "heading": "Quy trình thiết lập và liên kết tài khoản",
-        "body": "Các nhà sáng tạo đủ điều kiện có thể kết nối tài khoản Instagram cá nhân hoặc chuyên nghiệp với tài khoản Amazon Influencer ngay trong phần Bảng điều khiển chuyên nghiệp trên ứng dụng Instagram. Khi liên kết thành công, hệ thống sẽ tự động đưa các đường dẫn tiếp thị liên kết vào nội dung khi nhà sáng tạo thêm sản phẩm của Amazon. Các liên kết sản phẩm này sẽ dẫn trực tiếp người xem tới ứng dụng mua sắm Amazon Shopping."
-      },
-      {
-        "heading": "Giới hạn số lượng sản phẩm gắn kèm",
-        "body": "Nền tảng Instagram cho phép nhà sáng tạo gắn tối đa 30 sản phẩm cho mỗi video Reels. Đối với các bài viết trên bảng tin thông thường, giới hạn là 20 sản phẩm cho mỗi bài đăng. Khối lượng này mang lại tiềm năng liên kết lớn cho các cơ hội tiếp thị liên kết của người làm nội dung. Nhà sáng tạo cũng có thể theo dõi tỷ lệ hoa hồng cho từng mặt hàng cụ thể."
-      },
-      {
-        "heading": "Mở rộng chiến lược thương mại của Amazon",
-        "body": "Việc tích hợp này tạo thêm một con đường kiếm tiền cho nhà sáng tạo trên Instagram đồng thời giúp Amazon quảng bá sản phẩm qua sự chứng thực của người nổi tiếng. Trước đó, gã khổng lồ bán lẻ này cũng đã thiết lập các mối quan hệ đối tác tiếp thị liên kết tương tự với YouTube và Pinterest. Tuy nhiên, Amazon trước đó đã yêu cầu loại khỏi danh sách các nền tảng làm việc với hệ thống đại lý Muse của Meta do vi phạm các quy hạn chế về công cụ mua sắm tự động."
-      }
-    ],
-    "impact": "Mở ra cơ hội hợp tác mới giữa nhà sáng tạo nội dung và các nhãn hàng trên Instagram thông qua hệ sinh thái thương mại điện tử của Amazon, ảnh hưởng trực tiếp đến cách các nhãn hàng phân bổ ngân sách cho influencer marketing và social commerce.",
-    "ifIgnored": "Bỏ lỡ xu hướng tích hợp mua sắm trực tiếp trên mạng xã hội, khiến thương hiệu chậm chân trong việc tận dụng các kênh tiếp thị liên kết mới và các công cụ chuyển đổi doanh số trực tiếp từ nhà sáng tạo.",
-    "actionChecklist": [
-      "Kiểm tra tính năng Professional Dashboard trên Instagram để nắm bắt các cập nhật liên kết mới.",
-      "Đánh giá lại chiến lược hợp tác với các nhà sáng tạo nội dung có gắn sản phẩm thương mại điện tử.",
-      "Theo dõi tỷ lệ hoa hồng và hiệu suất chuyển đổi từ các liên kết mua sắm trên mạng xã hội.",
-      "Cập nhật các chính sách mới về tự động hóa và công cụ mua sắm giữa Meta và các đối tác."
-    ],
-    "id": "real-2026-11-19-instagram-tich-hop-lien-b314b1",
-    "publishedAt": "19/11/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/sociable-instagram-adds-amazon-affiliate-links/875206/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/yukRQJPIgdoU-lSaHoIn5zgOmLTAWkOOgdOxnRu87bg/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbnN0YWdyYW1fYW1hem9uLnBuZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
     }
   },
   {
