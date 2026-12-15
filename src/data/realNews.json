@@ -1,5 +1,191 @@
 [
   {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google Ads bổ sung 4 tính năng cho AI Max và cảnh báo cài đặt theo dõi URL",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "3 phút đọc",
+    "tags": [
+      "Google Ads",
+      "AI Max",
+      "Theo dõi URL",
+      "Tối ưu chiến dịch"
+    ],
+    "summary": "Google Ads đang triển khai 4 cập nhật quy trình làm việc cho các chiến dịch AI Max nhằm đơn giản hóa việc quản lý và kiểm tra trang đích. Nền tảng vừa bổ sung biểu ngữ hướng dẫn nhà quảng cáo sử dụng ô Final URL suffix thay vì dùng tracking template khi bật tính năng mở rộng URL tự động.",
+    "keyNumbers": [
+      {
+        "value": "4",
+        "label": "cập nhật quy trình AI Max triển khai trong tuần"
+      },
+      {
+        "value": "02/2027",
+        "label": "thời gian bắt đầu chuyển chiến dịch DSA sang AI Max"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cảnh báo chuyển sang Final URL Suffix để tránh lỗi trang 404",
+        "body": "Google Ads hiện hiển thị một biểu ngữ hướng dẫn nhà quảng cáo chuyển sang dùng ô Final URL Suffix thay cho Tracking Template khi bật tính năng mở rộng URL (Final URL expansion) hoặc trang nguồn cung cấp. Theo trang trợ giúp của Google, việc kết hợp tracking template với URL động có thể dẫn đến lỗi 404 hỏng trang nếu không được cấu hình chính xác với các định dạng như {lpurl}? hoặc {lpurl}&. Ngoài ra, mẫu theo dõi sử dụng URL tĩnh không có thẻ {lpurl} có thể khiến người dùng bị chuyển tới sai trang sản phẩm thay vì trang đích động do AI lựa chọn."
+      },
+      {
+        "heading": "Bổ sung bộ lọc tìm kiếm chiến dịch AI Max",
+        "body": "Nền tảng đã tích hợp các bộ lọc mới giúp tìm kiếm nhanh các chiến dịch đang chạy AI Max hoặc có tùy chỉnh văn bản. Sự thay đổi này loại bỏ việc đội ngũ kỹ thuật phải tự đặt tên chiến dịch hoặc gắn nhãn thủ công để phân loại như trước đây. Google cũng cho biết đang chuẩn bị ra mắt thêm bộ lọc dành riêng cho tính năng mở rộng URL trong thời gian tới."
+      },
+      {
+        "heading": "Mở trực tiếp trang đích thực tế từ báo cáo",
+        "body": "Các đường dẫn trong báo cáo Từ khóa tìm kiếm (Search terms) và báo cáo Tài sản (Asset reports) hiện đã cho phép nhấp vào để mở trực tiếp các trang đích thực tế đang hoạt động. Cập nhật này giúp các nhà quản lý dễ dàng kiểm tra và đánh giá chính xác những URL mở rộng mà hệ thống AI đã chọn để dẫn lưu lượng truy cập vào. Việc kiểm tra trang đích thực tế giúp đảm bảo trải nghiệm khách hàng đúng với ngữ cảnh tìm kiếm."
+      },
+      {
+        "heading": "Tăng tốc hiệu lực quy tắc văn bản và lộ trình cho DSA",
+        "body": "Các cập nhật ở phía hệ thống giúp các quy tắc hướng dẫn văn bản (Text guidelines) có hiệu lực nhanh hơn, đồng thời hiển thị xem trước tài sản mượt mà hơn. Các quy tắc này đóng vai trò giới hạn thông điệp và loại trừ các thuật ngữ không mong muốn khi AI tự động tạo nội dung quảng cáo. Ngoài ra, Google xác nhận các chiến dịch Quảng cáo tìm kiếm động (DSA) cũng sẽ tự động bật tính năng mở rộng URL khi được chuyển sang AI Max từ tháng 02/2027."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing rà soát lại hạ tầng theo dõi đo lường trên Google Ads, ngăn chặn nguy cơ lãng phí ngân sách do quảng cáo dẫn người dùng đến trang lỗi 404 hoặc sai trang sản phẩm khi dùng AI Max.",
+    "ifIgnored": "Nếu tiếp tục giữ mẫu theo dõi (tracking template) cũ khi bật mở rộng URL mà không cấu hình đúng thẻ {lpurl}, doanh nghiệp có thể phải trả tiền cho các lượt nhấp hỏng dẫn đến trang 404, làm sụt giảm tỷ lệ chuyển đổi và sai lệch dữ liệu đo lường.",
+    "actionChecklist": [
+      "Rà soát toàn bộ các chiến dịch đang bật tính năng Final URL expansion hoặc page feeds.",
+      "Chuyển các tham số theo dõi sang ô Final URL suffix nếu tracking template không chứa thẻ {lpurl}.",
+      "Sử dụng bộ lọc AI Max mới trên Google Ads để phân loại chiến dịch thay vì gắn nhãn thủ công.",
+      "Bấm kiểm tra trực tiếp các đường link trong báo cáo Search terms để xác minh trang đích AI dẫn khách đến."
+    ],
+    "id": "real-2026-12-15-google-ads-bo-sung-abeabf",
+    "publishedAt": "15/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-ai-max.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google tự động bật tính năng sửa ảnh và nâng chuẩn kích thước trên Merchant Center",
+    "isHot": true,
+    "illustration": "shop-health",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Merchant Center",
+      "Hình ảnh sản phẩm",
+      "Google Ads",
+      "E-commerce Feed"
+    ],
+    "summary": "Google sẽ tự động bật tính năng cải thiện hình ảnh cho các tài khoản Merchant Center nhận được email thông báo từ ngày 14/01. Hệ thống sẽ tự động xóa chữ quảng cáo, logo đè trên ảnh và nâng cấp độ phân giải cho các hình ảnh chưa đạt chuẩn. Từ ngày 31/01, toàn bộ hình ảnh sản phẩm bắt buộc phải đạt kích thước tối thiểu 500 x 500 pixel để hiển thị trên Google và YouTube.",
+    "keyNumbers": [
+      {
+        "value": "500 x 500",
+        "label": "kích thước ảnh tối thiểu (pixel) từ 31/01"
+      },
+      {
+        "value": "14/01",
+        "label": "ngày tự động bật cải thiện hình ảnh"
+      },
+      {
+        "value": "31/01",
+        "label": "hạn chót thay ảnh không đạt chuẩn"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Tự động bật tính năng cải thiện hình ảnh từ 14/01",
+        "body": "Bắt đầu từ ngày 14/01, Google sẽ tự động kích hoạt tính năng tự động cải thiện hình ảnh đối với các tài khoản Merchant Center đã nhận được email thông báo. Hệ thống sẽ tự động quét và thực hiện hai điều chỉnh gồm xóa các lớp phủ quảng cáo như văn bản, watermark hoặc logo, đồng thời nâng cấp độ phân giải đối với ảnh nhỏ hơn kích thước tối thiểu. Quá trình nâng cấp này được Google cam kết sẽ không làm thay đổi diện mạo thực tế của sản phẩm hay tạo ra các yếu tố sáng tạo mới. Tuy nhiên, tính năng nâng độ phân giải sẽ được triển khai dần dần và chỉ áp dụng khi đảm bảo không làm giảm chất lượng hình ảnh."
+      },
+      {
+        "heading": "Quy định kích thước tối thiểu 500 x 500 pixel áp dụng từ 31/01",
+        "body": "Theo thông báo từ Google, bắt đầu từ ngày 31/01, tất cả hình ảnh sản phẩm bắt buộc phải đạt kích thước tối thiểu 500 x 500 pixel để hiển thị trên các nền tảng Google và YouTube. Những sản phẩm có hình ảnh không đáp ứng tiêu chuẩn kích thước này sẽ bị hệ thống từ chối phê duyệt và ngừng hiển thị. Quy định mới này vốn đã được công bố trong bản cập nhật thông số dữ liệu sản phẩm từ tháng 4 trước đó. Do đó, việc Google hỗ trợ tự động sửa ảnh chỉ là phương án bổ trợ và không thể giải quyết triệt để toàn bộ danh mục."
+      },
+      {
+        "heading": "Những việc nhà bán hàng vẫn bắt buộc phải xử lý thủ công",
+        "body": "Hệ thống tự động của Google không thể xử lý hoặc nâng cấp toàn bộ tất cả các hình ảnh chưa đạt chuẩn. Các nhà bán hàng buộc phải rà soát và tự thay thế thủ công những hình ảnh còn lại trước hạn chót 31/01. Đối với nhà bán hàng quản lý nhiều tài khoản, việc kiểm tra thiết lập tự động cần được thực hiện trên từng tài khoản con hoặc đồng bộ từ tài khoản chính. Các công cụ quản lý thông qua Merchant API cũng cho phép người dùng kiểm tra và điều chỉnh trạng thái cài đặt này."
+      },
+      {
+        "heading": "Cách kiểm tra và quản lý cảnh báo trong tài khoản",
+        "body": "Nhà bán hàng có thể truy cập mục Sản phẩm, chọn thẻ Tự động hóa để bật hoặc tắt tính năng Tự động cải thiện hình ảnh bất kỳ lúc nào. Trong phần Cần chú ý, mục Xem lịch sử sẽ hiển thị hai cảnh báo gồm hình ảnh quá nhỏ cho đợt áp dụng sắp tới và hình ảnh đã được áp dụng tối ưu độ phân giải. Đây là nơi giúp nhà quản lý xuất danh sách các sản phẩm đang bị ảnh hưởng bởi quy định kích thước mới. Việc chủ động rà soát giúp doanh nghiệp tránh tình trạng hình ảnh bị can thiệp tự động không theo đúng định hướng thiết kế của thương hiệu."
+      }
+    ],
+    "impact": "Các chiến dịch Google Shopping và Performance Max có nguy cơ bị gián đoạn nguồn cấp dữ liệu, dẫn đến việc sản phẩm bị ngưng hiển thị hàng loạt sau ngày 31/01 nếu hình ảnh không đạt chuẩn 500 x 500 pixel.",
+    "ifIgnored": "Bỏ qua cảnh báo sẽ khiến sản phẩm bị từ chối phê duyệt trên Google và YouTube, làm sụt giảm doanh số trực tiếp, đồng thời hệ thống tự động xóa logo/text trên ảnh có thể làm mất thông tin chương trình khuyến mãi quan trọng.",
+    "actionChecklist": [
+      "Kiểm tra hòm thư quản trị để xác định các tài khoản Merchant Center nhận được thông báo từ Google.",
+      "Truy cập thẻ Automations trong Merchant Center để bật hoặc tắt tính năng tự động sửa ảnh trước ngày 14/01.",
+      "Vào mục View history trong phần Needs attention để xuất danh sách sản phẩm có ảnh dưới 500 x 500 pixel.",
+      "Giao đội thiết kế cập nhật và tải lên lại toàn bộ hình ảnh sản phẩm chưa đạt chuẩn trước ngày 31/01."
+    ],
+    "deadline": "31/01/2027",
+    "id": "real-2026-12-15-google-tu-dong-bat-ddb7d0",
+    "publishedAt": "15/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "TikTok Shop & Ads",
+    "platformIcon": "Video",
+    "title": "IAB khuyến nghị tái cơ cấu vận hành và chuẩn hóa đo lường Creator Marketing",
+    "isHot": false,
+    "illustration": "affiliate-commission",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Creator Marketing",
+      "Đo lường ROI",
+      "Tối ưu ngân sách",
+      "KOL Influencer"
+    ],
+    "summary": "Báo cáo mới từ IAB chỉ ra 94% nhân sự tiếp thị gặp xung đột với cấp lãnh đạo về việc phân bổ ngân sách cho nhà tạo nội dung do thiếu bộ chỉ số ROI nhất quán. Tổ chức này đề xuất doanh nghiệp cần xóa bỏ sự vận hành chồng chéo giữa các phòng ban nội bộ và bổ sung vị trí quản lý tập trung toàn bộ hoạt động Creator.",
+    "keyNumbers": [
+      {
+        "value": "$44 tỷ USD",
+        "label": "Dự báo chi tiêu cho Creator Marketing tại Mỹ năm nay, tăng từ $13,9 tỷ USD năm 2021"
+      },
+      {
+        "value": "94%",
+        "label": "Nhân sự tiếp thị từng tranh cãi với cấp lãnh đạo về quyết định ngân sách Creator"
+      },
+      {
+        "value": "4/5",
+        "label": "Doanh nghiệp có nhóm mua truyền thông và nhóm hợp tác Creator làm việc độc lập"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Xung đột ngân sách do thiếu bằng chứng ROI rõ ràng",
+        "body": "Dù chi tiêu cho nhà tạo nội dung tăng trưởng mạnh từ $13,9 tỷ USD năm 2021 lên $44 tỷ USD năm nay, các thương hiệu vẫn gặp khó khăn trong việc đánh giá hiệu quả kênh này. Báo cáo tháng 11 của IAB cho biết 94% nhân sự tiếp thị từng xảy ra xung đột với cấp lãnh đạo về việc phân bổ ngân sách. Ban điều hành chưa hoàn toàn bị thuyết phục bởi đề xuất giá trị của Creator Marketing nếu chỉ dựa trên sự bùng nổ của thị trường. Họ yêu cầu đội ngũ marketing phải chứng minh được hiệu quả ROI cụ thể trước khi phê duyệt chi phí."
+      },
+      {
+        "heading": "Sự phức tạp khi Creator phát triển đa nền tảng",
+        "body": "Mỗi nền tảng mạng xã hội phát triển theo hướng riêng biệt, khiến giá trị của Creator trên từng kênh không giống nhau. Điển hình như Twitch có đề xuất giá trị khác hoàn toàn so với Instagram, hay YouTube phát triển độc lập với TikTok. Sự phức tạp càng tăng khi các Creator chủ động mở rộng sang nhiều nền tảng và tự xây dựng công ty truyền thông riêng. Điều này đòi hỏi thương hiệu phải liên tục đổi mới hình thức hợp tác, tài trợ và phân phối nội dung."
+      },
+      {
+        "heading": "Tình trạng vận hành rời rạc giữa các phòng ban",
+        "body": "Khảo sát của IAB chỉ ra rằng 4 trong 5 người được hỏi thừa nhận nhóm mua truyền thông và nhóm book Creator vận hành hoàn toàn tách biệt. Bộ phận PR có thể thuê một Creator để xử lý bình luận tiêu cực, trong khi nhóm Marketing hữu cơ book Creator khác ra mắt sản phẩm, và nhóm Paid Ads lại chạy quảng cáo với một KOL hoàn toàn khác. Sự thiếu kết nối này khiến doanh nghiệp không thể tối ưu hóa quy mô và chi phí chung cho hoạt động hợp tác."
+      },
+      {
+        "heading": "Giải pháp tái cơ cấu và tiến trình chuẩn hóa đến năm 2027",
+        "body": "IAB đề xuất doanh nghiệp nên bổ sung vị trí nhân sự ưu tiên Creator (creator-first lead) để bao quát toàn bộ sáng kiến hợp tác trong tổ chức. Đồng thời, IAB đã thành lập nhóm làm việc về đo lường gồm đại diện từ nền tảng, thương hiệu, agency và các công ty martech. Nhóm đặt mục tiêu đạt được sự thống nhất về chuẩn đo lường cơ bản giữa ít nhất hai nền tảng vào giữa năm 2027. Việc chuẩn hóa các chỉ số như lượt xem hay lượt hiển thị sẽ giúp củng cố niềm tin với ban điều hành."
+      }
+    ],
+    "impact": "Tác động trực tiếp đến Trưởng phòng Marketing trong việc bảo vệ ngân sách KOL/Creator trước Ban giám đốc, đồng thời buộc phải tái cấu trúc để loại bỏ tình trạng chi tiêu phân tán giữa các nhóm PR, Social Organic và Paid Ads.",
+    "ifIgnored": "Nếu tiếp tục duy trì cách làm việc đơn lẻ giữa các bộ phận và dùng chỉ số đo lường không thống nhất, bạn sẽ rất khó chứng minh hiệu quả đầu tư và đối mặt nguy cơ bị cắt giảm ngân sách Creator.",
+    "actionChecklist": [
+      "Rà soát toàn bộ ngân sách và danh sách Creator đang làm việc độc lập giữa các nhóm PR, Organic và Paid",
+      "Chỉ định một nhân sự làm đầu mối kiểm soát chung (creator-first lead) cho mọi chiến dịch Creator trong bộ phận",
+      "Thống nhất lại định nghĩa chỉ số đo lường cốt lõi như lượt xem và hiển thị chuẩn giữa các kênh TikTok, YouTube, Meta",
+      "Xây dựng khung báo cáo ROI đồng nhất để trình cấp lãnh đạo trước khi đề xuất ngân sách tiếp theo"
+    ],
+    "id": "real-2026-12-14-iab-khuyen-nghi-tai-a3b8af",
+    "publishedAt": "14/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/how-marketers-can-optimize-their-creator-marketing-strategies-in-2027/876967/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/XLFFUylEhgP0KrTapGTdbb6asNLF0rIbPJJK5VL5zyQ/g:nowe:0:215/c:2500:1412/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzk1MTA2MjkzLmpwZw==.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "Dữ liệu mới cho thấy mức độ tương tác với ứng dụng AI Muse của Meta giảm mạnh sau ba tuần",
@@ -61,69 +247,6 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
-    "title": "Bắt sóng nhu cầu từ YouTube trước khi từ khóa tìm kiếm tăng giá thầu",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Ads",
-      "Từ khóa tìm kiếm",
-      "Xu hướng YouTube",
-      "Tối ưu chi phí"
-    ],
-    "summary": "Nhu cầu tiêu dùng thường hình thành và bùng nổ trong các cộng đồng video trực tuyến rất lâu trước khi xuất hiện trên thanh tìm kiếm. Báo cáo từ YouTube chỉ ra rằng nếu đội ngũ quảng cáo tìm kiếm chỉ dựa vào báo cáo truy vấn, doanh nghiệp sẽ luôn phải mua từ khóa ở thời điểm cạnh tranh và đắt đỏ nhất.",
-    "keyNumbers": [
-      {
-        "value": "15 tỷ",
-        "label": "Lượt xem video chủ đề The Backrooms trước khi chuyển thành phim chiếu rạp"
-      },
-      {
-        "value": "81,4 triệu USD",
-        "label": "Doanh thu mở màn Bắc Mỹ của phim bắt nguồn từ trào lưu YouTube"
-      },
-      {
-        "value": "73%",
-        "label": "Người dùng khẳng định YouTube là nơi tốt nhất để tìm hiểu sâu về sở thích"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Độ trễ tai hại giữa cộng đồng video và báo cáo từ khóa",
-        "body": "Khi một chủ đề văn hóa bắt đầu xuất hiện dưới dạng cụm từ tìm kiếm mới trong báo cáo Google Ads, cộng đồng trực tuyến thường đã bàn luận về nó suốt một thời gian dài trên YouTube. Sự chậm trễ này khiến các nhà quảng cáo tìm kiếm bỏ lỡ giai đoạn nhu cầu đang âm thầm tích lũy. Điển hình như hiện tượng The Backrooms đã thu hút hơn 15 tỷ lượt xem trước khi có trailer phim chính thức, nhưng phần lớn tài khoản tìm kiếm chỉ nhận biết khi lượng truy vấn đột biến quanh ngày phát hành. Nếu chỉ đợi xu hướng tràn sang các phương tiện đại chúng, đội ngũ quảng cáo sẽ luôn ở thế bị động."
-      },
-      {
-        "heading": "Điểm thấu hiểu: Thời khắc trào lưu biến thành từ khóa đắt đỏ",
-        "body": "Một ý tưởng đi vào dòng đại chúng qua ba cột mốc: hiển thị lặp lại, sự tham gia của cộng đồng và sự thấu hiểu chung. Trong đó, thấu hiểu là thời điểm then chốt đối với đội ngũ Paid Search vì người dùng chỉ gõ tìm kiếm khi họ đã gọi được tên sự vật hoặc hiện tượng. Trước khi đạt đến giai đoạn này, nhu cầu tồn tại dưới dạng lượt xem, bình luận và nội dung phái sinh chưa có tên chuẩn hóa. Khi toàn thị trường đã hiểu và bắt đầu tìm kiếm, đối thủ cũng đồng loạt nhảy vào đấu thầu, đẩy giá CPC lên cao."
-      },
-      {
-        "heading": "Khán giả phân mảnh đòi hỏi thay đổi cấu trúc chiến dịch",
-        "body": "Khảo sát chỉ ra 63% người dùng xem nhiều nội dung đại chúng mà ai cũng xem, nhưng đồng thời 67% cũng xem nhiều nội dung ngách mà không người quen nào theo dõi. Sự phân mảnh này là lời cảnh báo cho các cấu trúc tài khoản chỉ tập trung vào một hướng tiếp cận duy nhất. Độ nhận diện trung bình của mười thương hiệu giải trí hàng đầu đã giảm 17 điểm phần trăm trong sáu năm, nhường chỗ cho các nhóm khán giả trung thành quy mô nhỏ. Nhóm người dùng ngách gắn bó sâu sắc này phản ánh đúng hành vi của các từ khóa đuôi dài có tỷ lệ chuyển đổi vượt trội."
-      },
-      {
-        "heading": "Cẩn trọng đối chiếu dữ liệu nghiên cứu nền tảng",
-        "body": "Dù các báo cáo xu hướng mang lại nhiều góc nhìn giá trị, người quản lý chiến dịch cần tỉnh táo rà soát lại số liệu trước khi đưa vào kế hoạch kinh doanh. Bài viết ghi nhận sự không nhất quán giữa bài tổng hợp của đại diện YouTube và báo cáo gốc từ đơn vị nghiên cứu NRG, chẳng hạn quy mô mẫu khảo sát bị lệch giữa 600 người và 939 người. Ngoài ra, một số kết quả khảo sát nhóm tuổi từ 14 đến 24 lại bị gắn nhầm cho tập đối tượng từ 14 đến 44 tuổi. Việc kiểm tra chéo nguồn dữ liệu giúp bảo đảm ngân sách được phân bổ dựa trên sự thật thay vì các tuyên bố tiếp thị đã bị làm tròn."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing có thể phá vỡ thế bị động khi lập kế hoạch Google Ads bằng cách dùng tín hiệu nội dung video để dự báo nhu cầu tìm kiếm, gom từ khóa tiềm năng từ sớm với giá thầu thấp hơn nhiều so với giai đoạn bùng nổ.",
-    "ifIgnored": "Doanh nghiệp sẽ liên tục rơi vào bẫy mua đỉnh giá thầu khi chỉ đuổi theo các từ khóa đã phổ biến, chịu chi phí chuyển đổi cao và chậm chân hơn các đối thủ biết đón đầu xu hướng tiêu dùng từ video.",
-    "actionChecklist": [
-      "Thiết lập cơ chế chia sẻ tín hiệu hàng tuần giữa nhân sự phụ trách sáng tạo nội dung video và nhân sự tối ưu quảng cáo tìm kiếm.",
-      "Theo dõi định kỳ các chủ đề, thuật ngữ mới nổi trên YouTube liên quan đến ngành hàng trước khi chúng xuất hiện trong công cụ Keyword Planner.",
-      "Bổ sung cấu trúc thử nghiệm từ khóa đuôi dài dạng đối sánh mở rộng cho các khái niệm ngách đang nhen nhóm để hứng trọn nhu cầu ban đầu.",
-      "Kiểm tra lại cỡ mẫu và độ tuổi khảo sát trong các báo cáo thị trường của nền tảng trước khi dùng làm căn cứ thuyết phục ban giám đốc duyệt ngân sách."
-    ],
-    "id": "real-2026-12-11-bat-song-nhu-cau-47cece",
-    "publishedAt": "11/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/youtube-230.jpeg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
     "title": "Google triển khai lọc nội dung AI rác trên Discover và hoàn tất đợt phạt spam mới",
     "isHot": false,
     "illustration": "data-signal",
@@ -180,65 +303,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-year-in-search-featured-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "OpenAI ra mắt ChatGPT Business Hub cạnh tranh trực tiếp với Google Business Profile",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "ChatGPT",
-      "Local SEO",
-      "AI Search",
-      "Thương hiệu"
-    ],
-    "summary": "OpenAI chính thức thử nghiệm ChatGPT Business Hub cho phép doanh nghiệp xác minh hồ sơ và hiển thị trực tiếp trong câu trả lời AI. Khác với Google Business Profile, dữ liệu đánh giá và danh mục trên ChatGPT hiện được trích xuất từ các nền tảng bên thứ ba như Yelp hoặc TripAdvisor.",
-    "keyNumbers": [
-      {
-        "value": "4.957",
-        "label": "lượt đánh giá Yelp mà ChatGPT dùng để chấm điểm một tiệm pizza thay vì 11.177 đánh giá trên Google"
-      },
-      {
-        "value": "40.000",
-        "label": "đánh giá trên Google của một nhà sách nhưng ChatGPT lại lấy điểm từ 5.478 đánh giá trên TripAdvisor"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cơ chế quản lý hồ sơ hoàn toàn mới của ChatGPT",
-        "body": "OpenAI đã giới thiệu bản thử nghiệm Businesses in ChatGPT vào ngày 10/11 cho phép doanh nghiệp nhận quyền sở hữu hồ sơ thông qua Business Hub. Khác với Google Business Profile chỉ dành cho đơn vị có địa điểm đón khách trực tiếp, ChatGPT hỗ trợ cả các doanh nghiệp bán hàng thuần trực tuyến. Khi người dùng nhận câu trả lời từ AI, họ có thể nhấp thẳng vào hồ sơ để xem thông tin chi tiết và liên hệ. Toàn bộ quyền quản trị từ Google không thể chuyển giao tự động mà doanh nghiệp phải thiết lập quản trị viên mới trên hệ thống của OpenAI."
-      },
-      {
-        "heading": "Nguồn dữ liệu đánh giá lấy từ bên thứ ba",
-        "body": "Điểm số hiển thị trên ChatGPT hiện không đồng bộ từ Google Reviews mà trích xuất từ các nền tảng đánh giá khác. Thử nghiệm trên ba doanh nghiệp cho thấy điểm xếp hạng được kéo từ Yelp và TripAdvisor kèm các nguồn báo chí như Eater hay Apple Maps. Ví dụ một cửa hàng pizza nhận điểm 4,4 từ 4.957 đánh giá trên Yelp trong khi hồ sơ Google đạt 4,7 sao từ 11.177 đánh giá. Điều này đồng nghĩa danh tiếng thương hiệu trên AI bị chi phối bởi các trang đánh giá vệ tinh chứ không chỉ riêng Google."
-      },
-      {
-        "heading": "Hạn chế tính năng tương tác so với Google",
-        "body": "Google Business Profile cho phép chủ cơ sở trả lời nhận xét trực tiếp và đăng bài viết về sự kiện hoặc khuyến mãi. Ngược lại, OpenAI chưa cung cấp công cụ để phản hồi đánh giá hay tạo bài đăng ưu đãi trực tiếp trong Business Hub. Đối với danh mục ngành nghề, OpenAI sẽ duyệt thủ công các thay đổi và có thể tự động gán nhãn theo nguồn dữ liệu ngoài. Điểm nhận diện xác minh là huy hiệu tích xanh chứng nhận doanh nghiệp đã được đại diện chính thức tiếp quản."
-      },
-      {
-        "heading": "Đo lường hiệu quả và tích hợp dữ liệu bán hàng",
-        "body": "Về phần bán lẻ, các doanh nghiệp đủ điều kiện có thể đồng bộ danh mục sản phẩm từ Shopify hoặc định dạng nguồn cấp từ Merchant Center để hiển thị giá và tồn kho. Hệ thống báo cáo của Business Hub đo lường số lượt nhắc tên thương hiệu và số lượt nhấp vào website thay vì chỉ đếm lượt xem hồ sơ. Các chủ đề khám phá hiển thị theo nhóm chủ đề chứ không cung cấp chi tiết từng câu lệnh truy vấn của người dùng. Ngoài ra, doanh nghiệp trực tuyến có thể triển khai trợ lý AI riêng để trả lời thắc mắc về chính sách và sản phẩm."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không thể chỉ tập trung chăm sóc đánh giá trên Google Reviews để đón đầu làn sóng tìm kiếm bằng AI. Doanh nghiệp cần mở rộng việc quản trị danh tiếng trên đa kênh thông tin và chủ động xác thực hồ sơ trên OpenAI Business Hub để bảo vệ thương hiệu.",
-    "ifIgnored": "Doanh nghiệp có nguy cơ bị gán nhãn sai ngành nghề trên ChatGPT, hiển thị điểm đánh giá thấp từ các nguồn dữ liệu cũ chưa được chăm sóc và đánh mất khách hàng tiềm năng tìm kiếm qua AI vào tay đối thủ đã xác thực tích xanh.",
-    "actionChecklist": [
-      "Kiểm tra xem tên thương hiệu đã xuất hiện hồ sơ trên ChatGPT hay chưa và đăng ký nhận quyền sở hữu qua Business Hub.",
-      "Rà soát lại điểm số và bình luận của thương hiệu trên các nền tảng đánh giá bên thứ ba như TripAdvisor hoặc các trang tin ngành.",
-      "Chuẩn bị nguồn cấp dữ liệu sản phẩm từ Shopify hoặc Google Merchant Center theo đúng định dạng của OpenAI nếu kinh doanh bán lẻ.",
-      "Phân công nhân sự tiếp nhận quyền quản trị viên trên Business Hub và theo dõi định kỳ chỉ số nhắc tên thương hiệu trong báo cáo mới."
-    ],
-    "id": "real-2026-12-11-openai-ra-mat-chatgpt-031f4a",
-    "publishedAt": "11/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-business-profile-chatgpt-business-hub.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -606,65 +670,6 @@
     "source": "Social Media Today",
     "image": {
       "url": "https://imgproxy.divecdn.com/6JfDJ73mfV2owdq8yhMnrfITu3xWGej0UbMKnsdjTnI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hdXN0cmFsaWFuX2ZsYWcucG5n.webp",
-      "credit": "Ảnh: Social Media Today"
-    }
-  },
-  {
-    "category": "Meta Ads",
-    "platformIcon": "Facebook",
-    "title": "Meta phát hành ứng dụng Edits trên iPad và bổ sung tính năng quét bản quyền tự động",
-    "isHot": false,
-    "illustration": "ai-video",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "Meta Edits",
-      "Dựng video",
-      "Bản quyền video",
-      "AI Marketing"
-    ],
-    "summary": "Meta vừa chính thức ra mắt phiên bản ứng dụng dựng video Edits dành cho iPad với giao diện màn hình lớn. Cùng với đó, nền tảng bổ sung tính năng kiểm tra bản quyền tự động trước khi xuất bản và nâng cấp trợ lý AI hỗ trợ tạo kịch bản từ hình ảnh.",
-    "keyNumbers": [
-      {
-        "value": "1.600",
-        "label": "Sticker mới được bổ sung vào ứng dụng"
-      },
-      {
-        "value": "5",
-        "label": "Lượt kiểm tra bản quyền video tối đa mỗi ngày trên iOS"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Ra mắt giao diện iPad với màn hình dựng rộng hơn",
-        "body": "Meta chính thức phát hành phiên bản ứng dụng Edits dành riêng cho máy tính bảng iPad. Thay đổi này mang lại màn hình xem lại và bộ công cụ dựng video rộng rãi hơn đáng kể. Người dùng có thể dễ dàng can thiệp vào các chi tiết nhỏ và truy cập nhiều tùy chọn chỉnh sửa cùng lúc. Trước đó, phiên bản Edits trên hệ điều hành MacOS cũng đã được ra mắt. Cập nhật này giúp quy trình làm video ngắn của các nhà sáng tạo nội dung trở nên linh hoạt hơn."
-      },
-      {
-        "heading": "Tích hợp công cụ kiểm tra bản quyền tự động",
-        "body": "Ứng dụng Edits trên hệ điều hành iOS vừa bổ sung tính năng kiểm tra bản quyền video trước khi xuất bản. Hệ thống sẽ tự động quét dự án video để phát hiện các rủi ro vi phạm bản quyền âm thanh hoặc hình ảnh. Mỗi tài khoản được cấp tối đa 5 lần kiểm tra bản quyền miễn phí trong một ngày. Tính năng này giúp các nhà quảng cáo tránh được các hình phạt vi phạm chính sách nền tảng. Nhờ đó, rủi ro bị hạn chế tài khoản hoặc đánh tụt tương tác video giảm đi đáng kể."
-      },
-      {
-        "heading": "Cải tiến bộ công cụ dựng phim và bộ lọc màu LUT",
-        "body": "Meta bổ sung tùy chọn cắt clip ngay khi nhập dữ liệu để tối ưu thời gian thao tác. Ứng dụng cũng được cập nhật thêm nhiều bộ lọc mới cùng 1.600 sticker phong phú. Nền tảng đang thử nghiệm tính năng nhập tệp LUT cho phép chuyển đổi màu sắc chuyên nghiệp. Tùy chọn này giúp duy trì định dạng và phong cách màu sắc nhất quán cho các dự án video. Việc đồng bộ nhận diện thương hiệu qua màu sắc video nhờ đó trở nên đơn giản hơn."
-      },
-      {
-        "heading": "Mở rộng khả năng hỗ trợ sáng tạo của trợ lý AI",
-        "body": "Trợ lý trí tuệ nhân tạo trong Edits được nâng cấp mạnh mẽ về khả năng xử lý đa phương tiện. Người dùng hiện tại có thể tải trực tiếp hình ảnh và video thô vào đoạn chat với AI. Hệ thống sẽ phân tích dữ liệu đầu vào và đưa ra gợi ý chi tiết để tạo thành video hoàn chỉnh. Tính năng này hỗ trợ đắc lực cho việc lên ý tưởng kịch bản và dựng clip nhanh chóng. Đội ngũ sản xuất nội dung có thể rút ngắn đáng kể thời gian nghiệm thu ý tưởng ban đầu."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing có thêm công cụ chính chủ từ Meta để kiểm soát rủi ro vi phạm bản quyền trước khi phân phối quảng cáo, đồng thời chuẩn hóa quy trình sản xuất video ngắn trên nhiều thiết bị.",
-    "ifIgnored": "Doanh nghiệp dễ gặp sự cố video bị gỡ hoặc tài khoản bị hạn chế phân phối do vi phạm bản quyền âm thanh mà không phát hiện trước trong khâu biên tập.",
-    "actionChecklist": [
-      "Yêu cầu đội ngũ sản xuất nội dung cài đặt Edits trên iPad và iOS để trải nghiệm giao diện mới.",
-      "Bắt buộc kiểm tra bản quyền trên ứng dụng Edits trước khi đăng tải các video chiến dịch lớn.",
-      "Thử nghiệm tính năng nhập tệp LUT để chuẩn hóa màu sắc video theo nhận diện thương hiệu.",
-      "Tận dụng trợ lý AI trong Edits để gợi ý kịch bản dựng từ kho tài nguyên ảnh và video thô."
-    ],
-    "id": "real-2026-11-23-meta-phat-hanh-ung-948c0f",
-    "publishedAt": "23/11/2026",
-    "sourceUrl": "https://www.socialmediatoday.com/news/meta-launches-ipad-version-of-edits/875566/",
-    "source": "Social Media Today",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/08BsmqkrNxGyK2RROv77ARRazsC4u6WkIM6hgYizXfs/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9lZGl0c19pcGFkLnBuZw==.webp",
       "credit": "Ảnh: Social Media Today"
     }
   },
