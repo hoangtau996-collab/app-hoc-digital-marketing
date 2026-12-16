@@ -2,6 +2,187 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Cloudflare tự động báo dữ liệu trang cho AI từ ngày 15/01",
+    "isHot": true,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "SEO AI",
+      "Cloudflare",
+      "Tìm kiếm AI",
+      "Thu thập dữ liệu"
+    ],
+    "summary": "Cloudflare vừa công bố tính năng tự động chia sẻ thông tin trạng thái website cho các công cụ AI và tìm kiếm như OpenAI. Tính năng này được bật mặc định từ ngày 15/01/2027 trên toàn bộ các gói dịch vụ, giúp bot AI khám phá các trang ngách mà không cần phụ thuộc vào hệ thống liên kết ngoài.",
+    "keyNumbers": [
+      {
+        "value": "30%",
+        "label": "Lượt bot gửi yêu cầu lấy trùng lặp dữ liệu cũ trong tháng 11"
+      },
+      {
+        "value": "1%",
+        "label": "Tỷ lệ website được thử nghiệm tính năng với OpenAI từ tháng 7/2026"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cơ chế hoạt động của tính năng chia sẻ dữ liệu trang mới",
+        "body": "Bắt đầu từ ngày 15/01/2027, Cloudflare sẽ tự động kích hoạt tính năng mang tên Share site and page insights cho tất cả website đang vận hành qua mạng lưới của họ. Thay vì chia sẻ toàn bộ nội dung văn bản hoặc danh tính người truy cập, hệ thống chỉ gửi các ghi chú kỹ thuật ngắn gọn gồm tình trạng tải trang, trang có thay đổi hay không và mức độ quan tâm của người dùng. Các trang web mới tạo từ ngày 08/12/2026 đã được áp dụng cơ chế này ngay từ đầu. Quản trị viên có thể tắt tính năng bất cứ lúc nào trong mục Agent Readiness thuộc giao diện quản lý."
+      },
+      {
+        "heading": "Cơ hội hiển thị cho các trang nội dung ít liên kết trỏ về",
+        "body": "Thông thường, bot AI thu thập dữ liệu bằng cách lần theo các đường dẫn liên kết từ trang này sang trang khác, khiến những trang ít backlink dễ dàng bị bỏ sót. Với tính năng mới, tín hiệu được chuyển trực tiếp từ dữ liệu lưu lượng truy cập thực tế của Cloudflare đến các dịch vụ AI đối tác. Trong đợt thử nghiệm trên khoảng 1% website từ tháng 7/2026, giải pháp này đã hỗ trợ OpenAI lập chỉ mục cho hàng trăm triệu trang web mới. Điều này mở ra lợi thế lớn cho các nội dung thực tế của doanh nghiệp như lịch sự kiện hay bảng biểu dịch vụ địa phương."
+      },
+      {
+        "heading": "Kỳ vọng giảm tải hạ tầng máy chủ nhờ hạn chế quét lặp lại",
+        "body": "Số liệu đo lường trong tháng 11 cho thấy hơn 30% yêu cầu từ các bot định danh rõ nguồn gốc chỉ nhằm mục đích lấy lại dữ liệu cũ chưa từng thay đổi. Khi bot nhận được thông báo trang chưa có cập nhật mới, chúng có thể bỏ qua lượt quét đó để tiết kiệm tài nguyên mạng. Điển hình trên trang nohacks.co, bot tìm kiếm của riêng OpenAI đã quét trang media kit 300 lần trong 30 ngày tính đến ngày 09/12, dù trang này chỉ thay đổi tối đa 9 ngày. Dù vậy, Cloudflare lưu ý rằng các website có thể ghi nhận lượng truy cập quét tăng nhẹ lúc đầu khi các trang mới được nhận diện lần đầu tiên."
+      },
+      {
+        "heading": "Quyền phân phối dữ liệu vẫn nằm trong tay nền tảng trung gian",
+        "body": "Cloudflare hiện chỉ gửi tín hiệu cho những công cụ tuân thủ nguyên tắc bot AI có trách nhiệm do họ đặt ra và OpenAI là đối tác duy nhất được chỉ đích danh. Khác với giao thức mở IndexNow vốn chia sẻ tín hiệu thay đổi đến nhiều nền tảng tìm kiếm như Bing hay Amazon, cơ chế mới này do Cloudflare toàn quyền lựa chọn đối tác tiếp nhận. Nếu một dịch vụ AI không nằm trong danh sách phê duyệt của Cloudflare, các trang nội dung ngách vẫn sẽ khó được tìm thấy như trước đây."
+      }
+    ],
+    "impact": "Website doanh nghiệp chạy qua Cloudflare sẽ được ChatGPT và các công cụ tìm kiếm AI đưa vào chỉ mục nhanh hơn rất nhiều mà không bắt buộc phải đổ ngân sách xây dựng backlink. Doanh nghiệp bán lẻ hoặc dịch vụ sở hữu nhiều trang sản phẩm con, trang lịch trình sẽ tăng cơ hội xuất hiện trực tiếp trong câu trả lời gợi ý của AI.",
+    "ifIgnored": "Nếu vô tình tắt tính năng này hoặc không rà soát lại cấu hình hạ tầng, website sẽ mất đi kênh định tuyến tín hiệu trực tiếp đến mô hình tìm kiếm của OpenAI, khiến tốc độ AI cập nhật các trang khuyến mãi hay sản phẩm mới bị chậm hơn đối thủ.",
+    "actionChecklist": [
+      "Liên hệ đội ngũ kỹ thuật website để xác nhận tên miền doanh nghiệp có đang chạy qua hệ thống Cloudflare hay không",
+      "Truy cập trang quản trị Cloudflare và kiểm tra mục Agent Readiness rồi chọn Overview để xác nhận trạng thái cài đặt",
+      "Rà soát các trang danh mục sản phẩm và bảng giá ngách để đảm bảo tốc độ tải trang ổn định trước ngày 15/01/2027",
+      "Theo dõi nhật ký máy chủ và báo cáo lưu lượng truy cập từ bot OpenAI sau thời điểm kích hoạt để đánh giá tải trọng"
+    ],
+    "deadline": "15/01/2027",
+    "id": "real-2026-12-15-cloudflare-tu-dong-bao-f7635c",
+    "publishedAt": "15/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cloudflare-chatgpt.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google mở rộng Search Profiles toàn cầu: Cho phép theo dõi hiệu suất nội dung mạng xã hội trong Search Console",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Search Console",
+      "SEO Social",
+      "Search Profiles",
+      "Đo lường SEO"
+    ],
+    "summary": "Google đã chính thức triển khai tính năng Search Profiles trên phạm vi toàn cầu từ ngày 01/12/2026. Cập nhật này cho phép các nhà tạo nội dung và doanh nghiệp kết nối tài khoản mạng xã hội với Google Search Console để đo lường lượng truy cập tìm kiếm đổ về các bài đăng trên YouTube, TikTok, Instagram và X.",
+    "keyNumbers": [
+      {
+        "value": "10.000",
+        "label": "người theo dõi tối thiểu trên 1 nền tảng để đủ điều kiện"
+      },
+      {
+        "value": "4",
+        "label": "nền tảng mạng xã hội được hỗ trợ kết nối trực tiếp"
+      },
+      {
+        "value": "28 ngày",
+        "label": "khung thời gian tổng quan lưu lượng truy cập trong báo cáo Insights"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Google mở rộng quy mô Search Profiles toàn cầu",
+        "body": "Google ban đầu ra mắt Search Profiles tại Mỹ vào ngày 04/06/2026, sau đó mở rộng sang Canada, Ấn Độ, Brazil và bắt đầu triển khai toàn cầu từ ngày 01/12/2026. Điều kiện tham gia đã được hạ từ 100.000 người theo dõi xuống còn 35.000 vào tháng 8, và tiếp tục giảm xuống mức 10.000 người theo dõi trên bất kỳ nền tảng nào vào tháng 09/2026. Tính năng này cho phép các doanh nghiệp và nhà sáng tạo hiển thị bảng thông tin chính thức gồm tiểu sử, hình ảnh và liên kết mạng xã hội khi người dùng tìm kiếm tên thương hiệu."
+      },
+      {
+        "heading": "Đo lường hiệu suất mạng xã hội trực tiếp trên Google Search Console",
+        "body": "Lần đầu tiên, người làm marketing có thể phân tích hiệu suất tìm kiếm tự nhiên của nội dung mạng xã hội ngay trong Google Search Console kể từ khi tính năng Platform Properties ra mắt vào tháng 07/2026. Hệ thống hỗ trợ 4 nền tảng lớn gồm Instagram, TikTok, X và YouTube. Công cụ này không thay thế các bộ phân tích nội bộ như TikTok Analytics hay YouTube Studio, mà bổ sung góc nhìn mới về cách người dùng khám phá nội dung mạng xã hội thông qua Google Search, Discover và Google News."
+      },
+      {
+        "heading": "Các nhóm báo cáo chi tiết về hành vi tìm kiếm",
+        "body": "Sau khi xác minh tài khoản mạng xã hội, Search Console sẽ cung cấp 3 khu vực báo cáo chính gồm Performance, Insights và Achievements. Báo cáo Insights mang đến cái nhìn tổng quan về xu hướng truy cập trong 28 ngày qua, danh sách nội dung đạt hiệu suất cao nhất và các từ khóa tìm kiếm mà người dùng đã nhập. Ngoài ra, báo cáo Performance cho phép lọc chuyên sâu theo mốc thời gian, quốc gia và truy vấn tìm kiếm để phát hiện chính xác nguồn lưu lượng truy cập."
+      },
+      {
+        "heading": "Đồng bộ thương hiệu và tối ưu hóa hiển thị nội dung",
+        "body": "Cập nhật từ tháng 09/2026 mang đến khả năng quản lý đa tài khoản, giúp doanh nghiệp sở hữu nhiều thương hiệu con dễ dàng vận hành từ một tài khoản đăng nhập duy nhất. Giao diện hiển thị bài viết cũng được cải tiến với hình ảnh thu nhỏ tối ưu và tiêu đề dài hơn nhằm nâng cao trải nghiệm thị giác. Việc định danh chính xác entity thương hiệu trên Google sẽ giúp ngăn ngừa tình trạng nhầm lẫn tên gọi và tăng mức độ uy tín của doanh nghiệp trên kết quả tìm kiếm."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing có thể đo lường chính xác lượng traffic từ Google Search và Discover đổ về các kênh TikTok, Instagram, YouTube hay X mà trước đây không thể thống kê. Điều này giúp tối ưu ngân sách sản xuất nội dung mạng xã hội dựa trên nhu cầu tìm kiếm thực tế của người dùng.",
+    "ifIgnored": "Doanh nghiệp sẽ bỏ lỡ một kênh đo lường lưu lượng tìm kiếm tự nhiên quan trọng dành cho nội dung mạng xã hội. Nếu không đăng ký Search Profile, thương hiệu dễ bị nhầm lẫn entity trên SERP và không thể kiểm soát các từ khóa dẫn người dùng đến các kênh mạng xã hội của mình.",
+    "actionChecklist": [
+      "Kiểm tra các kênh mạng xã hội đạt mốc 10.000 người theo dõi để chuẩn bị xác minh",
+      "Thực hiện đăng ký và xác minh Search Profile trên Google cho thương hiệu",
+      "Tích hợp các tài khoản mạng xã hội vào Google Search Console để theo dõi dữ liệu",
+      "Phân tích báo cáo Insights hàng tháng để định hướng từ khóa cho video và bài viết"
+    ],
+    "id": "real-2026-12-15-google-mo-rong-search-a24927",
+    "publishedAt": "15/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/content-creators-742.jpeg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Publicis ra mắt bộ phận Le CLIC hợp nhất mạng xã hội, nhà sáng tạo và AI",
+    "isHot": false,
+    "illustration": "ai-video",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Marketing",
+      "Influencer",
+      "Social Media"
+    ],
+    "summary": "Publicis Groupe vừa thành lập đơn vị Le CLIC nhằm giải quyết xu hướng hội tụ giữa mạng xã hội, nhà sáng tạo nội dung và các mô hình ngôn ngữ lớn (LLM). Sáng kiến này phản ánh sự thay đổi trong thói quen khám phá thương hiệu của người tiêu dùng.",
+    "keyNumbers": [
+      {
+        "value": "2,3 tỷ",
+        "label": "ID người tiêu dùng của Epsilon"
+      },
+      {
+        "value": "18 triệu",
+        "label": "hồ sơ nhà sáng tạo của Influential"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Xu hướng hội tụ kênh tiếp thị mới",
+        "body": "Publicis Groupe đã giới thiệu bộ phận marketing mới mang tên Le CLIC để xử lý chiến lược kết hợp giữa mạng xã hội, nhà sáng tạo và các mô hình ngôn ngữ lớn. Đơn vị này là sự mở rộng của nhóm đa cơ quan Le Truc ra mắt vào năm 2021. Mục tiêu của Le CLIC là phá vỡ các rào cản silo giữa các phòng ban sáng tạo khác nhau trong mạng lưới."
+      },
+      {
+        "heading": "Nhân sự lãnh đạo và chiến lược",
+        "body": "Julianna Richter, cựu CEO toàn cầu của Ogilvy PR, sẽ gia nhập Publicis vào tháng tới để lãnh đạo Le CLIC với tư cách là CEO toàn cầu về mạng xã hội, nhà sáng tạo và truyền thông kiếm được. Bà sẽ báo cáo trực tiếp cho Giám đốc Chiến lược toàn cầu của Publicis là Carla Serrano. Đơn vị này được thiết kế để hợp tác với nhiều cơ quan sáng tạo khác nhau trong mạng lưới."
+      },
+      {
+        "heading": "Sử dụng tài nguyên công nghệ lớn",
+        "body": "Le CLIC tận dụng các tài sản công nghệ mà tập đoàn đã sở hữu thông qua các thương vụ mua lại trước đó. Điều này bao gồm khả năng tiếp cận 2,3 tỷ ID người tiêu dùng của Epsilon và mạng lưới hơn 18 triệu hồ sơ nhà sáng tạo của Influential. Ngoài ra, đơn vị cũng tích hợp các năng lực cộng tác dữ liệu từ LiveRamp."
+      },
+      {
+        "heading": "Thay đổi trong hành vi của người tiêu dùng",
+        "body": "Sáng kiến này được định vị như một phản ứng trước những thay đổi trong thói quen của người tiêu dùng khi họ ngày càng khám phá và tương tác với thương hiệu qua sự pha trộn của người sáng tạo nội dung, cộng đồng xã hội và các đề xuất từ LLM. Ngân sách quảng cáo đang dịch chuyển khi tiếp thị nhà sáng tạo trở thành kênh truyền thông cốt lõi thay vì chỉ là yếu tố bổ sung cho chiến dịch."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần nhận ra ranh giới giữa mạng xã hội, người sáng tạo và tìm kiếm AI đang mờ dần, đòi hỏi cấu trúc đội ngũ và phân bổ ngân sách phải tích hợp chặt chẽ các kênh này thay vì chạy riêng lẻ.",
+    "ifIgnored": "Bỏ qua xu hướng này sẽ khiến chiến dịch tiếp thị chậm chân trước hành vi khám phá thương hiệu dựa trên AI và nhà sáng tạo của khách hàng.",
+    "actionChecklist": [
+      "Đánh giá lại cách phân bổ ngân sách cho người sáng tạo nội dung trong tổng thể kế hoạch truyền thông.",
+      "Nghiên cứu tích hợp các chiến lược tiếp thị trên nền tảng AI vào quy trình làm việc hiện tại.",
+      "Phá vỡ rào cản làm việc độc lập giữa các nhóm phụ trách mạng xã hội, PR và hiệu suất.",
+      "Lên kế hoạch chuyển đổi nội dung từ mô hình quảng cáo truyền thống sang dạng cộng đồng và đề xuất."
+    ],
+    "id": "real-2026-12-14-publicis-ra-mat-bo-8fa284",
+    "publishedAt": "14/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/9Tqmn53peTXZg2QhEo0BH16kimJK_ZlS2EvW1h9ddmU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9MRS1DTElDLTUuanBn.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Google Ads bổ sung 4 tính năng cho AI Max và cảnh báo cài đặt theo dõi URL",
     "isHot": false,
     "illustration": "data-signal",
@@ -245,127 +426,6 @@
     }
   },
   {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google triển khai lọc nội dung AI rác trên Discover và hoàn tất đợt phạt spam mới",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google SEO",
-      "AI Search",
-      "Thuật toán Google"
-    ],
-    "summary": "Google vừa hoàn tất đợt cập nhật spam tháng 12 chỉ sau một ngày triển khai trên phạm vi toàn cầu. Cùng thời điểm, hãng công bố tín hiệu siết chặt nội dung do AI tạo ra chất lượng thấp trên Google Discover và đưa ra dữ liệu về xu hướng truy vấn dài.",
-    "keyNumbers": [
-      {
-        "value": "3 lần",
-        "label": "Mức tăng các truy vấn dài hơn 15 từ trên Google"
-      },
-      {
-        "value": "1,07%",
-        "label": "CTR trung vị từ nguồn AI Overviews trên 143 website"
-      },
-      {
-        "value": "5 lần",
-        "label": "Tốc độ tăng trưởng các tìm kiếm mang tính cá nhân hoá"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cập nhật spam tháng 12 hoàn tất thần tốc trong một ngày",
-        "body": "Đợt cập nhật chống spam toàn cầu áp dụng cho tất cả ngôn ngữ bắt đầu từ ngày 08/12 và chính thức kết thúc vào ngày 09/12. Google cảnh báo rằng nếu thứ hạng trang web bị sụt giảm do liên kết kém chất lượng trong đợt này, việc gỡ phạt để lấy lại thứ hạng từ các liên kết đó là không thể. Doanh nghiệp cần nhiều tháng để hệ thống tự động ghi nhận lại nếu trang web khắc phục các vi phạm chính sách."
-      },
-      {
-        "heading": "Hành vi người dùng dịch chuyển mạnh sang các truy vấn dài",
-        "body": "Theo số liệu từ đại diện Google Search, các câu hỏi dài hơn 15 từ đã tăng gấp 3 lần trên toàn hệ thống tìm kiếm. Đồng thời, những truy vấn mang tính thói quen cá nhân hoá tăng trưởng hơn 5 lần kể từ đầu năm. Đây là cơ sở cốt lõi để các bản cập nhật gần đây tập trung mạnh vào các câu hỏi phức tạp thay vì từ khoá ngắn truyền thống."
-      },
-      {
-        "heading": "Google Discover chặn đứng nội dung AI kém chất lượng",
-        "body": "Tại sự kiện Zurich, Google xác nhận nguồn cấp Discover đã đồng bộ với các tín hiệu của Search nhằm loại bỏ triệt để nội dung rác do AI tạo ra. Hệ thống thiết lập một cổng kiểm duyệt khắt khe, thẳng tay loại bỏ các bài viết không vượt qua bài kiểm tra E-E-A-T. Google cũng làm rõ rằng AI Mode không đọc trực tiếp mã schema JSON-LD thô của trang tại thời điểm tìm kiếm, mà chuyển đổi dữ liệu thành các thực thể đã lập chỉ mục từ trước."
-      },
-      {
-        "heading": "Tối ưu trích dẫn AI đòi hỏi chiến lược xử lý sâu hơn chèn số liệu",
-        "body": "Nghiên cứu công bố tại NeurIPS cho thấy việc chỉ đơn thuần bổ sung trích dẫn, số liệu hay câu nói của chuyên gia chỉ giúp tăng tỷ lệ xuất hiện trong câu trả lời AI từ 57% lên khoảng 59% đến 61%. Ngược lại, việc chẩn đoán chính xác lý do nội dung bị bỏ qua và chỉnh sửa mục tiêu giúp tỷ lệ trích dẫn tăng lên khoảng 80%. Ngoài ra, phân tích trên 143 website của Siege Media ghi nhận CTR trung vị từ AI là 1,07% so với 1,46% của tìm kiếm thông thường, nhưng các trang nội dung chuyên sâu lại có tỷ lệ click qua AI cao hơn trang chủ."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không thể tiếp tục dùng AI sản xuất hàng loạt bài viết ngắn để kéo traffic từ Discover hay Search. Đội ngũ SEO cần chuyển dịch mục tiêu từ các từ khóa ngắn sang việc giải quyết các câu hỏi chi tiết, phức tạp của người dùng để đón đầu lưu lượng từ AI Search.",
-    "ifIgnored": "Doanh nghiệp sẽ mất hoàn toàn lưu lượng từ Google Discover nếu tiếp tục xuất bản nội dung AI hời hợt thiếu tính xác thực, đồng thời lãng phí ngân sách xây dựng liên kết kém chất lượng vốn không còn khả năng phục hồi thứ hạng sau đợt quét.",
-    "actionChecklist": [
-      "Rà soát lại toàn bộ biến động thứ hạng và traffic trong các ngày 08 và 09/12 để xác định nguy cơ bị dính thuật toán spam.",
-      "Thắt chặt quy trình duyệt bài, bổ sung trải nghiệm thực tế và chuyên môn con người vào các bài viết có AI hỗ trợ để đáp ứng tiêu chuẩn E-E-A-T.",
-      "Mở rộng danh sách từ khóa mục tiêu sang các cụm truy vấn dài trên 15 từ và định dạng hỏi đáp chuyên sâu.",
-      "Tách báo cáo đo lường CTR từ nguồn AI theo từng loại URL cụ thể thay vì chỉ nhìn vào chỉ số trung bình của toàn trang web."
-    ],
-    "id": "real-2026-12-12-google-trien-khai-loc-8d0d41",
-    "publishedAt": "12/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-year-in-search-featured-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Lượng truy cập từ AI tăng 790% tại Chewy với tỷ lệ chuyển đổi vượt SEO truyền thống",
-    "isHot": false,
-    "illustration": "zero-click",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "SEO",
-      "AI Search",
-      "AEO",
-      "Tỷ lệ chuyển đổi"
-    ],
-    "summary": "Báo cáo từ Chewy cho thấy lượng truy cập từ các công cụ AI (AEO) tăng 790% trong quý 3, đồng thời ghi nhận tỷ lệ chuyển đổi cao hơn SEO truyền thống. Dù xuất phát từ quy mô nhỏ, lưu lượng tìm kiếm AI đang trở thành kênh dẫn khách hàng có khả năng chốt đơn rất cao cho thương mại điện tử.",
-    "keyNumbers": [
-      {
-        "value": "790%",
-        "label": "Tăng trưởng lượng truy cập từ AI"
-      },
-      {
-        "value": "21,9 triệu",
-        "label": "Khách hàng hoạt động cuối quý 3"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Xu hướng lượng truy cập từ AI tăng trưởng bứt phá",
-        "body": "CEO Sumit Singh của Chewy công bố trong cuộc họp kết quả kinh doanh ngày 9 tháng 12 rằng lượng truy cập từ các công cụ AI đã tăng 790% so với cùng kỳ. Dù mức tăng này xuất phát từ một quy mô ban đầu rất nhỏ, tổng lượng truy cập kết hợp giữa SEO truyền thống và AI vẫn đạt mức tăng trưởng hai chữ số tầm trung trong quý 3. Trái ngược với lo ngại AI làm sụt giảm truy cập, Chewy vẫn ghi nhận lượng truy cập tìm kiếm tự nhiên tăng trưởng ở mức một chữ số tầm trung."
-      },
-      {
-        "heading": "Tỷ lệ chuyển đổi từ nguồn AI vượt trội hơn SEO",
-        "body": "Lãnh đạo Chewy khẳng định lượng người dùng đến từ các kênh AI có tỷ lệ chuyển đổi tốt hơn so với lượng truy cập SEO thông thường. Nguyên nhân là do người dùng tìm kiếm qua AI hoặc các trợ lý tự động thường đã hoàn thành đoạn đường nghiên cứu sản phẩm trước khi truy cập trang web. Do đó, nhóm khách hàng này bước vào trang bán hàng với trạng thái sẵn sàng mua sắm cao hơn nhiều."
-      },
-      {
-        "heading": "Sự phân hóa hiệu quả SEO giữa các ngành hàng",
-        "body": "Báo cáo của Chewy mang lại góc nhìn tích cực cho các doanh nghiệp bán lẻ trực tuyến, trong khi một số ngành khác lại ghi nhận sút giảm. Trước đó, Ziff Davis công bố không kỳ vọng sự phục hồi từ tìm kiếm, còn Tripadvisor nhận định SEO sẽ tiếp tục gây áp lực lên tăng trưởng đến năm 2027. Điều này cho thấy tác động của tìm kiếm AI phụ thuộc lớn vào mô hình kinh doanh và bản chất sản phẩm của từng ngành."
-      },
-      {
-        "heading": "Chiến lược thích ứng với thương mại dựa trên đại lý AI",
-        "body": "Chewy đặt mục tiêu duy trì vị thế dẫn đầu trong lĩnh vực thương mại đại lý bằng cách hợp tác với các bên đổi mới trong hệ sinh thái AI. Đồng thời, thương hiệu này đang mở rộng năng lực trợ lý AI trên các nền tảng kỹ thuật số của riêng mình. Kết quả đạt 21,9 triệu khách hàng hoạt động vào cuối quý 3 cho thấy chiến lược đón đầu nhu cầu tìm kiếm qua AI đang phát huy tác dụng tích cực."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing định hình lại chiến lược tìm kiếm: AI Search không làm mất đi cơ hội kinh doanh mà tạo ra luồng truy cập chất lượng cao hơn, đòi hỏi phải ưu tiên tối ưu hóa cho công cụ AI (AEO) thay vì chỉ chăm chăm vào SEO từ khóa.",
-    "ifIgnored": "Doanh nghiệp sẽ lãng phí nguồn lực đầu tư bài viết SEO truyền thống có tỷ lệ chốt đơn thấp, đồng thời bị đối thủ vượt mặt trong việc chiếm lĩnh nguồn khách hàng sẵn sàng mua sắm đến từ các câu trả lời AI.",
-    "actionChecklist": [
-      "Cấu hình GA4 để đo lường và tách riêng lượng truy cập đến từ các nền tảng AI Search.",
-      "So sánh tỷ lệ chuyển đổi giữa luồng người dùng từ SEO và luồng người dùng từ AI.",
-      "Cấu trúc lại dữ liệu sản phẩm trên website để công cụ AI dễ trích xuất thông tin.",
-      "Tối ưu trang đích tập trung chốt đơn cho nhóm khách hàng đã qua giai đoạn nghiên cứu từ AI."
-    ],
-    "id": "real-2026-12-11-luong-truy-cap-tu-cdb39b",
-    "publishedAt": "11/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "Meta kết nối trợ lý AI Muse với 7 ứng dụng quản trị và cảnh báo rủi ro rò rỉ dữ liệu",
@@ -547,69 +607,6 @@
     "source": "Marketing Dive",
     "image": {
       "url": "https://imgproxy.divecdn.com/ozRy1C9SqmFRBEKdGEOZIR1QY0q3ua5Z4LpLqgFWcUk/g:nowe:0:13/c:1024:578/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "AI Agent làm đứt gãy dữ liệu hành trình khách hàng khiến việc đo lường quảng cáo gặp khó khăn",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Trí tuệ nhân tạo",
-      "Đo lường Attribution",
-      "Dữ liệu tìm kiếm",
-      "Báo cáo IAB"
-    ],
-    "summary": "Sự bùng nổ của các trợ lý AI đang làm mờ khả năng theo dõi hành trình khách hàng của nhà quảng cáo, đặc biệt là dữ liệu truy vấn tìm kiếm. Dù dữ liệu chuyển đổi cuối cùng ít bị ảnh hưởng hơn, các chỉ số trung gian như lượt xem trang và mô hình phân bổ đa điểm đang dần mất đi độ chính xác.",
-    "keyNumbers": [
-      {
-        "value": "39%",
-        "label": "Mất tín hiệu dữ liệu tìm kiếm"
-      },
-      {
-        "value": "78%",
-        "label": "Khó nối liền tương tác đầu với đơn hàng"
-      },
-      {
-        "value": "63%",
-        "label": "Đánh giá lượt xem trang kém tin cậy"
-      }
-    ],
-    "content": [
-      {
-        "heading": "AI Agent làm đứt gãy hành trình khách hàng",
-        "body": "Hành vi người tiêu dùng sử dụng các đại lý AI như Meta Muse hay ChatGPT để tìm kiếm và so sánh sản phẩm đang làm mờ tầm nhìn của nhà quảng cáo. Theo báo cáo từ IAB và Advertiser Perceptions khảo sát 350 người quyết định đo lường tại các thương hiệu có ngân sách từ $1 triệu trở lên, 78% nhà quảng cáo cho biết sự bùng nổ của AI làm giảm khả năng kết nối từ tương tác đầu tiên đến khi mua hàng. Các công cụ mô hình phân bổ đa điểm (multitouch attribution) chịu tác động lớn do người dùng hoàn tất nghiên cứu ngay trên công cụ AI trước khi truy cập website. Điều này khiến nhà quảng cáo khó theo dõi chính xác các bước trung gian trong phễu chuyển đổi."
-      },
-      {
-        "heading": "Dữ liệu tìm kiếm chịu ảnh hưởng mạnh nhất",
-        "body": "Báo cáo cho thấy 39% người quyết định đo lường báo cáo bị mất tín hiệu đối với dữ liệu truy vấn tìm kiếm (search query data). Trái lại, dữ liệu chuyển đổi ghi nhận khi có giao dịch hoặc đăng ký chỉ ghi nhận 19% bị mất tín hiệu. Việc không nắm được các bước giữa phát hiện sản phẩm và giao dịch dẫn đến rủi ro đánh giá quá cao các kênh chốt đơn cuối cùng. Đồng thời, vai trò thực sự của AI trong việc dẫn dắt khách hàng đến quyết định mua sắm dễ bị đánh giá thấp."
-      },
-      {
-        "heading": "Trách nhiệm từ cả nền tảng AI và hạ tầng doanh nghiệp",
-        "body": "Thách thức đo lường hiện nay xuất phát từ cả phía các nền tảng AI lẫn hạ tầng theo dõi của chính nhà quảng cáo. Có 61% nhà quảng cáo phản ánh các nền tảng AI lược bỏ hoặc không chia sẻ các tín hiệu người tiêu dùng quan trọng. Ở chiều ngược lại, 38% nhà quảng cáo thừa nhận hệ thống theo dõi của chính họ chưa thu thập đủ phạm vi dữ liệu chuyển đổi và tương tác. AI xuất hiện càng làm trầm trọng thêm những điểm mù vốn có trong hạ tầng kỹ thuật của doanh nghiệp."
-      },
-      {
-        "heading": "Sự suy giảm hiệu quả của các chỉ số đo lường truyền thống",
-        "body": "Khoảng 63% nhà quảng cáo cho rằng các chỉ số như số lượt xem trang (page views) không còn đáng tin cậy như trước do người dùng vào web khi đã sẵn sàng mua hàng. Về rủi ro kênh, 56% nhà quảng cáo đánh giá quảng cáo tìm kiếm trả phí (paid search) chịu rủi ro cao nhất, tiếp theo là tìm kiếm tự nhiên (organic search) với 54% và mạng xã hội với 32%. Dù gặp khó khăn, 65% vẫn nhìn nhận sự dịch chuyển sang tìm kiếm bằng AI là tích cực cho đo lường dài hạn, trong khi chỉ 7% coi đây là gián đoạn nghiêm trọng."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing đối mặt với nguy cơ phân bổ sai ngân sách khi các kênh Paid Search bị suy giảm tín hiệu tìm kiếm, trong khi các kênh chốt đơn cuối (Last-Click) dễ bị phân bổ thừa điểm thưởng. Việc theo dõi hiệu quả chiến dịch toàn phễu trở nên sai lệch nếu tiếp tục dựa vào chỉ số truyền thống như Page Views hay Session Duration.",
-    "ifIgnored": "Doanh nghiệp sẽ tiếp tục đổ tiền vào các kênh chốt đơn cuối mà không biết AI mới là yếu tố tạo ra nhu cầu ban đầu, dẫn tới việc cắt giảm sai ngân sách ở đầu phễu và sụt giảm doanh thu dài hạn do hệ thống tracking lỗi thời.",
-    "actionChecklist": [
-      "Rà soát lại mô hình phân bổ Attribution hiện tại để giảm phụ thuộc vào ghi nhận Last-Click.",
-      "Nâng cấp hạ tầng tracking Server-Side và First-Party Data để giảm điểm mù khi khách hàng tương tác qua AI.",
-      "Điều chỉnh KPI đánh giá chiến dịch Paid Search, bớt phụ thuộc vào chỉ số Page Views truyền thống.",
-      "Tối ưu hóa nội dung thương hiệu để xuất hiện trực tiếp trong câu trả lời của các trợ lý AI như Meta Muse hay ChatGPT."
-    ],
-    "id": "real-2026-12-03-ai-agent-lam-dut-8f3ced",
-    "publishedAt": "03/12/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/yc5Z2dgVGP4t4yOFxhyoOKu2WSfny5uOKoLQW48do14/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk2ODE1MjU4LmpwZw==.webp",
       "credit": "Ảnh: Marketing Dive"
     }
   },
