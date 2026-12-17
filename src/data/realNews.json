@@ -2,123 +2,194 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
-    "title": "Cloudflare tự động báo dữ liệu trang cho AI từ ngày 15/01",
+    "title": "Google thông báo cập nhật Core Update tháng 01/2027 trong khi bản cập nhật tháng 12/2026 vẫn đang triển khai",
     "isHot": true,
     "illustration": "data-signal",
     "readTime": "4 phút đọc",
     "tags": [
-      "SEO AI",
-      "Cloudflare",
-      "Tìm kiếm AI",
-      "Thu thập dữ liệu"
+      "Google Core Update",
+      "SEO 2027",
+      "Thuật toán Google",
+      "Thứ hạng tìm kiếm"
     ],
-    "summary": "Cloudflare vừa công bố tính năng tự động chia sẻ thông tin trạng thái website cho các công cụ AI và tìm kiếm như OpenAI. Tính năng này được bật mặc định từ ngày 15/01/2027 trên toàn bộ các gói dịch vụ, giúp bot AI khám phá các trang ngách mà không cần phụ thuộc vào hệ thống liên kết ngoài.",
+    "summary": "Google vừa bất ngờ thông báo kế hoạch phát hành bản cập nhật cốt lõi (Core Update) vào tháng 01/2027 trên Google Search Status Dashboard. Đáng chú ý, thông báo này đưa ra trong khi đợt cập nhật cốt lõi tháng 12/2026 vẫn chưa hoàn tất triển khai. Bản cập nhật sắp tới sẽ tập trung cải thiện cách hệ thống đánh giá nội dung, đặc biệt nhấn mạnh vào tính tươi mới (freshness) và khả năng xử lý các câu hỏi tìm kiếm dài, phức tạp.",
     "keyNumbers": [
       {
-        "value": "30%",
-        "label": "Lượt bot gửi yêu cầu lấy trùng lặp dữ liệu cũ trong tháng 11"
+        "value": "3",
+        "label": "Bản cập nhật cốt lõi liên tiếp kể từ tháng 11"
       },
       {
-        "value": "1%",
-        "label": "Tỷ lệ website được thử nghiệm tính năng với OpenAI từ tháng 7/2026"
+        "value": "1 đến 2 tuần",
+        "label": "Thời gian dự kiến còn lại để hoàn thành đợt cập nhật tháng 12"
+      },
+      {
+        "value": "01/2027",
+        "label": "Thời điểm dự kiến tung ra bản cập nhật cốt lõi tiếp theo"
       }
     ],
     "content": [
       {
-        "heading": "Cơ chế hoạt động của tính năng chia sẻ dữ liệu trang mới",
-        "body": "Bắt đầu từ ngày 15/01/2027, Cloudflare sẽ tự động kích hoạt tính năng mang tên Share site and page insights cho tất cả website đang vận hành qua mạng lưới của họ. Thay vì chia sẻ toàn bộ nội dung văn bản hoặc danh tính người truy cập, hệ thống chỉ gửi các ghi chú kỹ thuật ngắn gọn gồm tình trạng tải trang, trang có thay đổi hay không và mức độ quan tâm của người dùng. Các trang web mới tạo từ ngày 08/12/2026 đã được áp dụng cơ chế này ngay từ đầu. Quản trị viên có thể tắt tính năng bất cứ lúc nào trong mục Agent Readiness thuộc giao diện quản lý."
+        "heading": "Bối cảnh dồn dập của các đợt cập nhật thuật toán",
+        "body": "Google đã đăng tải thông tin về bản cập nhật cốt lõi tháng 01/2027 trên Search Status Dashboard. Đợt cập nhật tháng 12/2026 vừa bắt đầu từ ngày 02/12 và ước tính mất từ 1 đến 3 tuần để hoàn tất. Như vậy, đợt cập nhật tháng 12 nhiều khả năng chỉ kết thúc vào khoảng ngày 23/12 đến 30/12. Đây sẽ là đợt cập nhật cốt lõi thứ 3 liên tiếp mà Google triển khai tính từ tháng 11."
       },
       {
-        "heading": "Cơ hội hiển thị cho các trang nội dung ít liên kết trỏ về",
-        "body": "Thông thường, bot AI thu thập dữ liệu bằng cách lần theo các đường dẫn liên kết từ trang này sang trang khác, khiến những trang ít backlink dễ dàng bị bỏ sót. Với tính năng mới, tín hiệu được chuyển trực tiếp từ dữ liệu lưu lượng truy cập thực tế của Cloudflare đến các dịch vụ AI đối tác. Trong đợt thử nghiệm trên khoảng 1% website từ tháng 7/2026, giải pháp này đã hỗ trợ OpenAI lập chỉ mục cho hàng trăm triệu trang web mới. Điều này mở ra lợi thế lớn cho các nội dung thực tế của doanh nghiệp như lịch sự kiện hay bảng biểu dịch vụ địa phương."
+        "heading": "Trọng tâm mới: Độ tươi mới và truy vấn phức tạp",
+        "body": "Theo thông báo chính thức, bản cập nhật tháng 01/2027 tập trung nâng cao khả năng đánh giá nội dung của thuật toán. Trong đó, tiêu chí tính tươi mới (freshness) của thông tin được đặt làm trọng tâm. Ngoài ra, hệ thống cũng tối ưu hóa khả năng phản hồi khi người dùng đưa ra các câu hỏi tìm kiếm dài và phức tạp hơn. Đợt cập nhật này sẽ áp dụng đồng loạt trên toàn cầu cho tất cả ngôn ngữ và vị trí địa lý."
       },
       {
-        "heading": "Kỳ vọng giảm tải hạ tầng máy chủ nhờ hạn chế quét lặp lại",
-        "body": "Số liệu đo lường trong tháng 11 cho thấy hơn 30% yêu cầu từ các bot định danh rõ nguồn gốc chỉ nhằm mục đích lấy lại dữ liệu cũ chưa từng thay đổi. Khi bot nhận được thông báo trang chưa có cập nhật mới, chúng có thể bỏ qua lượt quét đó để tiết kiệm tài nguyên mạng. Điển hình trên trang nohacks.co, bot tìm kiếm của riêng OpenAI đã quét trang media kit 300 lần trong 30 ngày tính đến ngày 09/12, dù trang này chỉ thay đổi tối đa 9 ngày. Dù vậy, Cloudflare lưu ý rằng các website có thể ghi nhận lượng truy cập quét tăng nhẹ lúc đầu khi các trang mới được nhận diện lần đầu tiên."
+        "heading": "Thách thức đo lường dữ liệu trong mùa lễ hội",
+        "body": "Thông thường, đội ngũ tiếp thị cần ít nhất 1 tuần hoàn chỉnh sau khi đợt cập nhật kết thúc để so sánh dữ liệu với giai đoạn trước đó. Tuy nhiên, đợt cập nhật tháng 12 hoàn tất đúng vào tuần lễ Giáng sinh và Năm mới, thời điểm hành vi người dùng vốn đã có sự biến động lớn. Việc Google tiếp tục tung ra bản cập nhật mới ngay trong tháng 01/2027 khiến việc phân tách tác động của từng đợt cập nhật trở nên vô cùng khó khăn. Lần gần nhất một đợt cập nhật cốt lõi bắt đầu vào tháng 1 là đợt cập nhật ngày 13/01/2020."
       },
       {
-        "heading": "Quyền phân phối dữ liệu vẫn nằm trong tay nền tảng trung gian",
-        "body": "Cloudflare hiện chỉ gửi tín hiệu cho những công cụ tuân thủ nguyên tắc bot AI có trách nhiệm do họ đặt ra và OpenAI là đối tác duy nhất được chỉ đích danh. Khác với giao thức mở IndexNow vốn chia sẻ tín hiệu thay đổi đến nhiều nền tảng tìm kiếm như Bing hay Amazon, cơ chế mới này do Cloudflare toàn quyền lựa chọn đối tác tiếp nhận. Nếu một dịch vụ AI không nằm trong danh sách phê duyệt của Cloudflare, các trang nội dung ngách vẫn sẽ khó được tìm thấy như trước đây."
+        "heading": "Yêu cầu tối ưu hóa nội dung cho giai đoạn tới",
+        "body": "Yếu tố tươi mới đã tồn tại trong thuật toán Google qua cơ chế ưu tiên các nội dung mới xuất bản cho các chủ đề phù hợp. Tuy nhiên, việc đưa tiêu chí này vào trọng tâm của bản cập nhật tháng 01/2027 cho thấy Google đòi hỏi cao hơn về việc cập nhật thông tin thường xuyên. Các trang web chỉ dựa vào nội dung cố định mà không cập nhật số liệu hay thông tin mới có thể đối mặt với nguy cơ sụt giảm thứ hạng. Đội ngũ sản xuất nội dung cần chuẩn bị kịch bản tối ưu lại toàn bộ hệ thống bài viết hiện có."
+      },
+      {
+        "heading": "Đối soát và ghi nhận dữ liệu chính xác",
+        "body": "Google khuyến nghị các nhà quản trị trang web chủ động theo dõi bảng trạng thái để cập nhật tiến độ. Để tránh nhầm lẫn giữa biến động do thuật toán và biến động mùa vụ mua sắm, việc ghi chú thời gian trên các công cụ phân tích là bắt buộc. Google sẽ tiếp tục cập nhật trang lịch sử phát hành thứ hạng ngay khi đợt cập nhật tháng 12 hoàn tất. Đội ngũ tiếp thị cần duy trì sự bình tĩnh và không nên đưa ra các thay đổi vội vàng trong giai đoạn nhạy cảm này."
       }
     ],
-    "impact": "Website doanh nghiệp chạy qua Cloudflare sẽ được ChatGPT và các công cụ tìm kiếm AI đưa vào chỉ mục nhanh hơn rất nhiều mà không bắt buộc phải đổ ngân sách xây dựng backlink. Doanh nghiệp bán lẻ hoặc dịch vụ sở hữu nhiều trang sản phẩm con, trang lịch trình sẽ tăng cơ hội xuất hiện trực tiếp trong câu trả lời gợi ý của AI.",
-    "ifIgnored": "Nếu vô tình tắt tính năng này hoặc không rà soát lại cấu hình hạ tầng, website sẽ mất đi kênh định tuyến tín hiệu trực tiếp đến mô hình tìm kiếm của OpenAI, khiến tốc độ AI cập nhật các trang khuyến mãi hay sản phẩm mới bị chậm hơn đối thủ.",
+    "impact": "Trưởng phòng Marketing sẽ gặp rất nhiều khó khăn khi phân tích báo cáo SEO cuối năm do dữ liệu bị nhiễu nặng bởi 2 đợt cập nhật thuật toán dồn dập đan xen với biến động lượng truy cập mùa lễ Tết.",
+    "ifIgnored": "Doanh nghiệp có thể đánh giá sai nguyên nhân tăng giảm truy cập tự nhiên, đưa ra các quyết định chỉnh sửa cấu trúc website vội vàng trong kỳ nghỉ lễ, dẫn đến nguy cơ tuột thứ hạng nghiêm trọng khi bản cập nhật tháng 01/2027 chính thức quét qua.",
     "actionChecklist": [
-      "Liên hệ đội ngũ kỹ thuật website để xác nhận tên miền doanh nghiệp có đang chạy qua hệ thống Cloudflare hay không",
-      "Truy cập trang quản trị Cloudflare và kiểm tra mục Agent Readiness rồi chọn Overview để xác nhận trạng thái cài đặt",
-      "Rà soát các trang danh mục sản phẩm và bảng giá ngách để đảm bảo tốc độ tải trang ổn định trước ngày 15/01/2027",
-      "Theo dõi nhật ký máy chủ và báo cáo lưu lượng truy cập từ bot OpenAI sau thời điểm kích hoạt để đánh giá tải trọng"
+      "Đánh dấu (Annotate) mốc thời gian bắt đầu và kết thúc của đợt cập nhật tháng 12/2026 trên Google Search Console và GA4.",
+      "Tách biệt dữ liệu truy cập giai đoạn nghỉ lễ (24/12 - 01/01) ra khỏi các báo cáo hiệu suất SEO định kỳ.",
+      "Lập danh sách các bài viết chủ lực có lượng truy cập cao để chuẩn bị cập nhật thông tin mới, phục vụ tiêu chí freshness.",
+      "Tạm hoãn các kế hoạch thay đổi lớn về Technical SEO hoặc cấu trúc URL cho đến khi cả hai đợt cập nhật hoàn tất ổn định."
     ],
-    "deadline": "15/01/2027",
-    "id": "real-2026-12-15-cloudflare-tu-dong-bao-f7635c",
-    "publishedAt": "15/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
+    "id": "real-2026-12-16-google-thong-bao-cap-6c7309",
+    "publishedAt": "16/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
     "source": "Search Engine Journal",
     "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/cloudflare-chatgpt.webp",
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-january-2027-core-update.jpg",
       "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Meta Ads",
+    "platformIcon": "Facebook",
+    "title": "Meta triển khai các hạn chế mới đối với tài khoản thiếu niên tại Mỹ",
+    "isHot": "true",
+    "illustration": "account-security",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Meta Ads",
+      "Tài khoản thiếu niên",
+      "Chính sách nền tảng",
+      "Quảng cáo Facebook"
+    ],
+    "summary": "Meta bắt đầu triển khai các biện pháp bảo vệ và giới hạn sử dụng mới cho người dùng dưới 18 tuổi trên Facebook và Instagram tại Mỹ. Đây là một phần trong thỏa thuận dàn xếp vụ kiện trị giá 18 tỷ USD với các tổng chưởng lý bang. Các quy định này sẽ siết chặt thời gian trực tuyến và cách thức hiển thị nội dung cho nhóm tuổi vị thành niên.",
+    "keyNumbers": [
+      {
+        "value": "18 tỷ USD",
+        "label": "Giá trị dàn xếp vụ kiện"
+      },
+      {
+        "value": "63%",
+        "label": "Tỷ lệ thiếu niên bị ảnh hưởng nếu áp dụng chung"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Bối cảnh triển khai quy định mới",
+        "body": "Meta đã chính thức thực hiện các bước đầu tiên của bộ tiêu chuẩn bảo vệ thiếu niên mới tại thị trường Mỹ. Động thái này xuất phát từ cam kết trong thỏa thuận dàn xếp vụ kiện trị giá 18 tỷ USD với một liên minh gồm 52 tổng chưởng lý bang vào tháng 8. Trong khi đó, Meta cũng đang gây sức ép buộc các đối thủ cạnh tranh phải áp dụng các tiêu chuẩn an toàn tương tự."
+      },
+      {
+        "heading": "Các giới hạn thời gian và thông báo",
+        "body": "Bắt đầu từ ngày 16 tháng 12, lời nhắc nghỉ lướt mạng xuất hiện sau mỗi 15 phút, cùng với các cảnh báo khi người dùng đạt tổng thời gian 60 phút hoặc 90 phút mỗi ngày. Đến tháng 2, Meta sẽ áp dụng giới hạn mặc định hai giờ mỗi ngày trên cả Facebook và Instagram, tính cộng dồn trên nhiều tài khoản. Nền tảng cũng chặn mặc định từ nửa đêm đến 6 giờ sáng, tắt thông báo từ 10 giờ tối đến 7 giờ sáng và từ 8 giờ sáng đến 3 giờ chiều trong năm học."
+      },
+      {
+        "heading": "Kiểm soát thuật toán và bảng tin",
+        "body": "Phụ huynh có thể thiết lập bảng tin của con cái theo thứ tự thời gian, chỉ hiển thị bài đăng từ những người mà họ theo dõi hoặc bạn bè. Cài đặt này thay thế cho nội dung do thuật toán đề xuất. Thiếu niên cũng có thể lựa chọn cài đặt này làm mặc định cho tài khoản của mình. Meta hướng người dùng trẻ tuổi đến các yếu tố mang tính xây dựng hơn như các dự án trên Instagram để phát triển kỹ năng thực tế."
+      },
+      {
+        "heading": "Tác động đến hệ sinh thái cạnh tranh",
+        "body": "Meta ước tính rằng giới hạn thời gian hai giờ hằng ngày trên Instagram, Facebook, TikTok, YouTube và Snapchat sẽ ảnh hưởng đến 63% thanh thiếu niên. Con số này cao hơn nhiều so với mức 8% nếu chỉ tính riêng trên Instagram và Facebook. Meta lập luận rằng người dùng trẻ tuổi sẽ chuyển sang các ứng dụng khác khi đạt giới hạn, do đó các quy định cần được áp dụng đồng bộ trên toàn bộ ngành."
+      },
+      {
+        "heading": "Triển vọng mở rộng chính sách",
+        "body": "Phó chủ tịch truyền thông của Meta, Andy Stone, đã đăng tải các cập nhật cho thấy Google, TikTok và Snap vẫn chưa đồng ý áp dụng các hạn chế tương tự. Tuy nhiên, Meta dự kiến sẽ phải thực hiện các biện pháp hạn chế tương tự tại các khu vực khác vào năm 2027. Các quốc gia hiện đang tiếp tục xem xét việc áp dụng lệnh hạn chế hoặc cấm mạng xã hội đối với lứa tuổi vị thành niên."
+      }
+    ],
+    "impact": "Trưởng phòng quảng cáo cần lưu ý rằng lượng thời gian trực tuyến và khả năng tiếp cận đối tượng khán giả dưới 18 tuổi trên Facebook và Instagram sẽ suy giảm rõ rệt. Các quy định giới hạn thời gian và ẩn thông báo làm thay đổi hành vi tiêu thụ nội dung của nhóm tuổi này.",
+    "ifIgnored": "Bỏ qua xu hướng này sẽ khiến nhà quảng cáo tiếp tục phân bổ ngân sách sai lệch vào phân khúc khán giả vị thành niên có thời gian hiển thị quảng cáo bị bóp nghẹt bởi các giới hạn thời gian và bộ lọc thuật toán.",
+    "actionChecklist": [
+      "Rà soát lại tỷ trọng ngân sách đang phân bổ cho nhóm đối tượng dưới 18 tuổi tại thị trường Mỹ",
+      "Đánh giá lại các chiến dịch creative hướng đến đối tượng vị thành niên trước các khung giờ bị tắt thông báo",
+      "Theo dõi sát sao động thái của Google và TikTok về việc áp dụng các giới hạn tương tự",
+      "Chuẩn bị phương án dịch chuyển tệp khách hàng mục tiêu sang các nhóm tuổi lớn hơn nếu các hạn chế này được nhân rộng vào năm 2027"
+    ],
+    "deadline": "Tháng 2 năm 2027",
+    "id": "real-2026-12-16-meta-trien-khai-cac-d7dca4",
+    "publishedAt": "16/12/2026",
+    "sourceUrl": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/",
+    "source": "Social Media Today",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/1B4yMGzzZ8j3u6QIeTSz9JbKJ2xBgWB3wVL7v2zLIZo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tZXRhX3RlZW5fcmVzdHJpY3Rpb25zLnBuZw==.webp",
+      "credit": "Ảnh: Social Media Today"
     }
   },
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
-    "title": "Google mở rộng Search Profiles toàn cầu: Cho phép theo dõi hiệu suất nội dung mạng xã hội trong Search Console",
+    "title": "Google triển khai bản cập nhật thuật toán cốt lõi tháng 12 năm 2026",
     "isHot": false,
-    "illustration": "data-signal",
+    "illustration": "zero-click",
     "readTime": "4 phút đọc",
     "tags": [
-      "Google Search Console",
-      "SEO Social",
-      "Search Profiles",
-      "Đo lường SEO"
+      "Google Core Update",
+      "SEO",
+      "Thuật toán tìm kiếm",
+      "Spam Update"
     ],
-    "summary": "Google đã chính thức triển khai tính năng Search Profiles trên phạm vi toàn cầu từ ngày 01/12/2026. Cập nhật này cho phép các nhà tạo nội dung và doanh nghiệp kết nối tài khoản mạng xã hội với Google Search Console để đo lường lượng truy cập tìm kiếm đổ về các bài đăng trên YouTube, TikTok, Instagram và X.",
+    "summary": "Google chính thức thông báo bản cập nhật cốt lõi tháng 12 năm 2026 đã bắt đầu triển khai từ ngày 2 tháng 12 và kéo dài đến ba tuần. Bản cập nhật này tập trung cải thiện cách hệ thống đánh giá nội dung phù hợp cho các truy vấn dài, phức tạp cũng như kết quả cá nhân hóa.",
     "keyNumbers": [
       {
-        "value": "10.000",
-        "label": "người theo dõi tối thiểu trên 1 nền tảng để đủ điều kiện"
+        "value": "3 tuần",
+        "label": "thời gian triển khai tối đa"
       },
       {
-        "value": "4",
-        "label": "nền tảng mạng xã hội được hỗ trợ kết nối trực tiếp"
+        "value": "2 tháng 12",
+        "label": "ngày bắt đầu cập nhật"
       },
       {
-        "value": "28 ngày",
-        "label": "khung thời gian tổng quan lưu lượng truy cập trong báo cáo Insights"
+        "value": "8 tháng 12",
+        "label": "ngày bắt đầu bản cập nhật spam"
       }
     ],
     "content": [
       {
-        "heading": "Google mở rộng quy mô Search Profiles toàn cầu",
-        "body": "Google ban đầu ra mắt Search Profiles tại Mỹ vào ngày 04/06/2026, sau đó mở rộng sang Canada, Ấn Độ, Brazil và bắt đầu triển khai toàn cầu từ ngày 01/12/2026. Điều kiện tham gia đã được hạ từ 100.000 người theo dõi xuống còn 35.000 vào tháng 8, và tiếp tục giảm xuống mức 10.000 người theo dõi trên bất kỳ nền tảng nào vào tháng 09/2026. Tính năng này cho phép các doanh nghiệp và nhà sáng tạo hiển thị bảng thông tin chính thức gồm tiểu sử, hình ảnh và liên kết mạng xã hội khi người dùng tìm kiếm tên thương hiệu."
+        "heading": "Thời gian và phạm vi triển khai bản cập nhật",
+        "body": "Bản cập nhật cốt lõi tháng 12 năm 2026 bắt đầu diễn ra từ ngày 2 tháng 12 và áp dụng cho tất cả vị trí địa lý cũng như ngôn ngữ có trên Google Search. Quá trình triển khai có thể kéo dài tối đa ba tuần để hoàn tất trên toàn bộ các trung tâm dữ liệu của Google. Đây là bản cập nhật cốt lõi thứ tư của Google trong năm 2026."
       },
       {
-        "heading": "Đo lường hiệu suất mạng xã hội trực tiếp trên Google Search Console",
-        "body": "Lần đầu tiên, người làm marketing có thể phân tích hiệu suất tìm kiếm tự nhiên của nội dung mạng xã hội ngay trong Google Search Console kể từ khi tính năng Platform Properties ra mắt vào tháng 07/2026. Hệ thống hỗ trợ 4 nền tảng lớn gồm Instagram, TikTok, X và YouTube. Công cụ này không thay thế các bộ phân tích nội bộ như TikTok Analytics hay YouTube Studio, mà bổ sung góc nhìn mới về cách người dùng khám phá nội dung mạng xã hội thông qua Google Search, Discover và Google News."
+        "heading": "Mục tiêu tối ưu hóa nội dung và truy vấn",
+        "body": "Google cho biết bản cập nhật này nhằm mang lại nhiều cải tiến trong cách hệ thống hiểu và xếp hạng nội dung có liên quan. Hệ thống sẽ tối ưu hóa tốt hơn đối với các câu hỏi có độ dài lớn và phức tạp hơn của người dùng. Ngoài ra, tính năng kết quả cá nhân hóa cũng được nâng cấp cho những người dùng bật tính năng cá nhân hóa."
       },
       {
-        "heading": "Các nhóm báo cáo chi tiết về hành vi tìm kiếm",
-        "body": "Sau khi xác minh tài khoản mạng xã hội, Search Console sẽ cung cấp 3 khu vực báo cáo chính gồm Performance, Insights và Achievements. Báo cáo Insights mang đến cái nhìn tổng quan về xu hướng truy cập trong 28 ngày qua, danh sách nội dung đạt hiệu suất cao nhất và các từ khóa tìm kiếm mà người dùng đã nhập. Ngoài ra, báo cáo Performance cho phép lọc chuyên sâu theo mốc thời gian, quốc gia và truy vấn tìm kiếm để phát hiện chính xác nguồn lưu lượng truy cập."
+        "heading": "Bản cập nhật spam chạy song song",
+        "body": "Nằm bên trong đợt triển khai cốt lõi này, Google cũng tung ra bản cập nhật spam tháng 12 năm 2026. Bản cập nhật spam bắt đầu chạy từ ngày 8 tháng 12 và được đánh dấu hoàn thành vào ngày 9 tháng 12. Google liệt kê bản cốt lõi và bản spam là hai cập nhật riêng biệt trên bảng trạng thái tìm kiếm."
       },
       {
-        "heading": "Đồng bộ thương hiệu và tối ưu hóa hiển thị nội dung",
-        "body": "Cập nhật từ tháng 09/2026 mang đến khả năng quản lý đa tài khoản, giúp doanh nghiệp sở hữu nhiều thương hiệu con dễ dàng vận hành từ một tài khoản đăng nhập duy nhất. Giao diện hiển thị bài viết cũng được cải tiến với hình ảnh thu nhỏ tối ưu và tiêu đề dài hơn nhằm nâng cao trải nghiệm thị giác. Việc định danh chính xác entity thương hiệu trên Google sẽ giúp ngăn ngừa tình trạng nhầm lẫn tên gọi và tăng mức độ uy tín của doanh nghiệp trên kết quả tìm kiếm."
+        "heading": "Khuyến nghị về thời điểm phân tích dữ liệu",
+        "body": "Các trang web ghi nhận biến động thứ hạng kể từ ngày 2 tháng 12 cần lưu ý thời gian diễn ra bản cập nhật. Google khuyến nghị quản trị viên nên chờ ít nhất một tuần sau khi bản cập nhật hoàn tất trước khi so sánh dữ liệu Search Console. Khoảng thời gian so sánh hợp lý là giữa tuần sau khi hoàn tất với tuần chạy ngay trước khi đợt triển khai bắt đầu."
       }
     ],
-    "impact": "Trưởng phòng Marketing có thể đo lường chính xác lượng traffic từ Google Search và Discover đổ về các kênh TikTok, Instagram, YouTube hay X mà trước đây không thể thống kê. Điều này giúp tối ưu ngân sách sản xuất nội dung mạng xã hội dựa trên nhu cầu tìm kiếm thực tế của người dùng.",
-    "ifIgnored": "Doanh nghiệp sẽ bỏ lỡ một kênh đo lường lưu lượng tìm kiếm tự nhiên quan trọng dành cho nội dung mạng xã hội. Nếu không đăng ký Search Profile, thương hiệu dễ bị nhầm lẫn entity trên SERP và không thể kiểm soát các từ khóa dẫn người dùng đến các kênh mạng xã hội của mình.",
+    "impact": "Trưởng phòng Marketing cần nắm lịch trình cập nhật để giải thích kịp thời các biến động lưu lượng tự nhiên từ ngày 2 tháng 12 cho ban lãnh đạo, tránh đưa ra các quyết định tối ưu SEO vội vàng khi dữ liệu chưa ổn định.",
+    "ifIgnored": "Nếu vội vã thay đổi cấu trúc website hoặc nội dung dựa trên biến động chưa dứt, đội ngũ có thể làm sai lệch hiệu suất SEO dài hạn khi các trung tâm dữ liệu của Google chưa cập nhật xong.",
     "actionChecklist": [
-      "Kiểm tra các kênh mạng xã hội đạt mốc 10.000 người theo dõi để chuẩn bị xác minh",
-      "Thực hiện đăng ký và xác minh Search Profile trên Google cho thương hiệu",
-      "Tích hợp các tài khoản mạng xã hội vào Google Search Console để theo dõi dữ liệu",
-      "Phân tích báo cáo Insights hàng tháng để định hướng từ khóa cho video và bài viết"
+      "Đánh dấu ngày 2 tháng 12 cùng mốc ngày 8 và 9 tháng 12 trên báo cáo hiệu suất Search Console",
+      "Chờ bản cập nhật chính thức hoàn tất và đợi thêm ít nhất một tuần trước khi phân tích số liệu",
+      "So sánh dữ liệu lưu lượng truy cập của tuần sau khi cập nhật với tuần từ ngày 25 tháng 11 đến ngày 1 tháng 12",
+      "Theo dõi thông báo hoàn tất trên bảng trạng thái tìm kiếm để gửi phản hồi qua Search Console nếu cần"
     ],
-    "id": "real-2026-12-15-google-mo-rong-search-a24927",
-    "publishedAt": "15/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
+    "id": "real-2026-12-16-google-trien-khai-ban-7c8a20",
+    "publishedAt": "16/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
     "source": "Search Engine Journal",
     "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/content-creators-742.jpeg",
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
@@ -608,66 +679,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/ozRy1C9SqmFRBEKdGEOZIR1QY0q3ua5Z4LpLqgFWcUk/g:nowe:0:13/c:1024:578/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Meta Ads",
-    "platformIcon": "Facebook",
-    "title": "Chính phủ Úc thúc đẩy luật cho phép người dùng tắt thuật toán mạng xã hội",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "Chính sách quảng cáo",
-      "Thuật toán",
-      "Mạng xã hội",
-      "Dữ liệu người dùng"
-    ],
-    "summary": "Chính phủ Úc đang tiến gần hơn đến việc thông qua luật bắt buộc các nền tảng mạng xã hội phải cung cấp tùy chọn tắt thuật toán gợi ý nội dung. Nếu được thông qua, người dùng có thể chuyển sang chế độ hiển thị theo trình tự thời gian mặc định, làm thay đổi cách thức phân phối nội dung quảng cáo.",
-    "keyNumbers": [
-      {
-        "value": "5%",
-        "label": "Mức phạt tối đa trên doanh thu toàn cầu"
-      },
-      {
-        "value": "109.200.000",
-        "label": "Mức phạt đề xuất ban đầu bằng USD"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Dự luật về quyền kiểm soát thuật toán",
-        "body": "Chính phủ Úc đang thực hiện các bước tiếp theo để triển khai luật buộc các nền tảng mạng xã hội cung cấp tùy chọn tắt thuật toán dựa trên tương tác. Mục tiêu là cho phép người dùng chuyển sang chế độ hiển thị bài đăng theo trình tự thời gian. Khi đó, người dùng chỉ nhìn thấy nội dung từ các tài khoản họ chủ động theo dõi."
-      },
-      {
-        "heading": "Thay đổi về chế tài xử phạt",
-        "body": "Sau khi đạt được thỏa thuận với đảng Greens, dự luật đã có những điều chỉnh quan trọng về mức phạt. Mức phạt tối đa cho việc vi phạm nghĩa vụ này được nâng lên tới 5% doanh thu toàn cầu của nền tảng. Con số này thay thế cho đề xuất ban đầu của Công đảng là mức phạt lên tới 109.200.000 USD."
-      },
-      {
-        "heading": "Mở rộng phạm vi quản lý",
-        "body": "Dự luật hiện bao gồm các quy định cụ thể hơn về việc kiểm tra các tính năng thiết kế có khả năng gây nghiện. Chính phủ cũng dự kiến thành lập một cơ quan thanh tra khiếu nại kỹ thuật số để giải quyết các vấn đề nhỏ. Đồng thời, các quy định mới sẽ xem xét việc cho phép các nhà nghiên cứu tạo tài khoản để kiểm tra sự tuân thủ của nền tảng."
-      },
-      {
-        "heading": "Lộ trình thực thi dự kiến",
-        "body": "Dù vấp phải sự phản đối từ một số nhóm và lo ngại về quyền tự do ngôn luận, chính phủ Úc vẫn quyết tâm thúc đẩy dự luật này. Nếu được thông qua, các luật về quyền tắt thuật toán dự kiến sẽ có hiệu lực từ cuối năm 2027. Đây được xem là trường hợp thử nghiệm quan trọng có thể định hình các quy định tương tự tại các thị trường khác."
-      }
-    ],
-    "impact": "Nếu luật này được áp dụng, khả năng phân phối quảng cáo dựa trên hành vi và sở thích của người dùng tại Úc sẽ bị hạn chế đáng kể, buộc các nhà quảng cáo phải chuyển dịch ngân sách sang nội dung tự nhiên hoặc các kênh tiếp cận trực tiếp hơn.",
-    "ifIgnored": "Bỏ qua xu hướng này sẽ khiến chiến lược quảng cáo của bạn mất khả năng thích nghi khi các nền tảng bị buộc phải thay đổi cách hiển thị nội dung, dẫn đến sụt giảm hiệu quả tiếp cận khách hàng mục tiêu.",
-    "actionChecklist": [
-      "Đánh giá tỷ lệ ngân sách quảng cáo phụ thuộc vào thuật toán gợi ý tại thị trường Úc.",
-      "Xây dựng kế hoạch dự phòng cho các kênh sở hữu (owned media) để giảm phụ thuộc vào thuật toán nền tảng.",
-      "Tập trung tối ưu hóa nội dung để tăng tỷ lệ người dùng chủ động theo dõi thương hiệu.",
-      "Theo dõi sát sao các cập nhật chính sách từ Meta và TikTok liên quan đến thị trường Úc."
-    ],
-    "deadline": "Cuối năm 2027",
-    "id": "real-2026-11-24-chinh-phu-uc-thuc-abafae",
-    "publishedAt": "24/11/2026",
-    "sourceUrl": "https://www.socialmediatoday.com/news/australian-government-moves-ahead-with-algorithm-opt-out-legislation/875698/",
-    "source": "Social Media Today",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/6JfDJ73mfV2owdq8yhMnrfITu3xWGej0UbMKnsdjTnI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hdXN0cmFsaWFuX2ZsYWcucG5n.webp",
-      "credit": "Ảnh: Social Media Today"
     }
   },
   {
