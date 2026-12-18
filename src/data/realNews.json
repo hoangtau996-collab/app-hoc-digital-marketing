@@ -1,5 +1,190 @@
 [
   {
+    "category": "TikTok Shop & Ads",
+    "platformIcon": "Video",
+    "title": "TikTok ra mắt trợ lý AI Promi tư vấn quảng cáo và tối ưu ngân sách trực tiếp",
+    "isHot": false,
+    "illustration": "ai-budget",
+    "readTime": "3 phút đọc",
+    "tags": [
+      "TikTok Ads",
+      "Trợ lý AI",
+      "Promi",
+      "Tối ưu quảng cáo"
+    ],
+    "summary": "TikTok đang triển khai trợ lý trí tuệ nhân tạo mới mang tên Promi nhằm hỗ trợ trực tiếp cho các nhà quảng cáo ngay trên ứng dụng. Công cụ này cung cấp thông tin tư vấn chuyên sâu theo từng tài khoản về mục tiêu chiến dịch, ngân sách cũng như hiệu suất vận hành. Việc tích hợp Promi giúp người dùng dễ dàng truy cập tất cả công cụ quảng bá và giải quyết sự cố trong cùng một giao diện.",
+    "keyNumbers": [
+      {
+        "value": "2023",
+        "label": "Năm bắt đầu thử nghiệm trợ lý Tako"
+      },
+      {
+        "value": "06/2026",
+        "label": "Thời điểm ra mắt Symphony agent"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Tích hợp trợ lý AI Promi vào mục Promote",
+        "body": "TikTok đang triển khai trợ lý AI mới mang tên Promi nhằm hỗ trợ người chạy quảng cáo đưa ra các quyết định tối ưu. Người dùng có thể truy cập Promi thông qua một biểu tượng nằm trong phần Promote của ứng dụng. Trợ lý này có khả năng trả lời các thắc mắc liên quan đến mục tiêu quảng cáo, mức ngân sách và hiệu suất vận hành. Đây là bước đi giúp cụ thể hóa dữ liệu tài khoản thành các gợi ý mang tính cá nhân hóa."
+      },
+      {
+        "heading": "Giải đáp và xử lý sự cố quảng cáo trực tiếp",
+        "body": "Promi được thiết kế với các câu lệnh gợi ý tự động như hướng dẫn gia tăng lượt xem quảng cáo hoặc chọn đúng mục tiêu cho chiến dịch. Bên cạnh đó, công cụ còn tích hợp lối tắt truy cập nhanh tới kho voucher, thông tin lý do quảng cáo bị từ chối và trạng thái đơn hàng. Sự kết hợp này giúp nhà quảng cáo nắm bắt toàn bộ công cụ quảng bá ở một nơi duy nhất. Việc xử lý sự cố vi phạm hay theo dõi voucher nhờ đó trở nên nhanh chóng hơn."
+      },
+      {
+        "heading": "Hệ sinh thái công cụ AI ngày càng mở rộng",
+        "body": "Promi không phải là trợ lý AI đầu tiên mà nền tảng này phát triển để phục vụ người dùng. Trước đó, TikTok đã thử nghiệm trợ lý Tako từ năm 2023 và giới thiệu Seller Assistant vào tháng 5 nhằm hỗ trợ các thương hiệu bán hàng. Đến tháng 6 năm 2026, nền tảng tiếp tục ra mắt Symphony agent để giúp các nhà tiếp thị xây dựng chiến dịch dựa trên phân tích xu hướng. Ngoài ra, trợ lý mua sắm cũng hỗ trợ người dùng theo dõi giá cả và tình trạng sản phẩm."
+      },
+      {
+        "heading": "Tối ưu hóa trải nghiệm tư vấn trong ứng dụng",
+        "body": "Việc bổ sung trợ lý Promote mới cung cấp thêm một kênh tham vấn trực tiếp từ hệ thống AI của TikTok. Người dùng không cần phải rời khỏi ứng dụng để tìm kiếm sự trợ giúp hay tài liệu hướng dẫn kỹ thuật. Mọi gợi ý đều dựa trên dữ liệu thực tế của chính tài khoản đang vận hành. Điều me này giúp rút ngắn thời gian thao tác và tăng độ chính xác khi thiết lập chiến dịch."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing có thêm công cụ hỗ trợ nhân sự vận hành tự chẩn đoán nguyên nhân quảng cáo bị từ chối, kiểm tra voucher và tham khảo gợi ý tối ưu ngân sách ngay trên di động mà không mất thời gian chờ phản hồi từ bộ phận hỗ trợ.",
+    "ifIgnored": "Đội ngũ quảng cáo sẽ tiếp tục tốn thời gian xử lý thủ công các lỗi duyệt quảng cáo, bỏ lỡ các khuyến nghị điều chỉnh ngân sách theo thời gian thực từ AI của TikTok và làm chậm tốc độ tối ưu chiến dịch.",
+    "actionChecklist": [
+      "Kiểm tra sự xuất hiện của biểu tượng Promi trong mục Promote trên ứng dụng TikTok.",
+      "Thử nghiệm đặt câu hỏi cho Promi về nguyên nhân quảng cáo bị từ chối hoặc cách tăng lượt xem.",
+      "Hướng dẫn chuyên viên vận hành tận dụng các lối tắt kiểm tra voucher và trạng thái đơn hàng.",
+      "Đối chiếu gợi ý ngân sách của Promi với số liệu thực tế trước khi phê duyệt điều chỉnh chi phí."
+    ],
+    "id": "real-2026-12-17-tiktok-ra-mat-tro-a89b8b",
+    "publishedAt": "17/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/kVnEy5aTifPg_mmkAe8LGPPB1cYXttHJ-gyOZcmb22Q/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfcHJvbWkucG5n.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google Search Console chính thức bổ sung chỉ số Clicks và CTR cho câu trả lời AI",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Search Console",
+      "AI Overviews",
+      "SEO",
+      "Đo lường Traffic"
+    ],
+    "summary": "Google vừa bổ sung báo cáo chỉ số lượt nhấp (Clicks) và tỷ lệ nhấp (CTR) cho các câu trả lời generative AI trong Search Console. Cập nhật này giúp các doanh nghiệp chính thức đo lường được lượng truy cập miễn phí đổ về từ AI Overviews và AI Mode thay vì chỉ nhìn thấy lượt hiển thị như trước.",
+    "keyNumbers": [
+      {
+        "value": "1/12",
+        "label": "Thời điểm Google cập nhật Clicks và CTR vào báo cáo AI"
+      },
+      {
+        "value": "5 khoảng",
+        "label": "Mức chia thị phần hiển thị AI từ 0-20% đến 80-100%"
+      },
+      {
+        "value": "100 lượt hiển thị",
+        "label": "Ngưỡng tối thiểu để nhóm truy vấn hiển thị thị phần"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Google Search Console bổ sung dữ liệu nhấp chuột cho tính năng AI",
+        "body": "Từ ngày 1/12, Google đã chính thức thêm các chỉ số lượt nhấp (Clicks) và tỷ lệ nhấp (CTR) vào báo cáo generative AI trong Search Console. Trước đó, kể từ ngày 3/6, công cụ này chỉ hiển thị số lượt hiển thị (Impressions) khiến các nhà quản trị không thể biết người dùng có truy cập website hay không. Báo cáo này áp dụng cho các tính năng như AI Overviews và AI Mode trên trang kết quả tìm kiếm. Đây là nguồn truy cập miễn phí được Google ghi nhận và phân phối trực tiếp cho các trang web."
+      },
+      {
+        "heading": "Gom nhóm truy vấn theo chủ đề và tích hợp mạng xã hội",
+        "body": "Do chính sách bảo mật, Google không hiển thị chi tiết từng câu hỏi riêng lẻ của người dùng mà gom các truy vấn tương tự thành từng nhóm chủ đề. Các nhóm chủ đề này được phân loại theo xu hướng như hàng đầu, đang tăng hoặc đang giảm để tiện theo dõi. Ngoài ra, chỉ số thị phần hiển thị (Impression share) được chia thành 5 khoảng từ 0-20% cho tới 80-100% đối với các nhóm có trên 100 lượt hiển thị. Tính năng báo cáo này cũng mở rộng đo lường sang các kênh mạng xã hội đã xác minh như YouTube, Instagram, TikTok và X."
+      },
+      {
+        "heading": "Các giới hạn kỹ thuật cần lưu ý khi phân tích số liệu",
+        "body": "Dữ liệu mới xuất hiện trong báo cáo vẫn có những giới hạn nhất định mà đội ngũ marketing cần nắm rõ trước khi làm báo cáo. Công cụ này không bao gồm lượng truy cập từ ứng dụng Gemini độc lập hay các nền tảng tìm kiếm AI ngoài Google. Lượt nhấp từ AI được tính là một phần tách ra từ tổng lượt nhấp tìm kiếm tự nhiên hiện có chứ không phải lượng traffic cộng thêm mới hoàn toàn. Những website chủ động tắt tính năng generative AI hoặc có quá ít lượt hiển thị sẽ không thấy xuất hiện báo cáo này."
+      },
+      {
+        "heading": "Dịch chuyển chiến lược từ xếp hạng trang sang trích dẫn AI",
+        "body": "Việc Google xây dựng hệ thống báo cáo riêng cho AI cho thấy tầm quan trọng của việc xuất hiện trong các câu trả lời tổng hợp. Đơn vị đo lường thành công trong SEO đang dịch chuyển từ việc giữ vị trí trên trang kết quả sang việc được AI lựa chọn trích dẫn vào câu trả lời. Doanh nghiệp chủ động tối ưu nội dung để AI sử dụng sẽ duy trì được lợi thế cạnh tranh trên hệ sinh thái tìm kiếm. Theo dõi sát báo cáo này giúp người làm marketing chứng minh được giá trị thực sự của chiến lược nội dung AI với cấp lãnh đạo."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing có thể tách biệt rõ ràng lượng traffic đến từ câu trả lời AI với tìm kiếm truyền thống, từ đó báo cáo chính xác hiệu quả đầu tư SEO và chứng minh đóng góp của nội dung đối với dòng lượng truy cập.",
+    "ifIgnored": "Nếu không theo dõi dữ liệu mới này, bạn sẽ lầm tưởng traffic SEO truyền thống bị sụt giảm mà không nhận ra người dùng đang chuyển sang bấm vào câu trả lời AI, dẫn đến quyết định sai lầm khi cắt giảm ngân sách SEO.",
+    "actionChecklist": [
+      "Truy cập Search Console để kiểm tra xem tài khoản đã được mở báo cáo Clicks và CTR cho Generative AI hay chưa.",
+      "Xác minh quyền sở hữu các kênh mạng xã hội như YouTube, TikTok, Instagram trong Search Console để gom dữ liệu đo lường.",
+      "Rà soát các nhóm chủ đề đang tăng trưởng trong báo cáo AI để điều chỉnh cấu trúc nội dung đáp ứng đúng cách AI trích dẫn.",
+      "Tách riêng chỉ số AI Clicks vào báo cáo hiệu suất SEO hàng tháng gửi Giám đốc Marketing và CFO."
+    ],
+    "id": "real-2026-12-17-google-search-console-chinh-cbea17",
+    "publishedAt": "17/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gsc.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "TikTok Shop & Ads",
+    "platformIcon": "Video",
+    "title": "Walmart hợp nhất mạng lưới Creator và nền tảng quảng cáo để biến nội dung social thành chiến dịch Paid Social",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Creator Ads",
+      "Meta Ads",
+      "TikTok Ads",
+      "Retail Media"
+    ],
+    "summary": "Walmart vừa ra mắt giải pháp kết hợp mạng lưới sáng tạo nội dung Walmart Creator với mảng bán lẻ truyền thông Connect để chạy quảng cáo trả phí trên Meta và TikTok. Mô hình này sử dụng dữ liệu đối tượng khách hàng mua sắm thực tế cùng khả năng đo lường doanh số khép kín, phản ánh bước chuyển dịch lớn của ngành tiếp thị khi đưa ngân sách paid media đè lên nội dung creator.",
+    "keyNumbers": [
+      {
+        "value": "52 tỷ USD",
+        "label": "Dự báo chi tiêu cho paid media từ nội dung creator năm 2026"
+      },
+      {
+        "value": "44%",
+        "label": "Mức tăng trưởng của hình thức chạy quảng cáo trả phí đè lên nội dung creator"
+      },
+      {
+        "value": "36%",
+        "label": "Tăng trưởng doanh thu quảng cáo của Walmart Connect trong Q3"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Kết hợp mạng lưới sáng tạo nội dung với nền tảng quảng cáo",
+        "body": "Walmart ra mắt giải pháp Walmart Creator for Advertisers nhằm kết hợp mạng lưới sáng tạo nội dung với mảng bán lẻ truyền thông Connect. Các nhà quảng cáo sẽ gửi bản yêu cầu briefing cùng mục tiêu chiến dịch để hệ thống kết nối với creator phù hợp. Nội dung do creator sản xuất sau đó được kích hoạt trực tiếp thành các chiến dịch quảng cáo trả phí trên Meta và TikTok. Nền tảng Walmart Connect sẽ tối ưu chiến dịch dựa trên dữ liệu đối tượng khách hàng thực tế của chuỗi bán lẻ."
+      },
+      {
+        "heading": "Dịch chuyển ngân sách sang paid media dựa trên nội dung creator",
+        "body": "Việc biến nội dung của creator thành nguồn cung ứng cho quảng cáo trả phí đang tiếp tục tăng tốc mạnh mẽ. Nghiên cứu từ Madison & Wall cho thấy việc đổ ngân sách trả phí vào nội dung creator có sẵn sẽ chiếm tỷ trọng lớn nhất vào năm 2026. Phân khúc này dự báo tăng trưởng 44% đạt mức 52 tỷ USD vào năm 2026. Quy mô nền kinh tế creator do nhà quảng cáo tài trợ tổng thể dự kiến tăng 15% lên 116 tỷ USD trong năm nay."
+      },
+      {
+        "heading": "Thay đổi thước đo tương tác và thói quen tìm kiếm của người dùng",
+        "body": "Thương hiệu ngày càng quan tâm đến cách người dùng trẻ sử dụng các ứng dụng như TikTok làm công cụ tìm kiếm. Các nhà quản lý chuyển sang theo dõi những chỉ số tương tác chuyên sâu thay vì chỉ phụ thuộc vào số lượng người theo dõi thô. Các chỉ số trọng tâm được theo dõi bao gồm lượt xem lại video, lượt lưu và lượt chia sẻ nội dung. Tập đoàn Procter & Gamble là một trong những đơn vị tham gia thử nghiệm đầu tiên nhằm tìm kiếm nội dung vừa chân thực vừa phù hợp."
+      },
+      {
+        "heading": "Tăng trưởng doanh thu quảng cáo và năng lực đo lường khép kín",
+        "body": "Nền tảng quảng cáo Walmart Connect đạt mức tăng trưởng doanh thu 36% trong Q3. Tổng doanh thu quảng cáo tại Mỹ của tập đoàn này cũng tăng 37% trong cùng kỳ nhờ hiệu quả kinh doanh thương mại điện tử. Chương trình mới cung cấp khả năng đo lường khép kín nhằm kết nối tiếp thị creator với doanh số bán hàng trực tuyến lẫn tại cửa hàng. Mục tiêu dài hạn của mô hình là đưa creator tham gia vào toàn bộ chuỗi tiếp thị từ website đến trải nghiệm trực tiếp."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing có thể áp dụng chiến lược đẩy ngân sách Paid Media đè lên nội dung tự nhiên của Creator (thông qua Meta Partnership Ads hoặc TikTok Spark Ads) kết hợp dữ liệu tệp khách hàng để tăng tỷ lệ chuyển đổi đơn hàng thay vì chỉ dừng ở các bài đăng tài trợ truyền thống.",
+    "ifIgnored": "Nếu tiếp tục phụ thuộc vào hình thức tài trợ bài đăng đơn thuần, ngân sách tiếp thị sẽ bị lãng phí do lượng tiếp cận tự nhiên của các kênh Creator ngày càng giảm, đồng thời không thể chứng minh được hiệu quả đóng góp vào doanh số bán hàng thực tế.",
+    "actionChecklist": [
+      "Chuyển dịch một phần ngân sách Influencer sang chạy quảng cáo Spark Ads trên TikTok và Partnership Ads trên Meta.",
+      "Thay đổi KPI đánh giá Creator từ số lượng follower sang tỷ lệ lưu video, xem lại và chia sẻ.",
+      "Tối ưu quy trình brief để Creator chủ động sản xuất nội dung phù hợp định dạng quảng cáo chuyển đổi.",
+      "Kết nối dữ liệu bán hàng trực tiếp với hệ thống quảng cáo để đo lường hiệu quả chuyển đổi khép kín."
+    ],
+    "id": "real-2026-12-17-walmart-hop-nhat-mang-0d24db",
+    "publishedAt": "17/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/700RNcBQs49XBYtTTAF8zFlkdYG_3MemhGF1aFZA1jI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X0NyZWF0b3JfRXZlbnRfQXR0ZW5kZWUuanBn.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Google thông báo cập nhật Core Update tháng 01/2027 trong khi bản cập nhật tháng 12/2026 vẫn đang triển khai",
@@ -254,65 +439,6 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
-    "title": "Google Ads bổ sung 4 tính năng cho AI Max và cảnh báo cài đặt theo dõi URL",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "Google Ads",
-      "AI Max",
-      "Theo dõi URL",
-      "Tối ưu chiến dịch"
-    ],
-    "summary": "Google Ads đang triển khai 4 cập nhật quy trình làm việc cho các chiến dịch AI Max nhằm đơn giản hóa việc quản lý và kiểm tra trang đích. Nền tảng vừa bổ sung biểu ngữ hướng dẫn nhà quảng cáo sử dụng ô Final URL suffix thay vì dùng tracking template khi bật tính năng mở rộng URL tự động.",
-    "keyNumbers": [
-      {
-        "value": "4",
-        "label": "cập nhật quy trình AI Max triển khai trong tuần"
-      },
-      {
-        "value": "02/2027",
-        "label": "thời gian bắt đầu chuyển chiến dịch DSA sang AI Max"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cảnh báo chuyển sang Final URL Suffix để tránh lỗi trang 404",
-        "body": "Google Ads hiện hiển thị một biểu ngữ hướng dẫn nhà quảng cáo chuyển sang dùng ô Final URL Suffix thay cho Tracking Template khi bật tính năng mở rộng URL (Final URL expansion) hoặc trang nguồn cung cấp. Theo trang trợ giúp của Google, việc kết hợp tracking template với URL động có thể dẫn đến lỗi 404 hỏng trang nếu không được cấu hình chính xác với các định dạng như {lpurl}? hoặc {lpurl}&. Ngoài ra, mẫu theo dõi sử dụng URL tĩnh không có thẻ {lpurl} có thể khiến người dùng bị chuyển tới sai trang sản phẩm thay vì trang đích động do AI lựa chọn."
-      },
-      {
-        "heading": "Bổ sung bộ lọc tìm kiếm chiến dịch AI Max",
-        "body": "Nền tảng đã tích hợp các bộ lọc mới giúp tìm kiếm nhanh các chiến dịch đang chạy AI Max hoặc có tùy chỉnh văn bản. Sự thay đổi này loại bỏ việc đội ngũ kỹ thuật phải tự đặt tên chiến dịch hoặc gắn nhãn thủ công để phân loại như trước đây. Google cũng cho biết đang chuẩn bị ra mắt thêm bộ lọc dành riêng cho tính năng mở rộng URL trong thời gian tới."
-      },
-      {
-        "heading": "Mở trực tiếp trang đích thực tế từ báo cáo",
-        "body": "Các đường dẫn trong báo cáo Từ khóa tìm kiếm (Search terms) và báo cáo Tài sản (Asset reports) hiện đã cho phép nhấp vào để mở trực tiếp các trang đích thực tế đang hoạt động. Cập nhật này giúp các nhà quản lý dễ dàng kiểm tra và đánh giá chính xác những URL mở rộng mà hệ thống AI đã chọn để dẫn lưu lượng truy cập vào. Việc kiểm tra trang đích thực tế giúp đảm bảo trải nghiệm khách hàng đúng với ngữ cảnh tìm kiếm."
-      },
-      {
-        "heading": "Tăng tốc hiệu lực quy tắc văn bản và lộ trình cho DSA",
-        "body": "Các cập nhật ở phía hệ thống giúp các quy tắc hướng dẫn văn bản (Text guidelines) có hiệu lực nhanh hơn, đồng thời hiển thị xem trước tài sản mượt mà hơn. Các quy tắc này đóng vai trò giới hạn thông điệp và loại trừ các thuật ngữ không mong muốn khi AI tự động tạo nội dung quảng cáo. Ngoài ra, Google xác nhận các chiến dịch Quảng cáo tìm kiếm động (DSA) cũng sẽ tự động bật tính năng mở rộng URL khi được chuyển sang AI Max từ tháng 02/2027."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing rà soát lại hạ tầng theo dõi đo lường trên Google Ads, ngăn chặn nguy cơ lãng phí ngân sách do quảng cáo dẫn người dùng đến trang lỗi 404 hoặc sai trang sản phẩm khi dùng AI Max.",
-    "ifIgnored": "Nếu tiếp tục giữ mẫu theo dõi (tracking template) cũ khi bật mở rộng URL mà không cấu hình đúng thẻ {lpurl}, doanh nghiệp có thể phải trả tiền cho các lượt nhấp hỏng dẫn đến trang 404, làm sụt giảm tỷ lệ chuyển đổi và sai lệch dữ liệu đo lường.",
-    "actionChecklist": [
-      "Rà soát toàn bộ các chiến dịch đang bật tính năng Final URL expansion hoặc page feeds.",
-      "Chuyển các tham số theo dõi sang ô Final URL suffix nếu tracking template không chứa thẻ {lpurl}.",
-      "Sử dụng bộ lọc AI Max mới trên Google Ads để phân loại chiến dịch thay vì gắn nhãn thủ công.",
-      "Bấm kiểm tra trực tiếp các đường link trong báo cáo Search terms để xác minh trang đích AI dẫn khách đến."
-    ],
-    "id": "real-2026-12-15-google-ads-bo-sung-abeabf",
-    "publishedAt": "15/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-ai-max.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
     "title": "Google tự động bật tính năng sửa ảnh và nâng chuẩn kích thước trên Merchant Center",
     "isHot": true,
     "illustration": "shop-health",
@@ -553,132 +679,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/AThHYtXr-cZMKACLD7y5Ed2NWZTC6zY74OIFp1YPmMM/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tdXNlX2Nvbm5lY3RvcnNfdXBkYXRlLnBuZw==.webp",
       "credit": "Ảnh: Social Media Today"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Dự báo thị trường quảng cáo 2026: Tăng trưởng tích cực nhưng đối mặt rủi ro từ AI",
-    "isHot": false,
-    "illustration": "ai-budget",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Dự báo quảng cáo",
-      "AI Marketing",
-      "Chiến lược ngân sách",
-      "Rủi ro kỹ thuật"
-    ],
-    "summary": "Thị trường quảng cáo toàn cầu năm 2026 ghi nhận mức tăng trưởng vượt kỳ vọng lên 11%, đạt 1,3 nghìn tỷ USD. Tuy nhiên, các chuyên gia cảnh báo về sự bất ổn do rủi ro an ninh mạng và sự phụ thuộc quá mức vào hạ tầng AI.",
-    "keyNumbers": [
-      {
-        "value": "11%",
-        "label": "Tăng trưởng doanh thu quảng cáo toàn cầu 2026"
-      },
-      {
-        "value": "1,3 nghìn tỷ USD",
-        "label": "Tổng doanh thu quảng cáo toàn cầu 2026"
-      },
-      {
-        "value": "21,5%",
-        "label": "Tăng trưởng doanh thu mạng xã hội 2026"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Sự phục hồi bất ngờ của thị trường",
-        "body": "Báo cáo từ WPP Media cho thấy doanh thu quảng cáo toàn cầu đạt 1,3 nghìn tỷ USD trong năm 2026, tăng 11% so với dự báo 8,9% hồi giữa năm. Kết quả này đạt được bất chấp những biến động kinh tế từ xung đột địa chính trị và giá nhiên liệu tăng cao. Dù vậy, đà tăng trưởng được dự báo sẽ hạ nhiệt dần trong những năm tới, với mức 6,7% vào năm 2031."
-      },
-      {
-        "heading": "Xu hướng quảng cáo dựa trên AI",
-        "body": "Quảng cáo đang chuyển dịch sang hình thức chủ động thông qua các chatbot và tác nhân AI cá nhân hóa. Retail media đang bùng nổ với dự kiến đạt 213,5 tỷ USD doanh thu, trong khi doanh thu từ tìm kiếm tạo sinh (generative search) dự kiến vượt 120 tỷ USD vào năm 2031. Các thương hiệu cần duy trì xây dựng thương hiệu thông qua con người để đảm bảo khả năng nhận diện trong mắt các tác nhân AI."
-      },
-      {
-        "heading": "Sự thống trị của mạng xã hội",
-        "body": "Mạng xã hội tiếp tục chiếm ưu thế với doanh thu 453,9 tỷ USD, tương đương hơn 1/3 tổng doanh thu quảng cáo toàn cầu. Tuy nhiên, phân khúc này sẽ bắt đầu chậm lại từ năm 2027 do áp lực pháp lý và sự hội tụ với truyền hình. Riêng mảng video xã hội sẽ đạt 156,6 tỷ USD trong năm nay, vượt qua doanh thu truyền hình và streaming vào năm 2027."
-      },
-      {
-        "heading": "Rủi ro từ sự bất ổn của hạ tầng kỹ thuật",
-        "body": "Sự phụ thuộc vào AI mang đến rủi ro lớn về an ninh mạng và lỗi lập trình. Một sự gián đoạn hạ tầng toàn cầu kéo dài 72 giờ do AI có thể làm giảm tới 1,2 điểm phần trăm tăng trưởng doanh thu quảng cáo hàng năm. Các doanh nghiệp hiện vẫn thiếu kế hoạch dự phòng nếu các kênh kỹ thuật số bị đình trệ đột ngột."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần cân nhắc lại việc phân bổ ngân sách quá tập trung vào các kênh phụ thuộc hoàn toàn vào hạ tầng AI, đồng thời ưu tiên xây dựng tài sản thương hiệu độc lập để không bị 'bỏ quên' bởi các AI agent.",
-    "ifIgnored": "Nếu bỏ qua các rủi ro về hạ tầng kỹ thuật, chiến dịch của bạn có nguy cơ bị đóng băng hoàn toàn khi xảy ra sự cố mạng hoặc lỗi hệ thống AI, gây thiệt hại trực tiếp đến doanh thu và dữ liệu khách hàng.",
-    "actionChecklist": [
-      "Xây dựng kế hoạch dự phòng (contingency plan) cho các kênh quảng cáo khi xảy ra sự cố hạ tầng mạng.",
-      "Đánh giá lại tỷ trọng ngân sách giữa quảng cáo hiệu suất (AI-driven) và xây dựng thương hiệu (human-led).",
-      "Tối ưu hóa dữ liệu khách hàng để tăng khả năng hiển thị trên các giao diện tìm kiếm tạo sinh.",
-      "Theo dõi sát sao các quy định pháp lý về mạng xã hội để điều chỉnh chiến lược nội dung video dài hạn."
-    ],
-    "id": "real-2026-12-07-du-bao-thi-truong-3e7efd",
-    "publishedAt": "07/12/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/fSXsS7WgdJz3dJCXkusdUFZU7xZw9lRiz5IZCoiPcWA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9haV9zZWN1cml0eV8uanBn.webp",
-      "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "TikTok Shop & Ads",
-    "platformIcon": "Video",
-    "title": "Paid media kết hợp creator bùng nổ khi vòng đời video giảm xuống 4 ngày",
-    "isHot": false,
-    "illustration": "creative-fatigue",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Creator Ads",
-      "Creative Fatigue",
-      "Tối ưu ngân sách",
-      "TikTok Marketing"
-    ],
-    "summary": "Chi tiêu cho quảng cáo trả phí thông qua nội dung của nhà sáng tạo dự kiến đạt $52B vào năm 2026, chiếm 44% tổng ngân sách creator. Tuy nhiên, sự bùng nổ của AI và nội dung số đang rút ngắn vòng đời hiệu quả của video trên mạng xã hội xuống vỏn vẹn 4 ngày.",
-    "keyNumbers": [
-      {
-        "value": "$52B",
-        "label": "Dự báo chi cho paid media qua creator năm 2026"
-      },
-      {
-        "value": "4 ngày",
-        "label": "Vòng đời video trước khi chạm mức lợi nhuận âm"
-      },
-      {
-        "value": "44%",
-        "label": "Tỷ trọng paid media trong ngân sách creator"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Paid media trở thành trụ cột chính trong chiến lược hợp tác với creator",
-        "body": "Chi tiêu cho paid media từ nội dung nhà sáng tạo dự kiến chạm mốc $52B vào năm 2026 và chiếm 44% tổng ngân sách chi cho creator, vượt qua các hình thức bài đăng tài trợ hay đại sứ thương hiệu truyền thống. Quy mô nền kinh tế sáng tạo được dự báo đạt $116B trong năm nay và chạm mức $178B vào năm 2030 với tốc độ tăng trưởng gấp đôi toàn thị trường quảng cáo. Nhiều doanh nghiệp lớn đang dịch chuyển ngân sách khỏi các kênh truyền thống để dồn vào kênh này. Dữ liệu từ Comscore cho thấy các thương hiệu sẽ phải chi tới $61.6B cho truyền hình tuyến tính để đạt được mức độ tiếp cận tương đương $11.6B chi cho nội dung sáng tạo trong năm nay."
-      },
-      {
-        "heading": "Dùng nhà sáng tạo làm studio sản xuất nội dung thay thế agency",
-        "body": "Phân khúc tăng trưởng nhanh nhất trong hạ tầng nhà sáng tạo hiện nay là chi tiêu dựa trên tài nguyên nội dung, hiện chiếm 12% tổng ngân sách influencer. Thay vì thuê các đơn vị sản xuất truyền thống tốn kém, các thương hiệu trực tiếp trả tiền cho creator để họ đóng vai trò như một xưởng sản xuất nội dung quảng cáo linh hoạt. Tập đoàn Unilever đã mở rộng mạng lưới từ 20.000 lên tới 500.000 creator trên toàn cầu để phục vụ chiến lược ưu tiên mạng xã hội. Nhờ tận dụng xu hướng trên TikTok và đổi mới sản phẩm, nhãn hàng Vaseline của tập đoàn này đã ghi nhận mức tăng trưởng sản lượng 13%."
-      },
-      {
-        "heading": "Áp lực suy kiệt nội dung khi vòng đời video co hẹp chỉ còn 4 ngày",
-        "body": "Unilever đã tận dụng trí tuệ nhân tạo để tăng lượng nội dung sản xuất lên 12 lần so với năm 2024 nhằm bắt kịp thị trường. Tuy nhiên, AI và lượng nội dung ồ ạt xuất hiện cũng khiến vòng đời của một video quảng cáo bị rút ngắn nghiêm trọng xuống chỉ còn 4 ngày. Sau mốc thời gian này, nội dung trên các nền tảng mạng xã hội như Instagram và TikTok sẽ rơi vào vùng tỷ suất sinh lời âm. Tình trạng bội thực nội dung quảng cáo cũng gia tăng khi hơn 50% creator sở hữu từ 500.000 người theo dõi phản ánh sự lệch pha rõ rệt giữa yêu cầu áp đặt từ nhãn hàng và kỳ vọng của tệp khán giả."
-      },
-      {
-        "heading": "Nhóm tiêu dùng trẻ chi phối thị trường và sức hút từ creator vừa và nhỏ",
-        "body": "Báo cáo từ Deloitte chỉ ra Gen Z và Millennials lần đầu tiên chiếm tới 50% tổng mức chi tiêu trong mùa mua sắm cuối năm. Đối với nhóm khách hàng từ 18-34 tuổi, thời lượng xem nội dung sáng tạo trên mạng xã hội hiện cao gấp 3 lần so với truyền hình. Để tối ưu tương tác, nhiều thương hiệu chuyển hướng sang hợp tác với các creator quy mô nhỏ và vừa vì nhóm này mang lại tỷ lệ tương tác vượt trội so với các tài khoản triệu lượt theo dõi. Đồng thời, các tập đoàn bán lẻ lớn như Gap Inc. và Starbucks đang tích cực tuyển dụng chính nhân viên nội bộ làm đại sứ truyền thông xã hội để tạo sự tin cậy."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không thể tiếp tục vận hành chiến dịch influencer theo lối booking trả phí bài đăng đơn thuần rồi phó mặc cho thuật toán phân phối tự nhiên. Doanh nghiệp buộc phải tích hợp creator vào phễu Paid Ads (Spark Ads, Branded Content Ads) với tần suất thay creative liên tục mỗi tuần để tránh tình trạng đốt ngân sách vào các video đã bão hòa sau 4 ngày.",
-    "ifIgnored": "Nếu giữ chu kỳ sản xuất quảng cáo hàng tháng theo kiểu cũ, chi phí CPM và CPA sẽ tăng vọt do hiện tượng mỏi mệt quảng cáo. Doanh nghiệp sẽ lãng phí phần lớn ngân sách vào các nội dung rơi vào vùng sinh lời âm mà không kịp thời phát hiện.",
-    "actionChecklist": [
-      "Thiết lập cơ chế whitelisting và cấp quyền chạy ads trực tiếp trên tài khoản của creator thay vì chỉ nhận bài đăng tự nhiên",
-      "Xây dựng quy trình thẩm định creative hàng tuần để kịp thời tắt hoặc thay mới các video sau 4 ngày chạy phân phối",
-      "Cơ cấu lại ngân sách sản xuất bằng cách ký hợp đồng gói nội dung thô (raw footage) với micro-creator làm tài nguyên dựng ad",
-      "Khởi động chương trình đại sứ nội bộ tận dụng nhân viên bán hàng và vận hành để sản xuất video chân thực với chi phí thấp"
-    ],
-    "id": "real-2026-12-04-paid-media-ket-hop-836875",
-    "publishedAt": "04/12/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/ozRy1C9SqmFRBEKdGEOZIR1QY0q3ua5Z4LpLqgFWcUk/g:nowe:0:13/c:1024:578/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA2NTU0MDM3LmpwZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
     }
   },
   {
