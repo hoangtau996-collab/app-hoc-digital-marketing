@@ -1,5 +1,68 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "OpenAI ra mắt chiến dịch thương hiệu lớn định vị ChatGPT là trợ lý cá nhân và đẩy mạnh quảng cáo",
+    "isHot": false,
+    "illustration": "ai-video",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "AI Marketing",
+      "Quảng cáo số"
+    ],
+    "summary": "OpenAI vừa triển khai chiến dịch thương hiệu mang tên \"Make a Day Do Anything\" nhằm định vị ChatGPT như một trợ lý cá nhân toàn diện cho người dùng. Song song với việc mở rộng tính năng mới như trợ lý ảo Dots kết nối hơn 4.000 ứng dụng, mảng quảng cáo của nền tảng này cũng ghi nhận mức doanh thu theo năm đạt 3 tỷ USD với hơn 100.000 nhà quảng cáo.",
+    "keyNumbers": [
+      {
+        "value": "3 tỷ USD",
+        "label": "doanh thu quảng cáo theo năm"
+      },
+      {
+        "value": "100.000",
+        "label": "nhà quảng cáo tham gia"
+      },
+      {
+        "value": "4.000",
+        "label": "ứng dụng kết nối với Dots"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Chiến dịch thương hiệu mới của ChatGPT",
+        "body": "OpenAI đã công bố chiến dịch thương hiệu \"Make a Day Do Anything\" với các đoạn phim quảng cáo theo phong cách trailer điện ảnh. Chiến dịch này nhằm mục đích biến ChatGPT từ một công cụ cung cấp thông tin nhanh thành một trợ lý cá nhân không thể thiếu trong đời sống hàng ngày của người tiêu dùng. Hoạt động quảng bá sẽ phủ sóng trên các kênh truyền hình tuyến tính, truyền hình kết nối, video trực tuyến, mạng xã hội và hợp tác với nhà sáng tạo nội dung."
+      },
+      {
+        "heading": "Giới thiệu tính năng trợ lý ảo Dots",
+        "body": "Chiến dịch sẽ dần mở rộng để quảng bá cho tính năng Dots, một trợ lý cá nhân hoạt động liên tục vừa ra mắt cho các gói ChatGPT Plus, Pro và tất cả gói Business. Tính năng này được thiết kế để có thể dễ dàng kết nối với hơn 4.000 ứng dụng khác nhau. Sự xuất hiện của Dots đánh dấu bước tiến mới của OpenAI trong cuộc đua trợ lý ảo thông minh tương tự các giải pháp trên thị trường."
+      },
+      {
+        "heading": "Quy mô mảng quảng cáo và tài chính",
+        "body": "Theo thông tin từ Giám đốc tài chính Sarah Friar, mảng kinh doanh quảng cáo của ChatGPT ra mắt vào tháng 2 đã nhanh chóng đạt mốc 3 tỷ USD doanh thu tính theo năm. Con số này được quy đổi từ chi phí quảng cáo ghi nhận trong dịp mua sắm Cyber Monday. Hiện tại, nền tảng đã thu hút hơn 100.000 nhà quảng cáo thử nghiệm và chi tiền."
+      },
+      {
+        "heading": "Thách thức về tăng trưởng doanh thu",
+        "body": "Bất chấp những bước tiến lớn trong chiến dịch thương hiệu và mảng quảng cáo, sự tăng trưởng tổng thể của OpenAI đang có dấu hiệu chững lại. Công ty đã không đạt được các mục tiêu doanh thu trong quý bốn đối với hầu hết các phân khúc kinh doanh trong tháng trước đó. Điều này đòi hỏi hãng phải tiếp tục tối ưu hóa các dòng sản phẩm thương mại để kích thích nhu cầu."
+      }
+    ],
+    "impact": "Giúp Trưởng phòng Marketing nắm bắt xu hướng tích hợp AI làm trợ lý cá nhân và quy mô của hệ sinh thái quảng cáo trên nền tảng ChatGPT để chuẩn bị kế hoạch phân bổ ngân sách khi cần.",
+    "ifIgnored": "Bỏ lỡ cơ hội tiếp cận sớm với các định dạng quảng cáo mới và hệ thống trợ lý ảo thông minh khi OpenAI liên tục mở rộng thị phần và thu hút lượng lớn nhà quảng cáo toàn cầu.",
+    "actionChecklist": [
+      "Theo dõi sát sao sự phát triển của nền tảng quảng cáo ChatGPT tại thị trường Việt Nam",
+      "Đánh giá tiềm năng tích hợp các công cụ AI và trợ lý ảo vào quy trình chăm sóc khách hàng",
+      "Cập nhật các mốc doanh thu và xu hướng chi tiêu quảng cáo trên nền tảng AI",
+      "Lên kế hoạch thử nghiệm các kênh truyền thông mới dựa trên sự dịch chuyển hành vi người dùng sang AI"
+    ],
+    "id": "real-2026-12-17-openai-ra-mat-chien-a9b9fc",
+    "publishedAt": "17/12/2026",
+    "sourceUrl": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
+    "source": "Marketing Dive",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/PIEK_QKhm-IM8cZcx442vtz30DFdfoPvwPNqXVnQmqI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xMjEwX09BSS1DTFMtUFJFU1NfU1RJTExfMTZ4OV8wMS5wbmc=.webp",
+      "credit": "Ảnh: Marketing Dive"
+    }
+  },
+  {
     "category": "TikTok Shop & Ads",
     "platformIcon": "Video",
     "title": "TikTok ra mắt trợ lý AI Promi tư vấn quảng cáo và tối ưu ngân sách trực tiếp",
@@ -376,64 +439,6 @@
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update.jpg",
       "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Publicis ra mắt bộ phận Le CLIC hợp nhất mạng xã hội, nhà sáng tạo và AI",
-    "isHot": false,
-    "illustration": "ai-video",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Marketing",
-      "Influencer",
-      "Social Media"
-    ],
-    "summary": "Publicis Groupe vừa thành lập đơn vị Le CLIC nhằm giải quyết xu hướng hội tụ giữa mạng xã hội, nhà sáng tạo nội dung và các mô hình ngôn ngữ lớn (LLM). Sáng kiến này phản ánh sự thay đổi trong thói quen khám phá thương hiệu của người tiêu dùng.",
-    "keyNumbers": [
-      {
-        "value": "2,3 tỷ",
-        "label": "ID người tiêu dùng của Epsilon"
-      },
-      {
-        "value": "18 triệu",
-        "label": "hồ sơ nhà sáng tạo của Influential"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Xu hướng hội tụ kênh tiếp thị mới",
-        "body": "Publicis Groupe đã giới thiệu bộ phận marketing mới mang tên Le CLIC để xử lý chiến lược kết hợp giữa mạng xã hội, nhà sáng tạo và các mô hình ngôn ngữ lớn. Đơn vị này là sự mở rộng của nhóm đa cơ quan Le Truc ra mắt vào năm 2021. Mục tiêu của Le CLIC là phá vỡ các rào cản silo giữa các phòng ban sáng tạo khác nhau trong mạng lưới."
-      },
-      {
-        "heading": "Nhân sự lãnh đạo và chiến lược",
-        "body": "Julianna Richter, cựu CEO toàn cầu của Ogilvy PR, sẽ gia nhập Publicis vào tháng tới để lãnh đạo Le CLIC với tư cách là CEO toàn cầu về mạng xã hội, nhà sáng tạo và truyền thông kiếm được. Bà sẽ báo cáo trực tiếp cho Giám đốc Chiến lược toàn cầu của Publicis là Carla Serrano. Đơn vị này được thiết kế để hợp tác với nhiều cơ quan sáng tạo khác nhau trong mạng lưới."
-      },
-      {
-        "heading": "Sử dụng tài nguyên công nghệ lớn",
-        "body": "Le CLIC tận dụng các tài sản công nghệ mà tập đoàn đã sở hữu thông qua các thương vụ mua lại trước đó. Điều này bao gồm khả năng tiếp cận 2,3 tỷ ID người tiêu dùng của Epsilon và mạng lưới hơn 18 triệu hồ sơ nhà sáng tạo của Influential. Ngoài ra, đơn vị cũng tích hợp các năng lực cộng tác dữ liệu từ LiveRamp."
-      },
-      {
-        "heading": "Thay đổi trong hành vi của người tiêu dùng",
-        "body": "Sáng kiến này được định vị như một phản ứng trước những thay đổi trong thói quen của người tiêu dùng khi họ ngày càng khám phá và tương tác với thương hiệu qua sự pha trộn của người sáng tạo nội dung, cộng đồng xã hội và các đề xuất từ LLM. Ngân sách quảng cáo đang dịch chuyển khi tiếp thị nhà sáng tạo trở thành kênh truyền thông cốt lõi thay vì chỉ là yếu tố bổ sung cho chiến dịch."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần nhận ra ranh giới giữa mạng xã hội, người sáng tạo và tìm kiếm AI đang mờ dần, đòi hỏi cấu trúc đội ngũ và phân bổ ngân sách phải tích hợp chặt chẽ các kênh này thay vì chạy riêng lẻ.",
-    "ifIgnored": "Bỏ qua xu hướng này sẽ khiến chiến dịch tiếp thị chậm chân trước hành vi khám phá thương hiệu dựa trên AI và nhà sáng tạo của khách hàng.",
-    "actionChecklist": [
-      "Đánh giá lại cách phân bổ ngân sách cho người sáng tạo nội dung trong tổng thể kế hoạch truyền thông.",
-      "Nghiên cứu tích hợp các chiến lược tiếp thị trên nền tảng AI vào quy trình làm việc hiện tại.",
-      "Phá vỡ rào cản làm việc độc lập giữa các nhóm phụ trách mạng xã hội, PR và hiệu suất.",
-      "Lên kế hoạch chuyển đổi nội dung từ mô hình quảng cáo truyền thống sang dạng cộng đồng và đề xuất."
-    ],
-    "id": "real-2026-12-14-publicis-ra-mat-bo-8fa284",
-    "publishedAt": "14/12/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/9Tqmn53peTXZg2QhEo0BH16kimJK_ZlS2EvW1h9ddmU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9MRS1DTElDLTUuanBn.webp",
-      "credit": "Ảnh: Marketing Dive"
     }
   },
   {
