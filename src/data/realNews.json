@@ -1,5 +1,63 @@
 [
   {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google hoàn tất cập nhật thuật toán cốt lõi tháng 12 năm 2026",
+    "isHot": "false",
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Core Update",
+      "SEO",
+      "Thuật toán Google"
+    ],
+    "summary": "Google đã chính thức hoàn tất việc triển khai bản cập nhật thuật toán cốt lõi tháng 12 năm 2026 vào ngày 18 tháng 12. Quá trình này kéo dài trong thời gian diễn ra sát các kỳ nghỉ lễ lớn, khiến việc so sánh dữ liệu hiệu suất trước và sau cập nhật trở nên phức tạp.",
+    "keyNumbers": [
+      {
+        "value": "18/12",
+        "label": "Ngày hoàn tất"
+      },
+      {
+        "value": "16 ngày",
+        "label": "Thời gian triển khai"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Thời gian triển khai và hoàn tất cập nhật",
+        "body": "Bản cập nhật cốt lõi tháng 12 năm 2026 của Google đã chính thức hoàn tất vào ngày 18 tháng 12. Quá trình triển khai này kết thúc sau 16 ngày tính từ ngày bắt đầu vào ngày 2 tháng 12. Thời gian này nằm trong khung cửa sổ ba tuần mà Google đã đưa ra trong thông báo trước đó vào ngày 16 tháng 12."
+      },
+      {
+        "heading": "Đặc điểm dữ liệu trong giai đoạn nghỉ lễ",
+        "body": "Các tuần đầy đủ gần nhất ở cả hai phía của đợt triển khai đều rơi vào các kỳ nghỉ lễ. Tuần đầu tiên sau khi hoàn tất chạy từ ngày 19 đến ngày 25 tháng 12, bao gồm cả lễ Giáng sinh. Trong khi đó, việc chọn tuần trước khi triển khai gặp nhiều khó khăn do trùng với lễ Tạ ơn, Black Friday và Cyber Monday ở Mỹ."
+      },
+      {
+        "heading": "Cơ chế gửi phản hồi từ chủ sở hữu trang web",
+        "body": "Các chủ sở hữu trang web đã được xác minh có thể gửi phản hồi trực tiếp cho Google thông qua nút Gửi phản hồi trong Search Console. Người dùng cần kèm theo thẻ bắt đầu bằng # trong trường phản hồi là #December2026CoreUpdate. Các thông tin gửi lên sẽ được đội ngũ kỹ thuật xem xét tổng hợp và không dẫn đến việc điều chỉnh xếp hạng thủ công cho các URL cụ thể."
+      },
+      {
+        "heading": "Lưu ý về lịch trình cập nhật tiếp theo",
+        "body": "Google đã thông báo trước về bản cập nhật cốt lõi tháng 1 tháng 2027 từ ngày 16 tháng 12 nhưng chưa công bố ngày bắt đầu cụ thể trên bảng điều khiển. Điều này đồng nghĩa với việc nếu bản cập nhật tiếp theo diễn ra sớm vào đầu tháng 1, thời gian để đánh giá tác động của đợt tháng 12 sẽ rất ngắn."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần lưu ý rằng việc đánh giá biến động lưu lượng truy cập từ bản cập nhật này sẽ bị nhiễu do trùng lặp với giai đoạn nghỉ lễ cuối năm, đồng thời bản cập nhật tháng 1 năm 2027 sắp tới có thể diễn ra ngay sau đó.",
+    "ifIgnored": "Nếu bỏ qua các yếu tố thời gian và chu kỳ nghỉ lễ khi phân tích dữ liệu SEO, đội ngũ có thể đưa ra các nhận định sai lệch về hiệu suất trang web và đưa ra quyết định tối ưu hóa kém hiệu quả.",
+    "actionChecklist": [
+      "Thêm chú thích tùy chỉnh vào báo cáo hiệu suất Search Console cho ngày 2 tháng 12 và ngày 18 tháng 12",
+      "Sử dụng thẻ #December2026CoreUpdate trong Search Console nếu cần gửi phản hồi chính thức cho Google",
+      "Thận trọng khi so sánh dữ liệu tuần lễ Giáng sinh và các tuần lễ có kỳ nghỉ lễ lớn trước đó",
+      "Chuẩn bị nguồn lực để theo dõi sát sao bản cập nhật cốt lõi tiếp theo dự kiến diễn ra vào tháng 1 năm 2027"
+    ],
+    "id": "real-2026-12-18-google-hoan-tat-cap-d4d087",
+    "publishedAt": "18/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update-complete.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "OpenAI ra mắt chiến dịch thương hiệu lớn định vị ChatGPT là trợ lý cá nhân và đẩy mạnh quảng cáo",
@@ -438,70 +496,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google tự động bật tính năng sửa ảnh và nâng chuẩn kích thước trên Merchant Center",
-    "isHot": true,
-    "illustration": "shop-health",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Merchant Center",
-      "Hình ảnh sản phẩm",
-      "Google Ads",
-      "E-commerce Feed"
-    ],
-    "summary": "Google sẽ tự động bật tính năng cải thiện hình ảnh cho các tài khoản Merchant Center nhận được email thông báo từ ngày 14/01. Hệ thống sẽ tự động xóa chữ quảng cáo, logo đè trên ảnh và nâng cấp độ phân giải cho các hình ảnh chưa đạt chuẩn. Từ ngày 31/01, toàn bộ hình ảnh sản phẩm bắt buộc phải đạt kích thước tối thiểu 500 x 500 pixel để hiển thị trên Google và YouTube.",
-    "keyNumbers": [
-      {
-        "value": "500 x 500",
-        "label": "kích thước ảnh tối thiểu (pixel) từ 31/01"
-      },
-      {
-        "value": "14/01",
-        "label": "ngày tự động bật cải thiện hình ảnh"
-      },
-      {
-        "value": "31/01",
-        "label": "hạn chót thay ảnh không đạt chuẩn"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Tự động bật tính năng cải thiện hình ảnh từ 14/01",
-        "body": "Bắt đầu từ ngày 14/01, Google sẽ tự động kích hoạt tính năng tự động cải thiện hình ảnh đối với các tài khoản Merchant Center đã nhận được email thông báo. Hệ thống sẽ tự động quét và thực hiện hai điều chỉnh gồm xóa các lớp phủ quảng cáo như văn bản, watermark hoặc logo, đồng thời nâng cấp độ phân giải đối với ảnh nhỏ hơn kích thước tối thiểu. Quá trình nâng cấp này được Google cam kết sẽ không làm thay đổi diện mạo thực tế của sản phẩm hay tạo ra các yếu tố sáng tạo mới. Tuy nhiên, tính năng nâng độ phân giải sẽ được triển khai dần dần và chỉ áp dụng khi đảm bảo không làm giảm chất lượng hình ảnh."
-      },
-      {
-        "heading": "Quy định kích thước tối thiểu 500 x 500 pixel áp dụng từ 31/01",
-        "body": "Theo thông báo từ Google, bắt đầu từ ngày 31/01, tất cả hình ảnh sản phẩm bắt buộc phải đạt kích thước tối thiểu 500 x 500 pixel để hiển thị trên các nền tảng Google và YouTube. Những sản phẩm có hình ảnh không đáp ứng tiêu chuẩn kích thước này sẽ bị hệ thống từ chối phê duyệt và ngừng hiển thị. Quy định mới này vốn đã được công bố trong bản cập nhật thông số dữ liệu sản phẩm từ tháng 4 trước đó. Do đó, việc Google hỗ trợ tự động sửa ảnh chỉ là phương án bổ trợ và không thể giải quyết triệt để toàn bộ danh mục."
-      },
-      {
-        "heading": "Những việc nhà bán hàng vẫn bắt buộc phải xử lý thủ công",
-        "body": "Hệ thống tự động của Google không thể xử lý hoặc nâng cấp toàn bộ tất cả các hình ảnh chưa đạt chuẩn. Các nhà bán hàng buộc phải rà soát và tự thay thế thủ công những hình ảnh còn lại trước hạn chót 31/01. Đối với nhà bán hàng quản lý nhiều tài khoản, việc kiểm tra thiết lập tự động cần được thực hiện trên từng tài khoản con hoặc đồng bộ từ tài khoản chính. Các công cụ quản lý thông qua Merchant API cũng cho phép người dùng kiểm tra và điều chỉnh trạng thái cài đặt này."
-      },
-      {
-        "heading": "Cách kiểm tra và quản lý cảnh báo trong tài khoản",
-        "body": "Nhà bán hàng có thể truy cập mục Sản phẩm, chọn thẻ Tự động hóa để bật hoặc tắt tính năng Tự động cải thiện hình ảnh bất kỳ lúc nào. Trong phần Cần chú ý, mục Xem lịch sử sẽ hiển thị hai cảnh báo gồm hình ảnh quá nhỏ cho đợt áp dụng sắp tới và hình ảnh đã được áp dụng tối ưu độ phân giải. Đây là nơi giúp nhà quản lý xuất danh sách các sản phẩm đang bị ảnh hưởng bởi quy định kích thước mới. Việc chủ động rà soát giúp doanh nghiệp tránh tình trạng hình ảnh bị can thiệp tự động không theo đúng định hướng thiết kế của thương hiệu."
-      }
-    ],
-    "impact": "Các chiến dịch Google Shopping và Performance Max có nguy cơ bị gián đoạn nguồn cấp dữ liệu, dẫn đến việc sản phẩm bị ngưng hiển thị hàng loạt sau ngày 31/01 nếu hình ảnh không đạt chuẩn 500 x 500 pixel.",
-    "ifIgnored": "Bỏ qua cảnh báo sẽ khiến sản phẩm bị từ chối phê duyệt trên Google và YouTube, làm sụt giảm doanh số trực tiếp, đồng thời hệ thống tự động xóa logo/text trên ảnh có thể làm mất thông tin chương trình khuyến mãi quan trọng.",
-    "actionChecklist": [
-      "Kiểm tra hòm thư quản trị để xác định các tài khoản Merchant Center nhận được thông báo từ Google.",
-      "Truy cập thẻ Automations trong Merchant Center để bật hoặc tắt tính năng tự động sửa ảnh trước ngày 14/01.",
-      "Vào mục View history trong phần Needs attention để xuất danh sách sản phẩm có ảnh dưới 500 x 500 pixel.",
-      "Giao đội thiết kế cập nhật và tải lên lại toàn bộ hình ảnh sản phẩm chưa đạt chuẩn trước ngày 31/01."
-    ],
-    "deadline": "31/01/2027",
-    "id": "real-2026-12-15-google-tu-dong-bat-ddb7d0",
-    "publishedAt": "15/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-merchant-center-product-images.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
