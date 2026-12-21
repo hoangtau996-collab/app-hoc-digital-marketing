@@ -2,6 +2,69 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Google hoàn tất Core Update tháng 12, báo cáo AI Search lên GA4 và giới hạn check thứ hạng top 30",
+    "isHot": true,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google SEO",
+      "Core Update",
+      "GA4 AI Search",
+      "Thứ hạng Google"
+    ],
+    "summary": "Google xác nhận đợt cập nhật cốt lõi tháng 12/2026 đã hoàn tất vào ngày 18/12 và công bố đợt cập nhật tiếp theo vào tháng 1/2027. Đồng thời, dữ liệu nhấp chuột từ AI Overview và AI Mode đã được tích hợp vào GA4, trong khi rào cản đăng nhập mới khiến các công cụ bên thứ ba bị giới hạn theo dõi ở vị trí thứ 30.",
+    "keyNumbers": [
+      {
+        "value": "30",
+        "label": "vị trí thứ hạng tối đa mà nhiều công cụ có thể theo dõi do bức tường đăng nhập mới"
+      },
+      {
+        "value": "18/5/2026",
+        "label": "mốc thời gian bắt đầu trích xuất dữ liệu nhấp chuột AI Search trong GA4"
+      },
+      {
+        "value": "1/5",
+        "label": "tỷ lệ tối đa các website dựng bằng vibe-coding đạt chỉ số Core Web Vitals trên Android"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Hoàn tất Core Update tháng 12 và thông báo đợt cập nhật tháng 1/2027",
+        "body": "Đợt cập nhật cốt lõi tháng 12/2026 của Google đã bắt đầu triển khai từ ngày 2/12 và chính thức hoàn thành vào ngày 18/12. Mặc dù thông báo ban đầu trên bảng điều khiển dự kiến kéo dài tới 3 tuần, Google Search Central sau đó xác nhận hoàn tất trong 1 đến 2 tuần. Ngay sau khi đợt cập nhật này kết thúc, Google đã phát đi thông báo trước về đợt Core Update tiếp theo diễn ra vào tháng 1/2027. Đợt cập nhật sắp tới sẽ tập trung chuyên sâu vào cách hệ thống đánh giá chất lượng nội dung, trong đó nhấn mạnh độ tươi mới của thông tin."
+      },
+      {
+        "heading": "Báo cáo AI Search chính thức xuất hiện trên GA4 và Search Console API",
+        "body": "Từ ngày 10/12, Google Analytics ra mắt báo cáo Generative AI mới hiển thị số lượt hiển thị, lượt nhấp và CTR từ AI Overviews và AI Mode. Dữ liệu này được kết nối trực tiếp từ thuộc tính Search Console liên kết với mốc lịch sử bắt đầu từ ngày 18/5/2026. Bên cạnh đó, Search Console API cũng được bổ sung tham số phạm vi mới vào ngày 9/12 để truy xuất cả dữ liệu AI từ tính năng Discover. Các chỉ số AI này được báo cáo riêng biệt và không gộp chung vào số phiên truy cập hay sự kiện chính trên GA4."
+      },
+      {
+        "heading": "Bức tường đăng nhập của Google giới hạn kiểm tra thứ hạng ở vị trí 30",
+        "body": "Từ ngày 16/12, Google áp dụng màn hình yêu cầu đăng nhập đối với các yêu cầu tìm kiếm từ trang 4 trở đi mà không hề báo trước. Thay đổi này khiến các công cụ theo dõi thứ hạng như DataForSEO bị giới hạn tối đa 30 kết quả hiển thị trên 3 trang đầu. Phía Keyword.com xác nhận các từ khóa xếp ngoài top 30 sẽ giữ nguyên thứ hạng cũ cho đến ngày 28/12 và sau đó hiển thị nhãn lớn hơn 30. Dù AccuRanker thông báo tạm thời khắc phục được rào cản này đối với trang 4 đến 10, người dùng vẫn được khuyên nên đối chiếu trực tiếp từ Search Console."
+      },
+      {
+        "heading": "Siết chặt quy định về ngày tháng giả và hiệu năng của web vibe-coding",
+        "body": "Bộ hướng dẫn đánh giá chất lượng tìm kiếm cập nhật ngày 10/12 yêu cầu xếp loại Thấp hoặc Thấp nhất đối với các trang dùng ngày tháng giả để đánh lừa người đọc. Google nhấn mạnh việc cập nhật ngày đăng suông không giúp biến một trang web cũ thành nội dung có chất lượng cao. Hướng dẫn mới cũng bổ sung khung đánh giá các truy vấn phức tạp gồm nhiều thành phần chi tiết nhằm đảm bảo thuật toán hiểu đúng ý định tìm kiếm. Ngoài ra, phân tích thực tế cho thấy dưới 1/5 số trang web phát triển trên 6 nền tảng vibe-coding đạt đủ 3 ngưỡng Core Web Vitals trên thiết bị Android."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing sẽ gặp trở ngại khi đo lường thứ hạng từ khóa ngoài top 30 qua các phần mềm bên thứ ba, đồng thời cần điều chỉnh báo cáo traffic để bóc tách rõ ràng hiệu quả chuyển đổi đến từ AI Search so với tìm kiếm truyền thống.",
+    "ifIgnored": "Nếu tiếp tục áp dụng thủ thuật đổi ngày đăng bài để giữ độ tươi mới giả tạo hoặc phụ thuộc hoàn toàn vào số liệu rank tracker bên thứ ba mà không đối chiếu Google Search Console, website có nguy cơ bị sụt giảm thứ hạng nặng nề trong bản Core Update tháng 1/2027.",
+    "actionChecklist": [
+      "Trích xuất báo cáo Generative AI trên GA4 để phân tích lưu lượng truy cập từ AI Overviews tính từ mốc 18/5/2026",
+      "Chuyển sang sử dụng Google Search Console để kiểm tra vị trí trung bình của các từ khóa nằm ngoài trang 3",
+      "Rà soát hệ thống nội dung cũ, loại bỏ hành vi cập nhật ngày đăng giả và bổ sung giá trị thực tế cho bài viết",
+      "Kiểm tra chỉ số Core Web Vitals trên thiết bị di động nếu website doanh nghiệp sử dụng các nền tảng vibe-coding"
+    ],
+    "id": "real-2026-12-19-google-hoan-tat-core-9dc56f",
+    "publishedAt": "19/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-two-core-updates-1600x840-1.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Google hoàn tất cập nhật thuật toán cốt lõi tháng 12 năm 2026",
     "isHot": "false",
     "illustration": "zero-click",
@@ -303,73 +366,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/700RNcBQs49XBYtTTAF8zFlkdYG_3MemhGF1aFZA1jI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X0NyZWF0b3JfRXZlbnRfQXR0ZW5kZWUuanBn.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google thông báo cập nhật Core Update tháng 01/2027 trong khi bản cập nhật tháng 12/2026 vẫn đang triển khai",
-    "isHot": true,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Core Update",
-      "SEO 2027",
-      "Thuật toán Google",
-      "Thứ hạng tìm kiếm"
-    ],
-    "summary": "Google vừa bất ngờ thông báo kế hoạch phát hành bản cập nhật cốt lõi (Core Update) vào tháng 01/2027 trên Google Search Status Dashboard. Đáng chú ý, thông báo này đưa ra trong khi đợt cập nhật cốt lõi tháng 12/2026 vẫn chưa hoàn tất triển khai. Bản cập nhật sắp tới sẽ tập trung cải thiện cách hệ thống đánh giá nội dung, đặc biệt nhấn mạnh vào tính tươi mới (freshness) và khả năng xử lý các câu hỏi tìm kiếm dài, phức tạp.",
-    "keyNumbers": [
-      {
-        "value": "3",
-        "label": "Bản cập nhật cốt lõi liên tiếp kể từ tháng 11"
-      },
-      {
-        "value": "1 đến 2 tuần",
-        "label": "Thời gian dự kiến còn lại để hoàn thành đợt cập nhật tháng 12"
-      },
-      {
-        "value": "01/2027",
-        "label": "Thời điểm dự kiến tung ra bản cập nhật cốt lõi tiếp theo"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Bối cảnh dồn dập của các đợt cập nhật thuật toán",
-        "body": "Google đã đăng tải thông tin về bản cập nhật cốt lõi tháng 01/2027 trên Search Status Dashboard. Đợt cập nhật tháng 12/2026 vừa bắt đầu từ ngày 02/12 và ước tính mất từ 1 đến 3 tuần để hoàn tất. Như vậy, đợt cập nhật tháng 12 nhiều khả năng chỉ kết thúc vào khoảng ngày 23/12 đến 30/12. Đây sẽ là đợt cập nhật cốt lõi thứ 3 liên tiếp mà Google triển khai tính từ tháng 11."
-      },
-      {
-        "heading": "Trọng tâm mới: Độ tươi mới và truy vấn phức tạp",
-        "body": "Theo thông báo chính thức, bản cập nhật tháng 01/2027 tập trung nâng cao khả năng đánh giá nội dung của thuật toán. Trong đó, tiêu chí tính tươi mới (freshness) của thông tin được đặt làm trọng tâm. Ngoài ra, hệ thống cũng tối ưu hóa khả năng phản hồi khi người dùng đưa ra các câu hỏi tìm kiếm dài và phức tạp hơn. Đợt cập nhật này sẽ áp dụng đồng loạt trên toàn cầu cho tất cả ngôn ngữ và vị trí địa lý."
-      },
-      {
-        "heading": "Thách thức đo lường dữ liệu trong mùa lễ hội",
-        "body": "Thông thường, đội ngũ tiếp thị cần ít nhất 1 tuần hoàn chỉnh sau khi đợt cập nhật kết thúc để so sánh dữ liệu với giai đoạn trước đó. Tuy nhiên, đợt cập nhật tháng 12 hoàn tất đúng vào tuần lễ Giáng sinh và Năm mới, thời điểm hành vi người dùng vốn đã có sự biến động lớn. Việc Google tiếp tục tung ra bản cập nhật mới ngay trong tháng 01/2027 khiến việc phân tách tác động của từng đợt cập nhật trở nên vô cùng khó khăn. Lần gần nhất một đợt cập nhật cốt lõi bắt đầu vào tháng 1 là đợt cập nhật ngày 13/01/2020."
-      },
-      {
-        "heading": "Yêu cầu tối ưu hóa nội dung cho giai đoạn tới",
-        "body": "Yếu tố tươi mới đã tồn tại trong thuật toán Google qua cơ chế ưu tiên các nội dung mới xuất bản cho các chủ đề phù hợp. Tuy nhiên, việc đưa tiêu chí này vào trọng tâm của bản cập nhật tháng 01/2027 cho thấy Google đòi hỏi cao hơn về việc cập nhật thông tin thường xuyên. Các trang web chỉ dựa vào nội dung cố định mà không cập nhật số liệu hay thông tin mới có thể đối mặt với nguy cơ sụt giảm thứ hạng. Đội ngũ sản xuất nội dung cần chuẩn bị kịch bản tối ưu lại toàn bộ hệ thống bài viết hiện có."
-      },
-      {
-        "heading": "Đối soát và ghi nhận dữ liệu chính xác",
-        "body": "Google khuyến nghị các nhà quản trị trang web chủ động theo dõi bảng trạng thái để cập nhật tiến độ. Để tránh nhầm lẫn giữa biến động do thuật toán và biến động mùa vụ mua sắm, việc ghi chú thời gian trên các công cụ phân tích là bắt buộc. Google sẽ tiếp tục cập nhật trang lịch sử phát hành thứ hạng ngay khi đợt cập nhật tháng 12 hoàn tất. Đội ngũ tiếp thị cần duy trì sự bình tĩnh và không nên đưa ra các thay đổi vội vàng trong giai đoạn nhạy cảm này."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing sẽ gặp rất nhiều khó khăn khi phân tích báo cáo SEO cuối năm do dữ liệu bị nhiễu nặng bởi 2 đợt cập nhật thuật toán dồn dập đan xen với biến động lượng truy cập mùa lễ Tết.",
-    "ifIgnored": "Doanh nghiệp có thể đánh giá sai nguyên nhân tăng giảm truy cập tự nhiên, đưa ra các quyết định chỉnh sửa cấu trúc website vội vàng trong kỳ nghỉ lễ, dẫn đến nguy cơ tuột thứ hạng nghiêm trọng khi bản cập nhật tháng 01/2027 chính thức quét qua.",
-    "actionChecklist": [
-      "Đánh dấu (Annotate) mốc thời gian bắt đầu và kết thúc của đợt cập nhật tháng 12/2026 trên Google Search Console và GA4.",
-      "Tách biệt dữ liệu truy cập giai đoạn nghỉ lễ (24/12 - 01/01) ra khỏi các báo cáo hiệu suất SEO định kỳ.",
-      "Lập danh sách các bài viết chủ lực có lượng truy cập cao để chuẩn bị cập nhật thông tin mới, phục vụ tiêu chí freshness.",
-      "Tạm hoãn các kế hoạch thay đổi lớn về Technical SEO hoặc cấu trúc URL cho đến khi cả hai đợt cập nhật hoàn tất ổn định."
-    ],
-    "id": "real-2026-12-16-google-thong-bao-cap-6c7309",
-    "publishedAt": "16/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-january-2027-core-update.jpg",
-      "credit": "Ảnh: Search Engine Journal"
     }
   },
   {
