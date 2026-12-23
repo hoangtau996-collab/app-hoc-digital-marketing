@@ -1,5 +1,186 @@
 [
   {
+    "category": "Meta Ads",
+    "platformIcon": "Search",
+    "title": "Hành vi người dùng Snapchat trong lĩnh vực trò chơi và cơ hội cho quảng cáo",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "3 phút đọc",
+    "tags": [
+      "Snapchat",
+      "Gaming",
+      "Gen Z",
+      "Quảng cáo"
+    ],
+    "summary": "Báo cáo mới từ Snapchat tiết lộ hành vi đặc thù của cộng đồng game thủ trên nền tảng, nhấn mạnh vào xu hướng kết nối xã hội và khả năng chi tiêu cao. Đây là dữ liệu quan trọng giúp các thương hiệu game tối ưu hóa chiến lược tiếp cận nhóm khách hàng trẻ.",
+    "keyNumbers": [
+      {
+        "value": "51%",
+        "label": "Tỷ lệ Gen Z trong cộng đồng game thủ Snapchat"
+      },
+      {
+        "value": "2,3 lần",
+        "label": "Khả năng chơi game vì kết nối xã hội cao hơn người dùng khác"
+      },
+      {
+        "value": "1,3 lần",
+        "label": "Mức chi tiêu hàng tháng cho game cao hơn người dùng khác"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Chân dung game thủ trên Snapchat",
+        "body": "Cộng đồng game thủ trên Snapchat không chỉ giới hạn ở thiết bị di động mà là những người chơi đa nền tảng. Có tới 86% game thủ trên ứng dụng này chơi trên các thiết bị khác ngoài điện thoại thông minh, với 41% coi máy chơi game console là thiết bị chính. Gen Z chiếm hơn một nửa (51%) tổng số game thủ trên Snapchat, cao hơn đáng kể so với 28% ở nhóm người dùng không sử dụng nền tảng này."
+      },
+      {
+        "heading": "Động lực chơi game và tính xã hội",
+        "body": "Khác với người dùng thông thường thường chơi game để giải trí đơn thuần, người dùng Snapchat coi đây là ngôn ngữ xã hội. Họ có khả năng chơi game để kết nối xã hội cao gấp 2,3 lần và có tinh thần cạnh tranh cao gấp 1,8 lần so với nhóm không dùng Snapchat. Điều này tạo ra môi trường thuận lợi để các thương hiệu game xây dựng cộng đồng và các chiến dịch mang tính tương tác cao."
+      },
+      {
+        "heading": "Ảnh hưởng từ bạn bè và quyết định mua hàng",
+        "body": "Quyết định mua game của người dùng Snapchat chịu ảnh hưởng lớn từ bạn bè, với xác suất cao hơn 1,4 lần so với người dùng khác. Họ cũng ít khi đưa ra quyết định mua hàng một mình hơn 37%. Điều này cho thấy sức mạnh của các chiến dịch quảng cáo mang tính lan tỏa và khuyến khích chia sẻ trong nhóm bạn bè trên nền tảng."
+      },
+      {
+        "heading": "Cơ hội cho các chiến dịch quảng cáo",
+        "body": "Người dùng Snapchat thể hiện thái độ tích cực với quảng cáo game, với 51% người dùng sẵn sàng tiếp nhận. Đặc biệt, 82% game thủ trên nền tảng này bày tỏ sự yêu thích khi các thương hiệu tham gia vào lĩnh vực game, miễn là các chiến dịch hợp tác được thực hiện một cách chỉn chu. Với mức chi tiêu hàng tháng cao gấp 1,3 lần và tỷ lệ đăng ký dịch vụ game đạt 68%, đây là tệp khách hàng tiềm năng cho các nhà quảng cáo."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing có thêm cơ sở dữ liệu để điều chỉnh phân khúc khách hàng mục tiêu cho các sản phẩm game, tập trung vào yếu tố kết nối xã hội thay vì chỉ tập trung vào tính năng sản phẩm.",
+    "ifIgnored": "Bỏ qua các insight này sẽ khiến thương hiệu lãng phí ngân sách vào các thông điệp quảng cáo không phù hợp với tâm lý 'chơi game để kết nối' của tệp khách hàng Gen Z trên Snapchat.",
+    "actionChecklist": [
+      "Phân tích lại tệp khách hàng mục tiêu dựa trên hành vi chơi game đa nền tảng thay vì chỉ mobile.",
+      "Xây dựng thông điệp quảng cáo nhấn mạnh vào tính kết nối xã hội và tinh thần cạnh tranh giữa bạn bè.",
+      "Thử nghiệm các định dạng quảng cáo khuyến khích sự chia sẻ và tương tác nhóm trên Snapchat.",
+      "Đánh giá lại ngân sách quảng cáo cho các chiến dịch game hướng tới nhóm Gen Z trên nền tảng này."
+    ],
+    "id": "real-2026-12-22-hanh-vi-nguoi-dung-f82fe8",
+    "publishedAt": "22/12/2026",
+    "sourceUrl": "https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660/",
+    "source": "Social Media Today",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/P-nm8vg2GwaxXAHVn5VDHMssTGzr8Ix_Gw6mwjdbwH8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zbmFwY2hhdF9nYW1lcnM2LnBuZw==.webp",
+      "credit": "Ảnh: Social Media Today"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google thử nghiệm máy chủ MCP cho phép AI truy xuất dữ liệu Search Console",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "3 phút đọc",
+    "tags": [
+      "Google Search Console",
+      "AI",
+      "MCP",
+      "Dữ liệu SEO"
+    ],
+    "summary": "Google đang vận hành một máy chủ Model Context Protocol (MCP) cho phép các trợ lý AI truy cập trực tiếp vào dữ liệu hiệu suất từ Search Console. Mặc dù chưa nằm trong danh sách hỗ trợ chính thức, công cụ này cho phép trích xuất các chỉ số quan trọng bao gồm cả dữ liệu từ các tính năng AI của Google.",
+    "keyNumbers": [
+      {
+        "value": "09/12",
+        "label": "Ngày thêm phạm vi dữ liệu AI"
+      },
+      {
+        "value": "22/12",
+        "label": "Ngày ghi nhận máy chủ hoạt động"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cơ chế hoạt động của máy chủ MCP",
+        "body": "Máy chủ MCP tại địa chỉ searchconsole.googleapis.com/mcp cho phép các trợ lý AI kết nối và truy vấn dữ liệu hiệu suất website. Công cụ này cung cấp hai chức năng chính ở chế độ chỉ đọc: liệt kê danh sách trang web và truy vấn các chỉ số như lượt nhấp, hiển thị, CTR và vị trí trung bình. Người dùng cần có mã truy cập OAuth hợp lệ để thực hiện các lệnh này."
+      },
+      {
+        "heading": "Tích hợp dữ liệu từ tính năng AI",
+        "body": "Kể từ ngày 09/12, Google đã bổ sung phạm vi dữ liệu Generative AI vào API Search Console. Máy chủ MCP này hỗ trợ truy xuất hiệu suất từ các tính năng AI của Google như AI Overviews và AI Mode. Tuy nhiên, dữ liệu này chỉ khả dụng theo ngày và theo URL, không hỗ trợ lọc theo truy vấn tìm kiếm cụ thể."
+      },
+      {
+        "heading": "Trạng thái kỹ thuật hiện tại",
+        "body": "Máy chủ này hiện không nằm trong danh sách các máy chủ MCP được Google hỗ trợ chính thức. Danh sách công cụ của máy chủ đã có sự thay đổi kể từ ngày 25/10, từ ba công cụ xuống còn hai công cụ tính đến ngày 22/12. Hiện tại, hệ thống chưa hỗ trợ các tính năng như kiểm tra URL, liệt kê sơ đồ trang web hay kiểm tra trạng thái lập chỉ mục."
+      },
+      {
+        "heading": "Khuyến nghị cho đội ngũ Marketing",
+        "body": "Do máy chủ này chưa được công bố chính thức và danh sách công cụ thường xuyên thay đổi, các chuyên gia khuyến cáo không nên xây dựng quy trình vận hành cho khách hàng dựa trên máy chủ này. Đây hiện là công cụ thử nghiệm dành cho các nhà phát triển và chuyên gia kỹ thuật khám phá khả năng tích hợp AI. Cần theo dõi thêm các thông báo chính thức từ Google trước khi áp dụng vào quy trình báo cáo thực tế."
+      }
+    ],
+    "impact": "Mở ra khả năng tự động hóa báo cáo SEO thông qua các trợ lý AI, giúp rút ngắn thời gian tổng hợp dữ liệu từ Search Console và tích hợp sâu hơn với các báo cáo về AI Overviews.",
+    "ifIgnored": "Bỏ lỡ cơ hội thử nghiệm sớm các luồng dữ liệu mới, dẫn đến việc chậm chân trong việc tối ưu hóa nội dung cho các trải nghiệm tìm kiếm dựa trên AI trong tương lai.",
+    "actionChecklist": [
+      "Kiểm tra khả năng kết nối API Search Console hiện tại của team",
+      "Theo dõi danh sách các máy chủ MCP được Google hỗ trợ chính thức",
+      "Thử nghiệm trích xuất dữ liệu AI qua API Search Console thủ công",
+      "Đánh giá nhu cầu tích hợp dữ liệu AI vào dashboard báo cáo nội bộ"
+    ],
+    "id": "real-2026-12-22-google-thu-nghiem-may-91baa0",
+    "publishedAt": "22/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-search-console-mcp.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Tác động của lịch sử tương tác AI đến kết quả tìm kiếm và đề xuất thương hiệu",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Search",
+      "ChatGPT",
+      "Cá nhân hóa",
+      "Chiến lược nội dung"
+    ],
+    "summary": "Nghiên cứu thực nghiệm chỉ ra rằng các câu lệnh (prompt) giống hệt nhau vẫn cho ra kết quả khác biệt tùy thuộc vào lịch sử tương tác và hồ sơ người dùng. Điều này đặt ra thách thức lớn cho các thương hiệu trong việc đo lường khả năng hiển thị trên các nền tảng AI.",
+    "keyNumbers": [
+      {
+        "value": "47,37%",
+        "label": "tỷ lệ truy vấn ngoài khách sạn của tài khoản kiểm soát"
+      },
+      {
+        "value": "47,20%",
+        "label": "độ trùng lặp truy vấn sau khi chuẩn hóa tên"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Prompt không phản ánh toàn bộ truy vấn",
+        "body": "Thực nghiệm trên 4 tài khoản ChatGPT cho thấy AI không chỉ dựa vào câu lệnh hiện tại mà còn sử dụng dữ liệu từ các cuộc hội thoại trước đó. Trong khi tài khoản kiểm soát tìm kiếm đa dạng các địa điểm tham quan, các tài khoản có hồ sơ cá nhân hóa tập trung hoàn toàn vào tên khách sạn. Điều này chứng minh rằng ngữ cảnh người dùng đóng vai trò quyết định trong việc AI lựa chọn thực thể nào để hiển thị."
+      },
+      {
+        "heading": "Sự khác biệt trong lý do đề xuất",
+        "body": "Ngay cả khi danh sách khách sạn được đề xuất giống hệt nhau, lý do đưa ra lại khác biệt hoàn toàn dựa trên hồ sơ người dùng. Tài khoản gia đình nhận được tư vấn về phòng thông nhau, trong khi tài khoản doanh nhân nhận được gợi ý về không gian làm việc tại cùng một khách sạn. Việc đo lường chỉ dựa trên tần suất xuất hiện thương hiệu (mention-based) là chưa đủ để hiểu cách khách hàng tiếp nhận thông tin."
+      },
+      {
+        "heading": "Tính nhất quán của kết quả tìm kiếm",
+        "body": "Kết quả cho thấy sự biến thiên đáng kể ngay cả khi thực hiện cùng một truy vấn trong các phiên chat mới. Độ trùng lặp truy vấn giữa các lần thử nghiệm đạt khoảng 47,20% sau khi đã chuẩn hóa tên gọi. Sự thiếu nhất quán này cho thấy các chiến lược SEO truyền thống khó có thể áp dụng trực tiếp vào môi trường tìm kiếm AI."
+      },
+      {
+        "heading": "Vai trò của bộ nhớ AI (Memory)",
+        "body": "Tính năng ghi nhớ của AI đã lưu trữ các chi tiết cụ thể từ những lần tương tác trước đó, như độ tuổi của trẻ em hay yêu cầu về phòng ốc. AI sử dụng các dữ liệu này để điều chỉnh câu trả lời một cách chủ động mà không cần người dùng nhắc lại. Đây là yếu tố then chốt khiến trải nghiệm tìm kiếm của mỗi người dùng trở nên độc bản."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing không thể đánh giá hiệu quả thương hiệu trên AI dựa trên các công cụ theo dõi thứ hạng (rank tracking) truyền thống. Việc tối ưu hóa cần chuyển dịch từ việc 'ép' từ khóa sang việc xây dựng các thực thể (entities) gắn liền với các ngữ cảnh sử dụng cụ thể của khách hàng.",
+    "ifIgnored": "Nếu bỏ qua yếu tố cá nhân hóa, thương hiệu sẽ đánh giá sai lệch về mức độ hiện diện của mình trên AI, dẫn đến việc phân bổ ngân sách cho các từ khóa không mang lại chuyển đổi thực tế.",
+    "actionChecklist": [
+      "Xây dựng hồ sơ người dùng mẫu để kiểm tra cách AI đề xuất thương hiệu trong nhiều ngữ cảnh khác nhau.",
+      "Tập trung cung cấp thông tin chi tiết về công năng, mục đích sử dụng thay vì chỉ liệt kê tên thương hiệu.",
+      "Đánh giá lại các báo cáo hiển thị AI dựa trên chất lượng lý do đề xuất thay vì chỉ đếm số lần xuất hiện.",
+      "Thử nghiệm các câu lệnh với các tài khoản có lịch sử tương tác khác nhau để tìm ra các biến số ảnh hưởng đến kết quả."
+    ],
+    "id": "real-2026-12-22-tac-dong-cua-lich-e317bc",
+    "publishedAt": "22/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-prompt.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Nghiên cứu mới từ Buffer chỉ ra chèn link trực tiếp làm giảm hiệu quả bài đăng trên LinkedIn",
@@ -248,64 +429,6 @@
     }
   },
   {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google hoàn tất cập nhật thuật toán cốt lõi tháng 12 năm 2026",
-    "isHot": "false",
-    "illustration": "zero-click",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Core Update",
-      "SEO",
-      "Thuật toán Google"
-    ],
-    "summary": "Google đã chính thức hoàn tất việc triển khai bản cập nhật thuật toán cốt lõi tháng 12 năm 2026 vào ngày 18 tháng 12. Quá trình này kéo dài trong thời gian diễn ra sát các kỳ nghỉ lễ lớn, khiến việc so sánh dữ liệu hiệu suất trước và sau cập nhật trở nên phức tạp.",
-    "keyNumbers": [
-      {
-        "value": "18/12",
-        "label": "Ngày hoàn tất"
-      },
-      {
-        "value": "16 ngày",
-        "label": "Thời gian triển khai"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Thời gian triển khai và hoàn tất cập nhật",
-        "body": "Bản cập nhật cốt lõi tháng 12 năm 2026 của Google đã chính thức hoàn tất vào ngày 18 tháng 12. Quá trình triển khai này kết thúc sau 16 ngày tính từ ngày bắt đầu vào ngày 2 tháng 12. Thời gian này nằm trong khung cửa sổ ba tuần mà Google đã đưa ra trong thông báo trước đó vào ngày 16 tháng 12."
-      },
-      {
-        "heading": "Đặc điểm dữ liệu trong giai đoạn nghỉ lễ",
-        "body": "Các tuần đầy đủ gần nhất ở cả hai phía của đợt triển khai đều rơi vào các kỳ nghỉ lễ. Tuần đầu tiên sau khi hoàn tất chạy từ ngày 19 đến ngày 25 tháng 12, bao gồm cả lễ Giáng sinh. Trong khi đó, việc chọn tuần trước khi triển khai gặp nhiều khó khăn do trùng với lễ Tạ ơn, Black Friday và Cyber Monday ở Mỹ."
-      },
-      {
-        "heading": "Cơ chế gửi phản hồi từ chủ sở hữu trang web",
-        "body": "Các chủ sở hữu trang web đã được xác minh có thể gửi phản hồi trực tiếp cho Google thông qua nút Gửi phản hồi trong Search Console. Người dùng cần kèm theo thẻ bắt đầu bằng # trong trường phản hồi là #December2026CoreUpdate. Các thông tin gửi lên sẽ được đội ngũ kỹ thuật xem xét tổng hợp và không dẫn đến việc điều chỉnh xếp hạng thủ công cho các URL cụ thể."
-      },
-      {
-        "heading": "Lưu ý về lịch trình cập nhật tiếp theo",
-        "body": "Google đã thông báo trước về bản cập nhật cốt lõi tháng 1 tháng 2027 từ ngày 16 tháng 12 nhưng chưa công bố ngày bắt đầu cụ thể trên bảng điều khiển. Điều này đồng nghĩa với việc nếu bản cập nhật tiếp theo diễn ra sớm vào đầu tháng 1, thời gian để đánh giá tác động của đợt tháng 12 sẽ rất ngắn."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần lưu ý rằng việc đánh giá biến động lưu lượng truy cập từ bản cập nhật này sẽ bị nhiễu do trùng lặp với giai đoạn nghỉ lễ cuối năm, đồng thời bản cập nhật tháng 1 năm 2027 sắp tới có thể diễn ra ngay sau đó.",
-    "ifIgnored": "Nếu bỏ qua các yếu tố thời gian và chu kỳ nghỉ lễ khi phân tích dữ liệu SEO, đội ngũ có thể đưa ra các nhận định sai lệch về hiệu suất trang web và đưa ra quyết định tối ưu hóa kém hiệu quả.",
-    "actionChecklist": [
-      "Thêm chú thích tùy chỉnh vào báo cáo hiệu suất Search Console cho ngày 2 tháng 12 và ngày 18 tháng 12",
-      "Sử dụng thẻ #December2026CoreUpdate trong Search Console nếu cần gửi phản hồi chính thức cho Google",
-      "Thận trọng khi so sánh dữ liệu tuần lễ Giáng sinh và các tuần lễ có kỳ nghỉ lễ lớn trước đó",
-      "Chuẩn bị nguồn lực để theo dõi sát sao bản cập nhật cốt lõi tiếp theo dự kiến diễn ra vào tháng 1 năm 2027"
-    ],
-    "id": "real-2026-12-18-google-hoan-tat-cap-d4d087",
-    "publishedAt": "18/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update-complete.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "OpenAI ra mắt chiến dịch thương hiệu lớn định vị ChatGPT là trợ lý cá nhân và đẩy mạnh quảng cáo",
@@ -425,69 +548,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/kVnEy5aTifPg_mmkAe8LGPPB1cYXttHJ-gyOZcmb22Q/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfcHJvbWkucG5n.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google Search Console chính thức bổ sung chỉ số Clicks và CTR cho câu trả lời AI",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Search Console",
-      "AI Overviews",
-      "SEO",
-      "Đo lường Traffic"
-    ],
-    "summary": "Google vừa bổ sung báo cáo chỉ số lượt nhấp (Clicks) và tỷ lệ nhấp (CTR) cho các câu trả lời generative AI trong Search Console. Cập nhật này giúp các doanh nghiệp chính thức đo lường được lượng truy cập miễn phí đổ về từ AI Overviews và AI Mode thay vì chỉ nhìn thấy lượt hiển thị như trước.",
-    "keyNumbers": [
-      {
-        "value": "1/12",
-        "label": "Thời điểm Google cập nhật Clicks và CTR vào báo cáo AI"
-      },
-      {
-        "value": "5 khoảng",
-        "label": "Mức chia thị phần hiển thị AI từ 0-20% đến 80-100%"
-      },
-      {
-        "value": "100 lượt hiển thị",
-        "label": "Ngưỡng tối thiểu để nhóm truy vấn hiển thị thị phần"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Google Search Console bổ sung dữ liệu nhấp chuột cho tính năng AI",
-        "body": "Từ ngày 1/12, Google đã chính thức thêm các chỉ số lượt nhấp (Clicks) và tỷ lệ nhấp (CTR) vào báo cáo generative AI trong Search Console. Trước đó, kể từ ngày 3/6, công cụ này chỉ hiển thị số lượt hiển thị (Impressions) khiến các nhà quản trị không thể biết người dùng có truy cập website hay không. Báo cáo này áp dụng cho các tính năng như AI Overviews và AI Mode trên trang kết quả tìm kiếm. Đây là nguồn truy cập miễn phí được Google ghi nhận và phân phối trực tiếp cho các trang web."
-      },
-      {
-        "heading": "Gom nhóm truy vấn theo chủ đề và tích hợp mạng xã hội",
-        "body": "Do chính sách bảo mật, Google không hiển thị chi tiết từng câu hỏi riêng lẻ của người dùng mà gom các truy vấn tương tự thành từng nhóm chủ đề. Các nhóm chủ đề này được phân loại theo xu hướng như hàng đầu, đang tăng hoặc đang giảm để tiện theo dõi. Ngoài ra, chỉ số thị phần hiển thị (Impression share) được chia thành 5 khoảng từ 0-20% cho tới 80-100% đối với các nhóm có trên 100 lượt hiển thị. Tính năng báo cáo này cũng mở rộng đo lường sang các kênh mạng xã hội đã xác minh như YouTube, Instagram, TikTok và X."
-      },
-      {
-        "heading": "Các giới hạn kỹ thuật cần lưu ý khi phân tích số liệu",
-        "body": "Dữ liệu mới xuất hiện trong báo cáo vẫn có những giới hạn nhất định mà đội ngũ marketing cần nắm rõ trước khi làm báo cáo. Công cụ này không bao gồm lượng truy cập từ ứng dụng Gemini độc lập hay các nền tảng tìm kiếm AI ngoài Google. Lượt nhấp từ AI được tính là một phần tách ra từ tổng lượt nhấp tìm kiếm tự nhiên hiện có chứ không phải lượng traffic cộng thêm mới hoàn toàn. Những website chủ động tắt tính năng generative AI hoặc có quá ít lượt hiển thị sẽ không thấy xuất hiện báo cáo này."
-      },
-      {
-        "heading": "Dịch chuyển chiến lược từ xếp hạng trang sang trích dẫn AI",
-        "body": "Việc Google xây dựng hệ thống báo cáo riêng cho AI cho thấy tầm quan trọng của việc xuất hiện trong các câu trả lời tổng hợp. Đơn vị đo lường thành công trong SEO đang dịch chuyển từ việc giữ vị trí trên trang kết quả sang việc được AI lựa chọn trích dẫn vào câu trả lời. Doanh nghiệp chủ động tối ưu nội dung để AI sử dụng sẽ duy trì được lợi thế cạnh tranh trên hệ sinh thái tìm kiếm. Theo dõi sát báo cáo này giúp người làm marketing chứng minh được giá trị thực sự của chiến lược nội dung AI với cấp lãnh đạo."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing có thể tách biệt rõ ràng lượng traffic đến từ câu trả lời AI với tìm kiếm truyền thống, từ đó báo cáo chính xác hiệu quả đầu tư SEO và chứng minh đóng góp của nội dung đối với dòng lượng truy cập.",
-    "ifIgnored": "Nếu không theo dõi dữ liệu mới này, bạn sẽ lầm tưởng traffic SEO truyền thống bị sụt giảm mà không nhận ra người dùng đang chuyển sang bấm vào câu trả lời AI, dẫn đến quyết định sai lầm khi cắt giảm ngân sách SEO.",
-    "actionChecklist": [
-      "Truy cập Search Console để kiểm tra xem tài khoản đã được mở báo cáo Clicks và CTR cho Generative AI hay chưa.",
-      "Xác minh quyền sở hữu các kênh mạng xã hội như YouTube, TikTok, Instagram trong Search Console để gom dữ liệu đo lường.",
-      "Rà soát các nhóm chủ đề đang tăng trưởng trong báo cáo AI để điều chỉnh cấu trúc nội dung đáp ứng đúng cách AI trích dẫn.",
-      "Tách riêng chỉ số AI Clicks vào báo cáo hiệu suất SEO hàng tháng gửi Giám đốc Marketing và CFO."
-    ],
-    "id": "real-2026-12-17-google-search-console-chinh-cbea17",
-    "publishedAt": "17/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gsc.webp",
-      "credit": "Ảnh: Search Engine Journal"
     }
   },
   {
@@ -615,69 +675,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/1B4yMGzzZ8j3u6QIeTSz9JbKJ2xBgWB3wVL7v2zLIZo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tZXRhX3RlZW5fcmVzdHJpY3Rpb25zLnBuZw==.webp",
       "credit": "Ảnh: Social Media Today"
-    }
-  },
-  {
-    "category": "TikTok Shop & Ads",
-    "platformIcon": "Video",
-    "title": "IAB khuyến nghị tái cơ cấu vận hành và chuẩn hóa đo lường Creator Marketing",
-    "isHot": false,
-    "illustration": "affiliate-commission",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Creator Marketing",
-      "Đo lường ROI",
-      "Tối ưu ngân sách",
-      "KOL Influencer"
-    ],
-    "summary": "Báo cáo mới từ IAB chỉ ra 94% nhân sự tiếp thị gặp xung đột với cấp lãnh đạo về việc phân bổ ngân sách cho nhà tạo nội dung do thiếu bộ chỉ số ROI nhất quán. Tổ chức này đề xuất doanh nghiệp cần xóa bỏ sự vận hành chồng chéo giữa các phòng ban nội bộ và bổ sung vị trí quản lý tập trung toàn bộ hoạt động Creator.",
-    "keyNumbers": [
-      {
-        "value": "$44 tỷ USD",
-        "label": "Dự báo chi tiêu cho Creator Marketing tại Mỹ năm nay, tăng từ $13,9 tỷ USD năm 2021"
-      },
-      {
-        "value": "94%",
-        "label": "Nhân sự tiếp thị từng tranh cãi với cấp lãnh đạo về quyết định ngân sách Creator"
-      },
-      {
-        "value": "4/5",
-        "label": "Doanh nghiệp có nhóm mua truyền thông và nhóm hợp tác Creator làm việc độc lập"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Xung đột ngân sách do thiếu bằng chứng ROI rõ ràng",
-        "body": "Dù chi tiêu cho nhà tạo nội dung tăng trưởng mạnh từ $13,9 tỷ USD năm 2021 lên $44 tỷ USD năm nay, các thương hiệu vẫn gặp khó khăn trong việc đánh giá hiệu quả kênh này. Báo cáo tháng 11 của IAB cho biết 94% nhân sự tiếp thị từng xảy ra xung đột với cấp lãnh đạo về việc phân bổ ngân sách. Ban điều hành chưa hoàn toàn bị thuyết phục bởi đề xuất giá trị của Creator Marketing nếu chỉ dựa trên sự bùng nổ của thị trường. Họ yêu cầu đội ngũ marketing phải chứng minh được hiệu quả ROI cụ thể trước khi phê duyệt chi phí."
-      },
-      {
-        "heading": "Sự phức tạp khi Creator phát triển đa nền tảng",
-        "body": "Mỗi nền tảng mạng xã hội phát triển theo hướng riêng biệt, khiến giá trị của Creator trên từng kênh không giống nhau. Điển hình như Twitch có đề xuất giá trị khác hoàn toàn so với Instagram, hay YouTube phát triển độc lập với TikTok. Sự phức tạp càng tăng khi các Creator chủ động mở rộng sang nhiều nền tảng và tự xây dựng công ty truyền thông riêng. Điều này đòi hỏi thương hiệu phải liên tục đổi mới hình thức hợp tác, tài trợ và phân phối nội dung."
-      },
-      {
-        "heading": "Tình trạng vận hành rời rạc giữa các phòng ban",
-        "body": "Khảo sát của IAB chỉ ra rằng 4 trong 5 người được hỏi thừa nhận nhóm mua truyền thông và nhóm book Creator vận hành hoàn toàn tách biệt. Bộ phận PR có thể thuê một Creator để xử lý bình luận tiêu cực, trong khi nhóm Marketing hữu cơ book Creator khác ra mắt sản phẩm, và nhóm Paid Ads lại chạy quảng cáo với một KOL hoàn toàn khác. Sự thiếu kết nối này khiến doanh nghiệp không thể tối ưu hóa quy mô và chi phí chung cho hoạt động hợp tác."
-      },
-      {
-        "heading": "Giải pháp tái cơ cấu và tiến trình chuẩn hóa đến năm 2027",
-        "body": "IAB đề xuất doanh nghiệp nên bổ sung vị trí nhân sự ưu tiên Creator (creator-first lead) để bao quát toàn bộ sáng kiến hợp tác trong tổ chức. Đồng thời, IAB đã thành lập nhóm làm việc về đo lường gồm đại diện từ nền tảng, thương hiệu, agency và các công ty martech. Nhóm đặt mục tiêu đạt được sự thống nhất về chuẩn đo lường cơ bản giữa ít nhất hai nền tảng vào giữa năm 2027. Việc chuẩn hóa các chỉ số như lượt xem hay lượt hiển thị sẽ giúp củng cố niềm tin với ban điều hành."
-      }
-    ],
-    "impact": "Tác động trực tiếp đến Trưởng phòng Marketing trong việc bảo vệ ngân sách KOL/Creator trước Ban giám đốc, đồng thời buộc phải tái cấu trúc để loại bỏ tình trạng chi tiêu phân tán giữa các nhóm PR, Social Organic và Paid Ads.",
-    "ifIgnored": "Nếu tiếp tục duy trì cách làm việc đơn lẻ giữa các bộ phận và dùng chỉ số đo lường không thống nhất, bạn sẽ rất khó chứng minh hiệu quả đầu tư và đối mặt nguy cơ bị cắt giảm ngân sách Creator.",
-    "actionChecklist": [
-      "Rà soát toàn bộ ngân sách và danh sách Creator đang làm việc độc lập giữa các nhóm PR, Organic và Paid",
-      "Chỉ định một nhân sự làm đầu mối kiểm soát chung (creator-first lead) cho mọi chiến dịch Creator trong bộ phận",
-      "Thống nhất lại định nghĩa chỉ số đo lường cốt lõi như lượt xem và hiển thị chuẩn giữa các kênh TikTok, YouTube, Meta",
-      "Xây dựng khung báo cáo ROI đồng nhất để trình cấp lãnh đạo trước khi đề xuất ngân sách tiếp theo"
-    ],
-    "id": "real-2026-12-14-iab-khuyen-nghi-tai-a3b8af",
-    "publishedAt": "14/12/2026",
-    "sourceUrl": "https://www.marketingdive.com/news/how-marketers-can-optimize-their-creator-marketing-strategies-in-2027/876967/",
-    "source": "Marketing Dive",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/XLFFUylEhgP0KrTapGTdbb6asNLF0rIbPJJK5VL5zyQ/g:nowe:0:215/c:2500:1412/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzk1MTA2MjkzLmpwZw==.webp",
-      "credit": "Ảnh: Marketing Dive"
     }
   },
   {
