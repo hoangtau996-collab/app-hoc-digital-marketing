@@ -1,5 +1,187 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Đừng chạy theo dung lượng prompt AI: Khảo sát 87 công cụ đo lường chỉ ra lỗ hổng dữ liệu lớn",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Search",
+      "GEO",
+      "Đo lường AI",
+      "Tối ưu hóa AI"
+    ],
+    "summary": "Nghiên cứu mới khảo sát 87 công cụ đo lường độ hiển thị trên AI cho thấy chưa có bằng chứng nào chứng minh dữ liệu dung lượng prompt phản ánh đúng thực tế tìm kiếm của khách hàng. Việc cố gắng áp dụng quy trình nghiên cứu từ khóa truyền thống vào các mô hình AI đang khiến doanh nghiệp tốn chi phí sản xuất nội dung rác mà không mang lại hiệu quả chuyển đổi.",
+    "keyNumbers": [
+      {
+        "value": "87",
+        "label": "công cụ đo độ hiển thị AI được phân tích"
+      },
+      {
+        "value": "100",
+        "label": "bài viết về kế hoạch từ khóa từng được khảo sát"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Cạm bẫy từ việc tìm kiếm Keyword Planner cho AI",
+        "body": "Nhiều đội ngũ tiếp thị đang nỗ lực tìm kiếm chỉ số dung lượng prompt để bào chữa cho khối lượng nội dung AI khổng lồ mà họ sản xuất. Tuy nhiên, kết quả trả về từ AI có tính biến đổi cao, phụ thuộc vào ngữ cảnh và lịch sử người dùng. Trong một thử nghiệm, 5 người cùng nhập một prompt nhưng nhận được các khuyến nghị hoàn toàn khác nhau. Thậm chí việc chạy cùng một prompt hai lần cũng tạo ra kết quả khác biệt, và câu trả lời ghi nhận vào thứ Năm đã thay đổi vào thứ Ba tuần sau."
+      },
+      {
+        "heading": "Kết quả từ nghiên cứu 87 công cụ đo lường hiển thị",
+        "body": "Chuyên gia Marty Weintraub đã thực hiện khảo sát trên 87 công cụ đo lường độ hiển thị AI hiện nay trên thị trường. Kết quả cho thấy không có bằng chứng xuất bản nào chứng minh các câu hỏi mà các công cụ này theo dõi phản ánh chính xác các cuộc trò chuyện thực tế của khách hàng. Các dữ liệu này thường được mô hình hóa từ từ khóa, nội dung website, chân dung khách hàng hoặc dữ liệu clickstream. Việc sở hữu tập dữ liệu hàng triệu cuộc trò chuyện không đảm bảo tính đại diện cho nhóm khách hàng mục tiêu của doanh nghiệp."
+      },
+      {
+        "heading": "Quay lại bản chất: Tập trung vào vấn đề của khách hàng",
+        "body": "Thay vì xuất danh sách hàng ngàn từ khóa rồi làm ngược lại để đoán nhu cầu, nhà tiếp thị cần bắt đầu từ chính bài toán của người mua. Trước đây, một khung làm việc cho công ty chăm sóc sức khỏe toàn cầu đã chia hành trình khách hàng thành 3 con đường rõ rệt. Con đường thứ nhất dành cho người nhận biết triệu chứng nhưng chưa hiểu bệnh. Con đường thứ hai là người đã hiểu bệnh và đang tìm phương pháp điều trị. Con đường thứ ba là người đã biết sản phẩm và muốn xác minh tính phù hợp."
+      },
+      {
+        "heading": "Đánh giá khả năng AI khuyến nghị sản phẩm",
+        "body": "Doanh nghiệp cần kiểm tra xem các công cụ AI có thực sự đề xuất sản phẩm của mình cho các nhu cầu thực tế hay không. Quá trình này giúp phát hiện ra các lỗ hổng trong nội dung, định vị thương hiệu và mức độ phù hợp của sản phẩm. Thay vì tạo ra hàng ngàn câu hỏi nhân tạo và gán ước tính lượng truy cập, thương hiệu cần cung cấp đủ bằng chứng và lập luận logic để AI có lý do chính đáng khi giới thiệu sản phẩm."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing sẽ tránh được việc lãng phí ngân sách vào các phần mềm đo lường prompt AI đắt đỏ nhưng dữ liệu không chuẩn xác, đồng thời chuyển hướng nguồn lực sang tối ưu hóa nội dung theo đúng hành trình giải quyết vấn đề của khách hàng.",
+    "ifIgnored": "Doanh nghiệp tiếp tục đổ tiền sản xuất hàng loạt nội dung dựa trên chỉ số prompt ảo, khiến thương hiệu biến mất khỏi các câu trả lời của AI khi khách hàng thực sự có nhu cầu mua hàng.",
+    "actionChecklist": [
+      "Rà soát lại các công cụ đo độ hiển thị AI đang dùng để đánh giá tính xác thực của nguồn dữ liệu.",
+      "Phân loại hành trình tìm kiếm của khách hàng thành 3 nhóm: nhận biết vấn đề, tìm giải pháp và xác minh sản phẩm.",
+      "Thử nghiệm trực tiếp các kịch bản hỏi đáp thực tế trên AI thay vì dựa hoàn toàn vào bảng báo cáo dung lượng prompt.",
+      "Tối ưu hóa các điểm thông tin trên website để cung cấp luận điểm và bằng chứng rõ ràng cho AI trích dẫn."
+    ],
+    "id": "real-2026-12-23-dung-chay-theo-dung-5b8fb2",
+    "publishedAt": "23/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/stop-chasing.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google yêu cầu cấp phép đối với AI Agent sử dụng trên Display & Video 360",
+    "isHot": true,
+    "illustration": "account-security",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Ads",
+      "AI Agent",
+      "DV360",
+      "Chính sách quảng cáo"
+    ],
+    "summary": "Google dự kiến cập nhật chính sách vào tháng 1 nhằm bắt buộc các AI Agent và trình duyệt tích hợp AI phải có sự cấp phép trước khi truy cập Display & Video 360 cùng các nền tảng enterprise khác. Quy định áp dụng cho cả công cụ thu thập dữ liệu lẫn các hệ thống tự động chỉnh sửa chiến dịch qua giao diện web. Doanh nghiệp vi phạm có thể đối mặt với nguy cơ bị đình chỉ hoặc chấm dứt tài khoản quảng cáo vĩnh viễn.",
+    "keyNumbers": [
+      {
+        "value": "6",
+        "label": "sản phẩm enterprise chịu tác động trực tiếp"
+      },
+      {
+        "value": "Tháng 1",
+        "label": "thời điểm bắt đầu áp dụng chính sách mới"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Chính sách mới thắt chặt quyền truy cập của AI Agent",
+        "body": "Google dự kiến ra mắt bản cập nhật chính sách mới vào tháng 1 nhằm kiểm soát hoạt động của các AI Agent trên nền tảng Display & Video 360. Theo thông tin từ đội ngũ sản phẩm, không công cụ AI nào được phép tự động thu thập, truy cập hoặc chỉnh sửa dữ liệu tài khoản nếu chưa được Google cho phép. Quy tắc này bao gồm cả các trợ lý AI chỉ đọc dữ liệu lẫn các hệ thống thực hiện thay đổi chiến dịch. Mục tiêu của Google là bảo vệ tính toàn vẹn của hệ sinh thái quảng cáo cùng độ an toàn và ổn định cho nền tảng."
+      },
+      {
+        "heading": "Danh sách 6 nền tảng enterprise nằm trong phạm vi ảnh hưởng",
+        "body": "Chính sách mới xác định rõ 6 sản phẩm bị ảnh hưởng gồm Display & Video 360, Search Ads 360, Campaign Manager 360, Google Ad Manager, Google Ad Manager 360 và Authorized Buyers. Dù Google Ads không nằm trực tiếp trong danh sách này, đại diện Google khẳng định điều khoản dịch vụ của Google Ads cũng có các hạn chế tương tự. Mọi quy trình hiện sử dụng AI Agent bên thứ ba, máy ảo đám mây hoặc kịch bản tùy chỉnh tác động vào giao diện web đều phải chuyển ra khỏi giao diện đó. Doanh nghiệp cố tình vi phạm quy định có thể bị đình chỉ hoặc chấm dứt tài khoản."
+      },
+      {
+        "heading": "Giới hạn kỹ thuật và thách thức chuyển đổi sang API",
+        "body": "Google khuyến khích người dùng chuyển các quy trình làm việc sang hệ thống Google Marketing Platform API hoặc Google Ad Manager API. Tuy nhiên, việc chuyển đổi gặp rào cản do một số tính năng chưa hỗ trợ đầy đủ qua cổng API. Ví dụ, API của Display & Video 360 không hỗ trợ thêm hoặc sửa một số loại dòng mục như các định dạng YouTube và đối tác. Ngoài ra, API báo cáo của Search Ads 360 hiện chỉ hỗ trợ đọc dữ liệu, khiến các AI Agent không thể thực hiện chỉnh sửa chiến dịch thông qua đường API này."
+      },
+      {
+        "heading": "Các phương án thay thế khả thi cho nhà quảng cáo",
+        "body": "Đối với các tác vụ điều chỉnh chiến dịch trên Search Ads 360, doanh nghiệp buộc phải tìm giải pháp thay thế như tải lên tệp hàng loạt. Người dùng có thể chuẩn bị sẵn bảng tính và thiết lập thời gian tải lên tự động để thay đổi giá thầu hoặc ngân sách. Các quy tắc tự động hóa nội bộ của Google vẫn được phép vận hành để thực hiện điều chỉnh theo lịch trình. Nhà quảng cáo cần làm việc ngay với các đơn vị cung cấp công cụ AI bên thứ ba để xác định rõ hệ thống của họ kết nối qua giao diện web hay qua kết nối API hợp lệ."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần làm việc ngay với đội ngũ kỹ thuật và đối tác Agency để rà soát toàn bộ công cụ AI và script tự động hóa đang kết nối với DV360 và SA360. Việc sử dụng bot truy cập trực tiếp qua giao diện web sẽ khiến hệ thống quản trị quảng cáo bị đứt gãy đột ngột ngay khi Google thắt chặt kiểm soát.",
+    "ifIgnored": "Tài khoản Display & Video 360 hoặc Search Ads 360 bị đình chỉ hoặc khóa vĩnh viễn, làm gián đoạn toàn bộ các chiến dịch programmatic media scale lớn và tổn thất ngân sách do đứt gãy công cụ vận hành tự động.",
+    "actionChecklist": [
+      "Rà soát tất cả script và công cụ AI bên thứ ba đang can thiệp vào giao diện web của DV360 và SA360",
+      "Yêu cầu đối tác công nghệ xác nhận phương thức kết nối đạt chuẩn API hay đang dùng cơ chế tự động hóa giao diện",
+      "Chuyển dịch các tác vụ trích xuất báo cáo sang cổng kết nối Google Marketing Platform API chính thức",
+      "Xây dựng phương án dự phòng bằng tính năng tải tệp hàng loạt hoặc tự động hóa nội bộ cho các tính năng API chưa hỗ trợ"
+    ],
+    "deadline": "Tháng 1",
+    "id": "real-2026-12-23-google-yeu-cau-cap-39c6fa",
+    "publishedAt": "23/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-dv360-ai-agent-access.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google thừa nhận AI Overviews làm sụt giảm lưu lượng truy cập chuyển tiếp từ tìm kiếm",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google SEO",
+      "AI Overviews",
+      "Lưu lượng truy cập",
+      "Tối ưu hóa AI"
+    ],
+    "summary": "Google vừa thừa nhận việc hiển thị các câu trả lời tóm tắt bằng AI đang khiến lượng truy cập chuyển tiếp tới các trang web sụt giảm mạnh. Mô hình tìm kiếm mới này đang làm thay đổi bản chất của SEO, đòi hỏi doanh nghiệp phải điều chỉnh chiến lược tối ưu hóa để xuất hiện trong câu trả lời của AI.",
+    "keyNumbers": [
+      {
+        "value": "August 2025",
+        "label": "Thời điểm Google từng khẳng định AI Overviews không làm giảm traffic"
+      },
+      {
+        "value": "November 2026",
+        "label": "Giai đoạn báo cáo Ahrefs ghi nhận các nền tảng được AI trích dẫn nhiều nhất"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Google thừa nhận lưu lượng truy cập từ tìm kiếm đang giảm",
+        "body": "Trong một bài đăng bị xóa trên Dec. 15, Google đã thừa nhận lượng truy cập chuyển tiếp từ tìm kiếm giảm mạnh do sự gia tăng của các câu trả lời tóm tắt bằng AI. Động thái này trái ngược với tuyên bố vào August 2025, khi hãng cho rằng các báo cáo về sự sụt giảm traffic do AI Overviews là phóng đại. Dù sau đó Google đã đính chính với TechCrunch vào Dec. 21 rằng bài viết mang tính tổng quát quá mức, các tuyên bố xuất phát trực tiếp từ Google đã xác nhận thực tế này. Hành vi tìm kiếm của người dùng đang thay đổi rõ rệt khi họ nhận được câu trả lời ngay lập tức."
+      },
+      {
+        "heading": "Cơ chế hoạt động của trình quét AI làm thay đổi cuộc chơi SEO",
+        "body": "Google giải thích rằng các công cụ trả lời bằng AI và trợ lý LLM không quét trang để xây dựng chỉ mục liên kết như trước. Chúng nạp trực tiếp nội dung trang, tóm tắt và đưa ra một câu trả lời duy nhất cho người dùng. Điều này dẫn đến việc rất ít người dùng nhấp vào liên kết nguồn để xem chi tiết. Nếu trình quét không thể phân tích nội dung trang cho bản tóm tắt AI, trang đó sẽ hoàn toàn không xuất hiện trong câu trả lời."
+      },
+      {
+        "heading": "Sự sụt giảm traffic tự nhiên và yêu cầu dịch chuyển chiến lược",
+        "body": "Sự suy giảm lưu lượng truy cập tự nhiên buộc các nhà quản lý website phải thay đổi tư duy làm SEO. Thay vì tập trung hoàn toàn vào hệ thống xếp hạng truyền thống của Google, các trang web hiện phải tối ưu để được trích dẫn trong câu trả lời AI. Thỏa thuận ngầm giữa các website và công cụ quét dữ liệu đang dần tan vỡ khi người dùng không còn nhu cầu truy cập trang gốc. Việc xuất hiện trong đoạn tóm tắt trở thành mục tiêu chính để duy trì nhận diện."
+      },
+      {
+        "heading": "Mạng xã hội trở thành nguồn dữ liệu quan trọng cho câu trả lời AI",
+        "body": "Báo cáo từ Ahrefs trong November 2026 cho thấy YouTube, Reddit, Facebook, Google và Instagram là những website được trích dẫn nhiều nhất trong Google AI Overviews. Các công cụ AI ưu tiên dữ liệu từ các nền tảng này vì chúng chứa tương tác thực từ con người như lượt thích, chia sẻ và bình luận. AI có thể sử dụng các cuộc trò chuyện này để tạo ra câu trả lời mang tính đối thoại tự nhiên hơn. Các trang web thuần túy thiếu dữ liệu tương tác sẽ khó cạnh tranh hơn trong không gian AI."
+      },
+      {
+        "heading": "Định hình lại toàn bộ quy trình tối ưu hóa khả năng hiển thị",
+        "body": "Phương thức AI phân tích và giải thích thông tin khác hoàn toàn so với các trình quét truyền thống của Google. Điều này nghĩa là quy trình tối ưu hóa khả năng hiển thị đang bị tái cấu trúc từ gốc rễ. Doanh nghiệp không thể chỉ dựa vào việc tối ưu từ khóa trên trang web riêng lẻ. Việc xây dựng hiện diện thương hiệu đồng bộ trên nhiều kênh xã hội sẽ đóng vai trò quyết định trong việc được AI trích dẫn."
+      }
+    ],
+    "impact": "Lưu lượng truy cập tự nhiên (Organic Traffic) vào website doanh nghiệp từ Google sẽ tiếp tục sụt giảm khi AI Overviews giải đáp trực tiếp thắc mắc của người dùng. Trưởng phòng Marketing không thể tiếp tục kỳ vọng vào traffic miễn phí từ SEO truyền thống để chuyển đổi khách hàng, bắt buộc phải phân bổ lại ngân sách tiếp thị paid search và làm thương hiệu trên mạng xã hội.",
+    "ifIgnored": "Nếu giữ nguyên chiến lược SEO cũ và không xây dựng sự hiện diện trên các nền tảng mạng xã hội được AI thu thập dữ liệu, website của doanh nghiệp sẽ hoàn toàn biến mất khỏi giao diện tìm kiếm AI. Điều này dẫn đến chi phí thu hút khách hàng (CAC) tăng cao do phải phụ thuộc hoàn toàn vào quảng cáo trả phí để bù đắp lượng traffic thiếu hụt.",
+    "actionChecklist": [
+      "Đánh giá lại tỷ lệ đóng góp traffic từ SEO Google truyền thống trong tổng lưu lượng truy cập website.",
+      "Đẩy mạnh sản xuất nội dung và tương tác thương hiệu trên YouTube, Facebook và Instagram.",
+      "Cấu trúc lại nội dung trang web theo dạng câu hỏi - đáp ngắn gọn để trình quét AI dễ dàng trích xuất thông tin.",
+      "Điều chỉnh lại KPI SEO từ lượt nhấp (clicks) sang tần suất xuất hiện và trích dẫn thương hiệu trong các câu trả lời AI."
+    ],
+    "id": "real-2026-12-22-google-thua-nhan-ai-66fb71",
+    "publishedAt": "22/12/2026",
+    "sourceUrl": "https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/",
+    "source": "Social Media Today",
+    "image": {
+      "url": "https://imgproxy.divecdn.com/rSga3EJUHTsToQ3NBVS7n5CbemPnM1VzedEtUaGe_Sc/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjExOTgxOTA1LmpwZw==.webp",
+      "credit": "Ảnh: Social Media Today"
+    }
+  },
+  {
     "category": "Meta Ads",
     "platformIcon": "Search",
     "title": "Hành vi người dùng Snapchat trong lĩnh vực trò chơi và cơ hội cho quảng cáo",
@@ -307,128 +489,6 @@
     }
   },
   {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "John Mueller: Phần lớn Direct Traffic không phải là truy cập trực tiếp",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Analytics",
-      "Direct Traffic",
-      "SEO",
-      "Dữ liệu"
-    ],
-    "summary": "John Mueller từ Google khẳng định phần lớn lưu lượng truy cập Direct (trực tiếp) thực chất đến từ các liên kết bị mất nguồn giới thiệu (referrer). Thay vì cố gắng suy diễn số liệu này, các nhà quản lý nên tập trung vào hành vi người dùng trên nhóm dữ liệu có nguồn gốc rõ ràng.",
-    "keyNumbers": [
-      {
-        "value": "60%",
-        "label": "Tỷ lệ Direct Traffic trên các trang web cá nhân của Mueller"
-      },
-      {
-        "value": "40%",
-        "label": "Tỷ lệ lưu lượng truy cập có nguồn gốc được ghi nhận"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Bản chất của Direct Traffic",
-        "body": "John Mueller cho biết ngoại trừ các thương hiệu lớn có lượng người dùng gõ trực tiếp URL, đa số lưu lượng Direct là do trình duyệt hoặc ứng dụng không truyền tải được nguồn giới thiệu. Điều này xảy ra do các proxy bảo mật, trình duyệt ưu tiên quyền riêng tư, hoặc các liên kết được chia sẻ qua ứng dụng nhắn tin. Việc cố gắng ngoại suy từ 40% dữ liệu có nguồn gốc để áp đặt cho 60% dữ liệu Direct là không chính xác và thiếu căn cứ."
-      },
-      {
-        "heading": "Thay đổi tư duy đo lường",
-        "body": "Thay vì loay hoay tìm cách phân loại nguồn gốc của Direct Traffic, Mueller khuyên các marketer nên tập trung vào 40% lưu lượng có dữ liệu rõ ràng. Hãy quan tâm đến việc người dùng xem nội dung gì, thực hiện hành động nào và giá trị chuyển đổi mà họ mang lại. Đây là cách tiếp cận thực tế hơn thay vì cố gắng biến những con số nhỏ thành con số lớn mà không có thêm thông tin giá trị."
-      },
-      {
-        "heading": "Vấn đề với thẻ theo dõi AI",
-        "body": "Google hiện đang thử nghiệm gắn thẻ googsrc=ai-uk cho người dùng tại Anh khi nhấp vào liên kết từ AI Overviews. Tuy nhiên, việc người dùng sao chép và dán liên kết này khiến thẻ theo dõi mất đi ý nghĩa nguồn gốc ban đầu. Điều này chứng minh rằng ngay cả các thẻ theo dõi cũng không thể đảm bảo tính chính xác tuyệt đối khi nội dung được lan truyền thủ công."
-      },
-      {
-        "heading": "Dự báo về tương lai dữ liệu",
-        "body": "Mueller cảnh báo rằng các rào cản về quyền riêng tư sẽ ngày càng tăng, dẫn đến việc nhiều hệ thống sẽ tiếp tục loại bỏ thông tin referrer trong tương lai. Các nhà quản lý Marketing cần chuẩn bị tâm thế rằng dữ liệu nguồn sẽ ngày càng khó thu thập hơn. Việc xây dựng chiến lược dựa trên hành vi người dùng tại trang đích sẽ trở nên quan trọng hơn bao giờ hết."
-      }
-    ],
-    "impact": "Giúp Trưởng phòng Marketing dừng việc lãng phí thời gian vào các báo cáo phân tích nguồn gốc lưu lượng (Attribution) thiếu chính xác và chuyển trọng tâm sang tối ưu hóa trải nghiệm trang đích (Conversion Rate Optimization).",
-    "ifIgnored": "Bạn sẽ tiếp tục đưa ra các quyết định phân bổ ngân sách sai lầm dựa trên những số liệu Direct Traffic bị hiểu sai, dẫn đến đánh giá thấp hiệu quả thực tế của các kênh trả phí hoặc SEO.",
-    "actionChecklist": [
-      "Ngừng cố gắng suy diễn nguồn gốc của nhóm lưu lượng Direct Traffic trong báo cáo hàng tháng.",
-      "Tập trung phân tích hành vi và tỷ lệ chuyển đổi của 40% lưu lượng có nguồn gốc rõ ràng.",
-      "Ưu tiên sử dụng UTM parameters cho mọi liên kết quảng cáo vì chúng ít bị mất dữ liệu hơn referrer.",
-      "Đánh giá hiệu quả chiến dịch dựa trên hành động cụ thể tại trang đích thay vì chỉ nhìn vào nguồn truy cập."
-    ],
-    "id": "real-2026-12-21-john-mueller-phan-lon-a97273",
-    "publishedAt": "21/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/direct-traffic-link-clicks.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google hoàn tất Core Update tháng 12, báo cáo AI Search lên GA4 và giới hạn check thứ hạng top 30",
-    "isHot": true,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google SEO",
-      "Core Update",
-      "GA4 AI Search",
-      "Thứ hạng Google"
-    ],
-    "summary": "Google xác nhận đợt cập nhật cốt lõi tháng 12/2026 đã hoàn tất vào ngày 18/12 và công bố đợt cập nhật tiếp theo vào tháng 1/2027. Đồng thời, dữ liệu nhấp chuột từ AI Overview và AI Mode đã được tích hợp vào GA4, trong khi rào cản đăng nhập mới khiến các công cụ bên thứ ba bị giới hạn theo dõi ở vị trí thứ 30.",
-    "keyNumbers": [
-      {
-        "value": "30",
-        "label": "vị trí thứ hạng tối đa mà nhiều công cụ có thể theo dõi do bức tường đăng nhập mới"
-      },
-      {
-        "value": "18/5/2026",
-        "label": "mốc thời gian bắt đầu trích xuất dữ liệu nhấp chuột AI Search trong GA4"
-      },
-      {
-        "value": "1/5",
-        "label": "tỷ lệ tối đa các website dựng bằng vibe-coding đạt chỉ số Core Web Vitals trên Android"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Hoàn tất Core Update tháng 12 và thông báo đợt cập nhật tháng 1/2027",
-        "body": "Đợt cập nhật cốt lõi tháng 12/2026 của Google đã bắt đầu triển khai từ ngày 2/12 và chính thức hoàn thành vào ngày 18/12. Mặc dù thông báo ban đầu trên bảng điều khiển dự kiến kéo dài tới 3 tuần, Google Search Central sau đó xác nhận hoàn tất trong 1 đến 2 tuần. Ngay sau khi đợt cập nhật này kết thúc, Google đã phát đi thông báo trước về đợt Core Update tiếp theo diễn ra vào tháng 1/2027. Đợt cập nhật sắp tới sẽ tập trung chuyên sâu vào cách hệ thống đánh giá chất lượng nội dung, trong đó nhấn mạnh độ tươi mới của thông tin."
-      },
-      {
-        "heading": "Báo cáo AI Search chính thức xuất hiện trên GA4 và Search Console API",
-        "body": "Từ ngày 10/12, Google Analytics ra mắt báo cáo Generative AI mới hiển thị số lượt hiển thị, lượt nhấp và CTR từ AI Overviews và AI Mode. Dữ liệu này được kết nối trực tiếp từ thuộc tính Search Console liên kết với mốc lịch sử bắt đầu từ ngày 18/5/2026. Bên cạnh đó, Search Console API cũng được bổ sung tham số phạm vi mới vào ngày 9/12 để truy xuất cả dữ liệu AI từ tính năng Discover. Các chỉ số AI này được báo cáo riêng biệt và không gộp chung vào số phiên truy cập hay sự kiện chính trên GA4."
-      },
-      {
-        "heading": "Bức tường đăng nhập của Google giới hạn kiểm tra thứ hạng ở vị trí 30",
-        "body": "Từ ngày 16/12, Google áp dụng màn hình yêu cầu đăng nhập đối với các yêu cầu tìm kiếm từ trang 4 trở đi mà không hề báo trước. Thay đổi này khiến các công cụ theo dõi thứ hạng như DataForSEO bị giới hạn tối đa 30 kết quả hiển thị trên 3 trang đầu. Phía Keyword.com xác nhận các từ khóa xếp ngoài top 30 sẽ giữ nguyên thứ hạng cũ cho đến ngày 28/12 và sau đó hiển thị nhãn lớn hơn 30. Dù AccuRanker thông báo tạm thời khắc phục được rào cản này đối với trang 4 đến 10, người dùng vẫn được khuyên nên đối chiếu trực tiếp từ Search Console."
-      },
-      {
-        "heading": "Siết chặt quy định về ngày tháng giả và hiệu năng của web vibe-coding",
-        "body": "Bộ hướng dẫn đánh giá chất lượng tìm kiếm cập nhật ngày 10/12 yêu cầu xếp loại Thấp hoặc Thấp nhất đối với các trang dùng ngày tháng giả để đánh lừa người đọc. Google nhấn mạnh việc cập nhật ngày đăng suông không giúp biến một trang web cũ thành nội dung có chất lượng cao. Hướng dẫn mới cũng bổ sung khung đánh giá các truy vấn phức tạp gồm nhiều thành phần chi tiết nhằm đảm bảo thuật toán hiểu đúng ý định tìm kiếm. Ngoài ra, phân tích thực tế cho thấy dưới 1/5 số trang web phát triển trên 6 nền tảng vibe-coding đạt đủ 3 ngưỡng Core Web Vitals trên thiết bị Android."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing sẽ gặp trở ngại khi đo lường thứ hạng từ khóa ngoài top 30 qua các phần mềm bên thứ ba, đồng thời cần điều chỉnh báo cáo traffic để bóc tách rõ ràng hiệu quả chuyển đổi đến từ AI Search so với tìm kiếm truyền thống.",
-    "ifIgnored": "Nếu tiếp tục áp dụng thủ thuật đổi ngày đăng bài để giữ độ tươi mới giả tạo hoặc phụ thuộc hoàn toàn vào số liệu rank tracker bên thứ ba mà không đối chiếu Google Search Console, website có nguy cơ bị sụt giảm thứ hạng nặng nề trong bản Core Update tháng 1/2027.",
-    "actionChecklist": [
-      "Trích xuất báo cáo Generative AI trên GA4 để phân tích lưu lượng truy cập từ AI Overviews tính từ mốc 18/5/2026",
-      "Chuyển sang sử dụng Google Search Console để kiểm tra vị trí trung bình của các từ khóa nằm ngoài trang 3",
-      "Rà soát hệ thống nội dung cũ, loại bỏ hành vi cập nhật ngày đăng giả và bổ sung giá trị thực tế cho bài viết",
-      "Kiểm tra chỉ số Core Web Vitals trên thiết bị di động nếu website doanh nghiệp sử dụng các nền tảng vibe-coding"
-    ],
-    "id": "real-2026-12-19-google-hoan-tat-core-9dc56f",
-    "publishedAt": "19/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-two-core-updates-1600x840-1.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "OpenAI ra mắt chiến dịch thương hiệu lớn định vị ChatGPT là trợ lý cá nhân và đẩy mạnh quảng cáo",
@@ -611,70 +671,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/700RNcBQs49XBYtTTAF8zFlkdYG_3MemhGF1aFZA1jI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X0NyZWF0b3JfRXZlbnRfQXR0ZW5kZWUuanBn.webp",
       "credit": "Ảnh: Marketing Dive"
-    }
-  },
-  {
-    "category": "Meta Ads",
-    "platformIcon": "Facebook",
-    "title": "Meta triển khai các hạn chế mới đối với tài khoản thiếu niên tại Mỹ",
-    "isHot": "true",
-    "illustration": "account-security",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Meta Ads",
-      "Tài khoản thiếu niên",
-      "Chính sách nền tảng",
-      "Quảng cáo Facebook"
-    ],
-    "summary": "Meta bắt đầu triển khai các biện pháp bảo vệ và giới hạn sử dụng mới cho người dùng dưới 18 tuổi trên Facebook và Instagram tại Mỹ. Đây là một phần trong thỏa thuận dàn xếp vụ kiện trị giá 18 tỷ USD với các tổng chưởng lý bang. Các quy định này sẽ siết chặt thời gian trực tuyến và cách thức hiển thị nội dung cho nhóm tuổi vị thành niên.",
-    "keyNumbers": [
-      {
-        "value": "18 tỷ USD",
-        "label": "Giá trị dàn xếp vụ kiện"
-      },
-      {
-        "value": "63%",
-        "label": "Tỷ lệ thiếu niên bị ảnh hưởng nếu áp dụng chung"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Bối cảnh triển khai quy định mới",
-        "body": "Meta đã chính thức thực hiện các bước đầu tiên của bộ tiêu chuẩn bảo vệ thiếu niên mới tại thị trường Mỹ. Động thái này xuất phát từ cam kết trong thỏa thuận dàn xếp vụ kiện trị giá 18 tỷ USD với một liên minh gồm 52 tổng chưởng lý bang vào tháng 8. Trong khi đó, Meta cũng đang gây sức ép buộc các đối thủ cạnh tranh phải áp dụng các tiêu chuẩn an toàn tương tự."
-      },
-      {
-        "heading": "Các giới hạn thời gian và thông báo",
-        "body": "Bắt đầu từ ngày 16 tháng 12, lời nhắc nghỉ lướt mạng xuất hiện sau mỗi 15 phút, cùng với các cảnh báo khi người dùng đạt tổng thời gian 60 phút hoặc 90 phút mỗi ngày. Đến tháng 2, Meta sẽ áp dụng giới hạn mặc định hai giờ mỗi ngày trên cả Facebook và Instagram, tính cộng dồn trên nhiều tài khoản. Nền tảng cũng chặn mặc định từ nửa đêm đến 6 giờ sáng, tắt thông báo từ 10 giờ tối đến 7 giờ sáng và từ 8 giờ sáng đến 3 giờ chiều trong năm học."
-      },
-      {
-        "heading": "Kiểm soát thuật toán và bảng tin",
-        "body": "Phụ huynh có thể thiết lập bảng tin của con cái theo thứ tự thời gian, chỉ hiển thị bài đăng từ những người mà họ theo dõi hoặc bạn bè. Cài đặt này thay thế cho nội dung do thuật toán đề xuất. Thiếu niên cũng có thể lựa chọn cài đặt này làm mặc định cho tài khoản của mình. Meta hướng người dùng trẻ tuổi đến các yếu tố mang tính xây dựng hơn như các dự án trên Instagram để phát triển kỹ năng thực tế."
-      },
-      {
-        "heading": "Tác động đến hệ sinh thái cạnh tranh",
-        "body": "Meta ước tính rằng giới hạn thời gian hai giờ hằng ngày trên Instagram, Facebook, TikTok, YouTube và Snapchat sẽ ảnh hưởng đến 63% thanh thiếu niên. Con số này cao hơn nhiều so với mức 8% nếu chỉ tính riêng trên Instagram và Facebook. Meta lập luận rằng người dùng trẻ tuổi sẽ chuyển sang các ứng dụng khác khi đạt giới hạn, do đó các quy định cần được áp dụng đồng bộ trên toàn bộ ngành."
-      },
-      {
-        "heading": "Triển vọng mở rộng chính sách",
-        "body": "Phó chủ tịch truyền thông của Meta, Andy Stone, đã đăng tải các cập nhật cho thấy Google, TikTok và Snap vẫn chưa đồng ý áp dụng các hạn chế tương tự. Tuy nhiên, Meta dự kiến sẽ phải thực hiện các biện pháp hạn chế tương tự tại các khu vực khác vào năm 2027. Các quốc gia hiện đang tiếp tục xem xét việc áp dụng lệnh hạn chế hoặc cấm mạng xã hội đối với lứa tuổi vị thành niên."
-      }
-    ],
-    "impact": "Trưởng phòng quảng cáo cần lưu ý rằng lượng thời gian trực tuyến và khả năng tiếp cận đối tượng khán giả dưới 18 tuổi trên Facebook và Instagram sẽ suy giảm rõ rệt. Các quy định giới hạn thời gian và ẩn thông báo làm thay đổi hành vi tiêu thụ nội dung của nhóm tuổi này.",
-    "ifIgnored": "Bỏ qua xu hướng này sẽ khiến nhà quảng cáo tiếp tục phân bổ ngân sách sai lệch vào phân khúc khán giả vị thành niên có thời gian hiển thị quảng cáo bị bóp nghẹt bởi các giới hạn thời gian và bộ lọc thuật toán.",
-    "actionChecklist": [
-      "Rà soát lại tỷ trọng ngân sách đang phân bổ cho nhóm đối tượng dưới 18 tuổi tại thị trường Mỹ",
-      "Đánh giá lại các chiến dịch creative hướng đến đối tượng vị thành niên trước các khung giờ bị tắt thông báo",
-      "Theo dõi sát sao động thái của Google và TikTok về việc áp dụng các giới hạn tương tự",
-      "Chuẩn bị phương án dịch chuyển tệp khách hàng mục tiêu sang các nhóm tuổi lớn hơn nếu các hạn chế này được nhân rộng vào năm 2027"
-    ],
-    "deadline": "Tháng 2 năm 2027",
-    "id": "real-2026-12-16-meta-trien-khai-cac-d7dca4",
-    "publishedAt": "16/12/2026",
-    "sourceUrl": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/",
-    "source": "Social Media Today",
-    "image": {
-      "url": "https://imgproxy.divecdn.com/1B4yMGzzZ8j3u6QIeTSz9JbKJ2xBgWB3wVL7v2zLIZo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tZXRhX3RlZW5fcmVzdHJpY3Rpb25zLnBuZw==.webp",
-      "credit": "Ảnh: Social Media Today"
     }
   },
   {
