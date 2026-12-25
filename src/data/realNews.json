@@ -2,6 +2,124 @@
   {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
+    "title": "AI Agent gặp 5 sự cố kỹ thuật khi thử đăng ký tư vấn trên website",
+    "isHot": false,
+    "illustration": "crm-automation",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Agent",
+      "Tối ưu chuyển đổi",
+      "Lead Generation",
+      "Biểu mẫu website"
+    ],
+    "summary": "Nhiều website đạt chuẩn SEO và kiểm tra kỹ thuật truyền thống nhưng vẫn khiến các công cụ AI agent thất bại khi thực hiện đăng ký dịch vụ. Việc sử dụng bẫy chống spam honeypot và mã kịch bản script đang vô tình chặn đứng các cơ hội kinh doanh từ người dùng sử dụng trợ lý AI.",
+    "keyNumbers": [
+      {
+        "value": "1.700%",
+        "label": "mức tăng trưởng yêu cầu hàng ngày từ AI agent trên mạng lưới Cloudflare"
+      },
+      {
+        "value": "89,3%",
+        "label": "tỷ lệ hoàn thành tác vụ của agent trên các website thiết kế tối ưu riêng"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Bẫy chống spam vô tình chặn nhầm AI agent của khách hàng",
+        "body": "Các plugin biểu mẫu phổ biến thường tạo ra các ô nhập liệu ẩn chứa nhãn giả để bẫy bot gửi spam tự động. Khi AI agent đọc mã nguồn chưa qua xử lý của trang web, nó coi ô ẩn này là trường hợp lệ và điền dữ liệu vào. Máy chủ nhận biểu mẫu chứa bẫy sẽ loại bỏ tin nhắn nhưng vẫn trả về mã thành công. Kết quả là tin nhắn đăng ký của khách hàng không bao giờ tới được hộp thư của doanh nghiệp."
+      },
+      {
+        "heading": "Lỗi hiển thị giao diện đặt lịch do phụ thuộc mã script",
+        "body": "Nhiều dịch vụ đặt lịch hẹn bên thứ ba chỉ hiển thị giao diện thông qua việc chạy mã kịch bản script sau khi tải trang. Khi AI agent truy cập ở chế độ tải mã nguồn thuần túy mà không kích hoạt script, trang đặt lịch sẽ hoàn toàn trống rỗng mà không có ngày giờ hay biểu mẫu. Điều này khiến agent không thể truyền thông tin lịch hẹn về cho người dùng. Website bị mất khả năng tương tác ngay ở bước chuyển đổi quan trọng nhất."
+      },
+      {
+        "heading": "Thông tin mâu thuẫn trên trang và việc ẩn giá dịch vụ",
+        "body": "Nội dung không nhất quán giữa các trang con làm AI agent bối rối khi tổng hợp thông tin cho người dùng. Việc trang chủ ghi 30 năm kinh nghiệm trong khi trang dịch vụ ghi 2 thập kỷ khiến agent phải trả về hai câu trả lời khác nhau. Bên cạnh đó, việc không công khai giá tư vấn làm agent không thể đánh giá khoảng chi phí và phải báo lại trạng thái không xác định cho khách hàng."
+      },
+      {
+        "heading": "Lưu lượng AI agent bùng nổ và nhu cầu kiểm thử thực tế",
+        "body": "Cloudflare ghi nhận lưu lượng yêu cầu từ AI agent tăng hơn 1.700% trong một năm. Ngày 4 tháng 11, Microsoft Clarity đã ra mắt tính năng mô phỏng gửi agent thực hiện quy trình mua hàng để đánh giá khả năng hoàn thành tác vụ. Một nghiên cứu vào tháng 7 cho thấy dạng website tối ưu riêng cho agent giúp hoàn thành 134 trên 150 lần thử nghiệm. Doanh nghiệp cần chuyển từ bảng kiểm tra crawler tĩnh sang kiểm thử khả năng thực thi tác vụ thực tế của agent."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing đối mặt với rủi ro thất thoát lead chất lượng cao khi người dùng tiềm năng ủy quyền cho trợ lý AI tìm kiếm và đặt dịch vụ nhưng bị các công cụ kỹ thuật trên website chặn lại.",
+    "ifIgnored": "Doanh nghiệp sẽ lãng phí ngân sách tiếp thị thu hút lưu lượng truy cập nhưng không thể chuyển đổi nhóm khách hàng sử dụng AI agent, đồng thời vô tình gửi tín hiệu dịch vụ hoạt động không tốt tới các trợ lý tìm kiếm thế hệ mới.",
+    "actionChecklist": [
+      "Kiểm tra plugin biểu mẫu để đảm bảo bẫy honeypot ẩn không làm rối AI agent khi đọc mã HTML.",
+      "Rà soát các tiện ích đặt lịch để đảm bảo hiển thị thông tin cơ bản ngay cả khi không chạy JavaScript.",
+      "Thống nhất toàn bộ số liệu kinh nghiệm, tên dịch vụ và thông tin chi phí trên tất cả các trang nội dung.",
+      "Sử dụng các AI agent như Claude hoặc công cụ mô phỏng từ Microsoft Clarity để chạy thử quy trình đăng ký trên website."
+    ],
+    "id": "real-2026-12-24-ai-agent-gap-5-b1cbcc",
+    "publishedAt": "24/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/duane-forrester-decodes-1-724.png",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google Ads cho phép ứng dụng Gemini thay đổi ngân sách hàng ngày và tạm dừng chiến dịch",
+    "isHot": false,
+    "illustration": "ai-budget",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Ads",
+      "Ứng dụng Gemini",
+      "Quản lý ngân sách",
+      "Phân quyền tài khoản"
+    ],
+    "summary": "Google xác nhận ứng dụng Gemini hiện có thể tạm dừng chiến dịch và thay đổi ngân sách hàng ngày của các tài khoản Google Ads đủ điều kiện ngay trong giao diện trò chuyện. Người dùng cần liên kết tài khoản Google cá nhân có quyền truy cập phù hợp và phải xác nhận thao tác trước khi thay đổi có hiệu lực.",
+    "keyNumbers": [
+      {
+        "value": "18",
+        "label": "Độ tuổi tối thiểu để kết nối Gemini với Google Ads"
+      },
+      {
+        "value": "Oct. 7",
+        "label": "Thời điểm ghi nhận tính năng kết nối Google Ads trên Gemini"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Tùy chỉnh ngân sách và trạng thái chiến dịch trực tiếp từ Gemini",
+        "body": "Google vừa xác nhận ứng dụng Gemini có thể tạm dừng chiến dịch và thay đổi ngân sách hàng ngày của Google Ads trên các tài khoản đủ điều kiện. Người dùng chỉ cần yêu cầu Gemini thông qua giao diện trò chuyện bằng văn bản thay vì phải truy cập trực tiếp vào trình quản lý Google Ads. Trước khi bất kỳ thao tác nào được thực thi, Gemini sẽ hiển thị chi tiết hành động sắp diễn ra và yêu cầu người dùng xác nhận. Ngoài ra, Gemini cũng có khả năng tổng quan hiệu suất và chỉ ra lý do tại sao một chiến dịch không thể hiển thị quảng cáo. Google khuyến cáo người dùng vẫn nên kiểm tra lại các thông tin quan trọng trực tiếp trên Google Ads vì AI có thể mắc sai sót."
+      },
+      {
+        "heading": "Điều kiện kết nối và giới hạn tài khoản Google cá nhân",
+        "body": "Để sử dụng tính năng này, tài khoản Google Ads phải được kết nối với một tài khoản Google cá nhân. Các tài khoản Google dành cho công việc hoặc trường học hiện chưa được hệ thống hỗ trợ. Người dùng phải từ 18 tuổi trở lên, bật cài đặt Keep Activity và truy cập Gemini thông qua trình duyệt web trên máy tính hoặc thiết bị di động. Hiện tại, kết nối này chỉ hỗ trợ duy nhất ngôn ngữ tiếng Anh theo tài liệu hướng dẫn của Gemini. Sự kết nối này từng xuất hiện trên trang trợ giúp của Gemini từ ít nhất là ngày Oct. 7 dưới dạng công cụ đưa ra lời khuyên cá nhân hóa."
+      },
+      {
+        "heading": "Phân quyền truy cập và lưu trữ trong Lịch sử thay đổi",
+        "body": "Các thay đổi được thực hiện thông qua Gemini sẽ được ghi nhận chi tiết trong mục Lịch sử thay đổi (Change history) của Google Ads. Tuy nhiên, việc hủy kết nối tài khoản Google Ads khỏi Gemini sẽ không tự động khôi phục lại các thiết lập ban đầu trước đó. Quyền hạn của người dùng trong ứng dụng Gemini sẽ tương đương với quyền của chính tài khoản đó trong giao diện Google Ads. Chỉ những tài khoản cá nhân được cấp quyền Standard hoặc Admin mới có khả năng chỉnh sửa và thao tác chiến dịch. Hiện tại, Google chưa làm rõ cột người dùng trong Lịch sử thay đổi sẽ hiển thị địa chỉ email cá nhân hay tên của đại lý AI."
+      },
+      {
+        "heading": "Khác biệt so với trợ lý Ask Advisor trong giao diện",
+        "body": "Việc điều chỉnh chiến dịch quảng cáo hiện cũng có thể thực hiện qua Ask Advisor, trợ lý AI bản thử nghiệm nằm ngay trong giao diện Google Ads. Tuy nhiên, việc thao tác qua Gemini đòi hỏi nhà quảng cáo phải sử dụng một ứng dụng riêng biệt nằm ngoài nền tảng quảng cáo. Danh sách các hành động có thể thực hiện trên Gemini sẽ phụ thuộc vào từng tài khoản cụ thể và có thể thay đổi theo thời gian. Google chưa đưa ra tiêu chí cụ thể để xác định tài khoản nào đủ điều kiện sử dụng tính năng điều chỉnh chiến dịch này. Nhà quảng cáo được khuyên nên thường xuyên kiểm tra các bản cập nhật mới từ nền tảng trong tương lai."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing đối mặt với rủi ro quản trị khi nhân sự sử dụng tài khoản Google cá nhân có quyền Admin hoặc Standard để kết nối với ứng dụng Gemini ngoài hệ thống. Điều này dễ dẫn đến tình trạng thay đổi ngân sách hoặc tạm dừng chiến dịch ngoài tầm kiểm soát trực tiếp trên giao diện quảng cáo chính thức.",
+    "ifIgnored": "Tài khoản quảng cáo có thể bị biến động ngân sách đột ngột hoặc dừng chạy chiến dịch quan trọng do nhân viên thao tác nhầm qua chatbot Gemini mà không qua quy trình duyệt nội bộ, gây lãng phí chi phí hoặc bỏ lỡ thời điểm vàng của chiến dịch.",
+    "actionChecklist": [
+      "Rà soát danh sách tài khoản cá nhân đang có quyền Admin hoặc Standard trong mục Access and security của Google Ads.",
+      "Ban hành quy định kiểm soát việc dùng email cá nhân kết nối ứng dụng Gemini với tài khoản quảng cáo công ty.",
+      "Yêu cầu nhân sự Media xác minh lại toàn bộ báo cáo và đề xuất từ Gemini trực tiếp trên giao diện Google Ads.",
+      "Thiết lập lịch theo dõi định kỳ mục Change history để phát hiện các thao tác thay đổi ngân sách phát sinh từ bên ngoài."
+    ],
+    "id": "real-2026-12-24-google-ads-cho-phep-db63d0",
+    "publishedAt": "24/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
     "title": "Đừng chạy theo dung lượng prompt AI: Khảo sát 87 công cụ đo lường chỉ ra lỗ hổng dữ liệu lớn",
     "isHot": false,
     "illustration": "data-signal",
@@ -242,124 +360,6 @@
     "image": {
       "url": "https://imgproxy.divecdn.com/P-nm8vg2GwaxXAHVn5VDHMssTGzr8Ix_Gw6mwjdbwH8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9zbmFwY2hhdF9nYW1lcnM2LnBuZw==.webp",
       "credit": "Ảnh: Social Media Today"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google thử nghiệm máy chủ MCP cho phép AI truy xuất dữ liệu Search Console",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "3 phút đọc",
-    "tags": [
-      "Google Search Console",
-      "AI",
-      "MCP",
-      "Dữ liệu SEO"
-    ],
-    "summary": "Google đang vận hành một máy chủ Model Context Protocol (MCP) cho phép các trợ lý AI truy cập trực tiếp vào dữ liệu hiệu suất từ Search Console. Mặc dù chưa nằm trong danh sách hỗ trợ chính thức, công cụ này cho phép trích xuất các chỉ số quan trọng bao gồm cả dữ liệu từ các tính năng AI của Google.",
-    "keyNumbers": [
-      {
-        "value": "09/12",
-        "label": "Ngày thêm phạm vi dữ liệu AI"
-      },
-      {
-        "value": "22/12",
-        "label": "Ngày ghi nhận máy chủ hoạt động"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cơ chế hoạt động của máy chủ MCP",
-        "body": "Máy chủ MCP tại địa chỉ searchconsole.googleapis.com/mcp cho phép các trợ lý AI kết nối và truy vấn dữ liệu hiệu suất website. Công cụ này cung cấp hai chức năng chính ở chế độ chỉ đọc: liệt kê danh sách trang web và truy vấn các chỉ số như lượt nhấp, hiển thị, CTR và vị trí trung bình. Người dùng cần có mã truy cập OAuth hợp lệ để thực hiện các lệnh này."
-      },
-      {
-        "heading": "Tích hợp dữ liệu từ tính năng AI",
-        "body": "Kể từ ngày 09/12, Google đã bổ sung phạm vi dữ liệu Generative AI vào API Search Console. Máy chủ MCP này hỗ trợ truy xuất hiệu suất từ các tính năng AI của Google như AI Overviews và AI Mode. Tuy nhiên, dữ liệu này chỉ khả dụng theo ngày và theo URL, không hỗ trợ lọc theo truy vấn tìm kiếm cụ thể."
-      },
-      {
-        "heading": "Trạng thái kỹ thuật hiện tại",
-        "body": "Máy chủ này hiện không nằm trong danh sách các máy chủ MCP được Google hỗ trợ chính thức. Danh sách công cụ của máy chủ đã có sự thay đổi kể từ ngày 25/10, từ ba công cụ xuống còn hai công cụ tính đến ngày 22/12. Hiện tại, hệ thống chưa hỗ trợ các tính năng như kiểm tra URL, liệt kê sơ đồ trang web hay kiểm tra trạng thái lập chỉ mục."
-      },
-      {
-        "heading": "Khuyến nghị cho đội ngũ Marketing",
-        "body": "Do máy chủ này chưa được công bố chính thức và danh sách công cụ thường xuyên thay đổi, các chuyên gia khuyến cáo không nên xây dựng quy trình vận hành cho khách hàng dựa trên máy chủ này. Đây hiện là công cụ thử nghiệm dành cho các nhà phát triển và chuyên gia kỹ thuật khám phá khả năng tích hợp AI. Cần theo dõi thêm các thông báo chính thức từ Google trước khi áp dụng vào quy trình báo cáo thực tế."
-      }
-    ],
-    "impact": "Mở ra khả năng tự động hóa báo cáo SEO thông qua các trợ lý AI, giúp rút ngắn thời gian tổng hợp dữ liệu từ Search Console và tích hợp sâu hơn với các báo cáo về AI Overviews.",
-    "ifIgnored": "Bỏ lỡ cơ hội thử nghiệm sớm các luồng dữ liệu mới, dẫn đến việc chậm chân trong việc tối ưu hóa nội dung cho các trải nghiệm tìm kiếm dựa trên AI trong tương lai.",
-    "actionChecklist": [
-      "Kiểm tra khả năng kết nối API Search Console hiện tại của team",
-      "Theo dõi danh sách các máy chủ MCP được Google hỗ trợ chính thức",
-      "Thử nghiệm trích xuất dữ liệu AI qua API Search Console thủ công",
-      "Đánh giá nhu cầu tích hợp dữ liệu AI vào dashboard báo cáo nội bộ"
-    ],
-    "id": "real-2026-12-22-google-thu-nghiem-may-91baa0",
-    "publishedAt": "22/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-search-console-mcp.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Tác động của lịch sử tương tác AI đến kết quả tìm kiếm và đề xuất thương hiệu",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Search",
-      "ChatGPT",
-      "Cá nhân hóa",
-      "Chiến lược nội dung"
-    ],
-    "summary": "Nghiên cứu thực nghiệm chỉ ra rằng các câu lệnh (prompt) giống hệt nhau vẫn cho ra kết quả khác biệt tùy thuộc vào lịch sử tương tác và hồ sơ người dùng. Điều này đặt ra thách thức lớn cho các thương hiệu trong việc đo lường khả năng hiển thị trên các nền tảng AI.",
-    "keyNumbers": [
-      {
-        "value": "47,37%",
-        "label": "tỷ lệ truy vấn ngoài khách sạn của tài khoản kiểm soát"
-      },
-      {
-        "value": "47,20%",
-        "label": "độ trùng lặp truy vấn sau khi chuẩn hóa tên"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Prompt không phản ánh toàn bộ truy vấn",
-        "body": "Thực nghiệm trên 4 tài khoản ChatGPT cho thấy AI không chỉ dựa vào câu lệnh hiện tại mà còn sử dụng dữ liệu từ các cuộc hội thoại trước đó. Trong khi tài khoản kiểm soát tìm kiếm đa dạng các địa điểm tham quan, các tài khoản có hồ sơ cá nhân hóa tập trung hoàn toàn vào tên khách sạn. Điều này chứng minh rằng ngữ cảnh người dùng đóng vai trò quyết định trong việc AI lựa chọn thực thể nào để hiển thị."
-      },
-      {
-        "heading": "Sự khác biệt trong lý do đề xuất",
-        "body": "Ngay cả khi danh sách khách sạn được đề xuất giống hệt nhau, lý do đưa ra lại khác biệt hoàn toàn dựa trên hồ sơ người dùng. Tài khoản gia đình nhận được tư vấn về phòng thông nhau, trong khi tài khoản doanh nhân nhận được gợi ý về không gian làm việc tại cùng một khách sạn. Việc đo lường chỉ dựa trên tần suất xuất hiện thương hiệu (mention-based) là chưa đủ để hiểu cách khách hàng tiếp nhận thông tin."
-      },
-      {
-        "heading": "Tính nhất quán của kết quả tìm kiếm",
-        "body": "Kết quả cho thấy sự biến thiên đáng kể ngay cả khi thực hiện cùng một truy vấn trong các phiên chat mới. Độ trùng lặp truy vấn giữa các lần thử nghiệm đạt khoảng 47,20% sau khi đã chuẩn hóa tên gọi. Sự thiếu nhất quán này cho thấy các chiến lược SEO truyền thống khó có thể áp dụng trực tiếp vào môi trường tìm kiếm AI."
-      },
-      {
-        "heading": "Vai trò của bộ nhớ AI (Memory)",
-        "body": "Tính năng ghi nhớ của AI đã lưu trữ các chi tiết cụ thể từ những lần tương tác trước đó, như độ tuổi của trẻ em hay yêu cầu về phòng ốc. AI sử dụng các dữ liệu này để điều chỉnh câu trả lời một cách chủ động mà không cần người dùng nhắc lại. Đây là yếu tố then chốt khiến trải nghiệm tìm kiếm của mỗi người dùng trở nên độc bản."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing không thể đánh giá hiệu quả thương hiệu trên AI dựa trên các công cụ theo dõi thứ hạng (rank tracking) truyền thống. Việc tối ưu hóa cần chuyển dịch từ việc 'ép' từ khóa sang việc xây dựng các thực thể (entities) gắn liền với các ngữ cảnh sử dụng cụ thể của khách hàng.",
-    "ifIgnored": "Nếu bỏ qua yếu tố cá nhân hóa, thương hiệu sẽ đánh giá sai lệch về mức độ hiện diện của mình trên AI, dẫn đến việc phân bổ ngân sách cho các từ khóa không mang lại chuyển đổi thực tế.",
-    "actionChecklist": [
-      "Xây dựng hồ sơ người dùng mẫu để kiểm tra cách AI đề xuất thương hiệu trong nhiều ngữ cảnh khác nhau.",
-      "Tập trung cung cấp thông tin chi tiết về công năng, mục đích sử dụng thay vì chỉ liệt kê tên thương hiệu.",
-      "Đánh giá lại các báo cáo hiển thị AI dựa trên chất lượng lý do đề xuất thay vì chỉ đếm số lần xuất hiện.",
-      "Thử nghiệm các câu lệnh với các tài khoản có lịch sử tương tác khác nhau để tìm ra các biến số ảnh hưởng đến kết quả."
-    ],
-    "id": "real-2026-12-22-tac-dong-cua-lich-e317bc",
-    "publishedAt": "22/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-prompt.webp",
-      "credit": "Ảnh: Search Engine Journal"
     }
   },
   {
