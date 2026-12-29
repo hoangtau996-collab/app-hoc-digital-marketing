@@ -1,5 +1,68 @@
 [
   {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Cảnh báo dữ liệu Demand Gen của Google Ads chỉ dựa trên 21 mô hình thử nghiệm",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Ads",
+      "Demand Gen",
+      "Chỉ số ROAS",
+      "Tối ưu ngân sách"
+    ],
+    "summary": "Phân tích từ Search Engine Journal chỉ ra rằng các báo cáo hiệu suất từ Think with Google thể hiện tầm nhìn chiến lược của nền tảng nhiều hơn là kết quả thực tế. Đáng chú ý, tuyên bố chiến dịch Demand Gen giúp tăng 53% ROAS chỉ dựa trên mẫu khảo sát vỏn vẹn 21 mô hình.",
+    "keyNumbers": [
+      {
+        "value": "21",
+        "label": "mô hình dữ liệu làm căn cứ cho tuyên bố ROAS của Demand Gen"
+      },
+      {
+        "value": "53%",
+        "label": "mức ROAS vượt trội của Demand Gen được Google công bố"
+      },
+      {
+        "value": "44%",
+        "label": "ngân sách creator dành cho quảng cáo khuếch đại trả phí ($52 tỷ)"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Thận trọng với các chỉ số hiệu suất từ Think with Google",
+        "body": "Đổi soát 6 bài viết công bố trên Think with Google cho thấy người tối ưu quảng cáo cần kiểm tra kỹ các nguồn dữ liệu đi kèm. Dù các bài viết thể hiện chính xác định hướng sản phẩm của nền tảng, một số số liệu về hiệu quả quảng cáo lại dựa trên quy mô nghiên cứu rất nhỏ. Điển hình là kết luận quảng cáo Demand Gen đạt ROAS cao hơn 53% chỉ dựa trên 21 mô hình dữ liệu."
+      },
+      {
+        "heading": "Thực chất ngân sách trong nền kinh tế Creator",
+        "body": "Nghiên cứu từ Madison & Wall cho biết chi tiêu cho creator đạt $116 tỷ vào năm 2026, tăng 15% so với $101 tỷ của năm 2025. Tốc độ tăng trưởng ngành này dự báo đạt khoảng 12% mỗi năm cho đến năm 2030, gấp đôi mức 6% của toàn ngành quảng cáo. Tuy nhiên, khoảng $52 tỷ (chiếm 44%) trong số này thực chất là ngân sách chạy quảng cáo trả phí để đẩy tăng tương tác cho nội dung."
+      },
+      {
+        "heading": "Khoảng cách giữa quảng cáo tự động và thực tế vận hành",
+        "body": "Các nội dung trên Think with Google thường khuyến khích nhà quảng cáo chuyển dịch sang PMax hoặc ứng dụng AI sản xuất hàng loạt nội dung. Dù vậy, thực tế kỹ thuật của hệ thống quảng cáo luôn có những giới hạn nhất định so với kịch bản lý tưởng. Trưởng phòng Marketing không nên coi các bài viết quảng bá tính năng là lời cam kết chắc chắn về tỷ lệ chuyển đổi."
+      },
+      {
+        "heading": "Quy trình kiểm chứng trước khi chuyển dịch ngân sách",
+        "body": "Nhà quản lý PPC cần duy trì tư duy kiểm tra độc lập trước mọi khuyến nghị từ nền tảng. Thay vì lập tức thay đổi cấu trúc chiến dịch dựa trên báo cáo ngành, tài khoản quảng cáo cần triển khai các đợt thử nghiệm nhỏ có đối chứng để xác định hiệu quả thực tế trên chính sản phẩm của mình."
+      }
+    ],
+    "impact": "Tránh việc phân bổ sai lệch ngân sách Google Ads dựa trên các số liệu hiệu quả chưa đủ quy mô tin cậy, bảo toàn chi phí quảng cáo cho các chiến dịch cốt lõi.",
+    "ifIgnored": "Doanh nghiệp có thể vội vã tái cơ cấu ngân sách sang các định dạng mới như Demand Gen dựa trên con số 53% ROAS của Google, dẫn đến nguy cơ sụt giảm doanh thu thực tế khi mô hình không phù hợp với tài khoản.",
+    "actionChecklist": [
+      "Đọc kỹ phần ghi chú chân trang trong các bài viết báo cáo từ Google để xác định quy mô mẫu",
+      "Tách riêng ngân sách A/B testing nhỏ cho Demand Gen trước khi mở rộng quy mô",
+      "Đánh giá lại phần ngân sách paid amplification nếu doanh nghiệp đang hợp tác với creator",
+      "Xây dựng khung benchmark hiệu suất nội bộ thay vì dùng con số trung bình của nền tảng"
+    ],
+    "id": "real-2026-12-28-canh-bao-du-lieu-64f165",
+    "publishedAt": "28/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fact-check-ppc.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "AI Marketing",
     "platformIcon": "Sparkles",
     "title": "AI Agent gặp 5 sự cố kỹ thuật khi thử đăng ký tư vấn trên website",
@@ -114,65 +177,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "Đừng chạy theo dung lượng prompt AI: Khảo sát 87 công cụ đo lường chỉ ra lỗ hổng dữ liệu lớn",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Search",
-      "GEO",
-      "Đo lường AI",
-      "Tối ưu hóa AI"
-    ],
-    "summary": "Nghiên cứu mới khảo sát 87 công cụ đo lường độ hiển thị trên AI cho thấy chưa có bằng chứng nào chứng minh dữ liệu dung lượng prompt phản ánh đúng thực tế tìm kiếm của khách hàng. Việc cố gắng áp dụng quy trình nghiên cứu từ khóa truyền thống vào các mô hình AI đang khiến doanh nghiệp tốn chi phí sản xuất nội dung rác mà không mang lại hiệu quả chuyển đổi.",
-    "keyNumbers": [
-      {
-        "value": "87",
-        "label": "công cụ đo độ hiển thị AI được phân tích"
-      },
-      {
-        "value": "100",
-        "label": "bài viết về kế hoạch từ khóa từng được khảo sát"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Cạm bẫy từ việc tìm kiếm Keyword Planner cho AI",
-        "body": "Nhiều đội ngũ tiếp thị đang nỗ lực tìm kiếm chỉ số dung lượng prompt để bào chữa cho khối lượng nội dung AI khổng lồ mà họ sản xuất. Tuy nhiên, kết quả trả về từ AI có tính biến đổi cao, phụ thuộc vào ngữ cảnh và lịch sử người dùng. Trong một thử nghiệm, 5 người cùng nhập một prompt nhưng nhận được các khuyến nghị hoàn toàn khác nhau. Thậm chí việc chạy cùng một prompt hai lần cũng tạo ra kết quả khác biệt, và câu trả lời ghi nhận vào thứ Năm đã thay đổi vào thứ Ba tuần sau."
-      },
-      {
-        "heading": "Kết quả từ nghiên cứu 87 công cụ đo lường hiển thị",
-        "body": "Chuyên gia Marty Weintraub đã thực hiện khảo sát trên 87 công cụ đo lường độ hiển thị AI hiện nay trên thị trường. Kết quả cho thấy không có bằng chứng xuất bản nào chứng minh các câu hỏi mà các công cụ này theo dõi phản ánh chính xác các cuộc trò chuyện thực tế của khách hàng. Các dữ liệu này thường được mô hình hóa từ từ khóa, nội dung website, chân dung khách hàng hoặc dữ liệu clickstream. Việc sở hữu tập dữ liệu hàng triệu cuộc trò chuyện không đảm bảo tính đại diện cho nhóm khách hàng mục tiêu của doanh nghiệp."
-      },
-      {
-        "heading": "Quay lại bản chất: Tập trung vào vấn đề của khách hàng",
-        "body": "Thay vì xuất danh sách hàng ngàn từ khóa rồi làm ngược lại để đoán nhu cầu, nhà tiếp thị cần bắt đầu từ chính bài toán của người mua. Trước đây, một khung làm việc cho công ty chăm sóc sức khỏe toàn cầu đã chia hành trình khách hàng thành 3 con đường rõ rệt. Con đường thứ nhất dành cho người nhận biết triệu chứng nhưng chưa hiểu bệnh. Con đường thứ hai là người đã hiểu bệnh và đang tìm phương pháp điều trị. Con đường thứ ba là người đã biết sản phẩm và muốn xác minh tính phù hợp."
-      },
-      {
-        "heading": "Đánh giá khả năng AI khuyến nghị sản phẩm",
-        "body": "Doanh nghiệp cần kiểm tra xem các công cụ AI có thực sự đề xuất sản phẩm của mình cho các nhu cầu thực tế hay không. Quá trình này giúp phát hiện ra các lỗ hổng trong nội dung, định vị thương hiệu và mức độ phù hợp của sản phẩm. Thay vì tạo ra hàng ngàn câu hỏi nhân tạo và gán ước tính lượng truy cập, thương hiệu cần cung cấp đủ bằng chứng và lập luận logic để AI có lý do chính đáng khi giới thiệu sản phẩm."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing sẽ tránh được việc lãng phí ngân sách vào các phần mềm đo lường prompt AI đắt đỏ nhưng dữ liệu không chuẩn xác, đồng thời chuyển hướng nguồn lực sang tối ưu hóa nội dung theo đúng hành trình giải quyết vấn đề của khách hàng.",
-    "ifIgnored": "Doanh nghiệp tiếp tục đổ tiền sản xuất hàng loạt nội dung dựa trên chỉ số prompt ảo, khiến thương hiệu biến mất khỏi các câu trả lời của AI khi khách hàng thực sự có nhu cầu mua hàng.",
-    "actionChecklist": [
-      "Rà soát lại các công cụ đo độ hiển thị AI đang dùng để đánh giá tính xác thực của nguồn dữ liệu.",
-      "Phân loại hành trình tìm kiếm của khách hàng thành 3 nhóm: nhận biết vấn đề, tìm giải pháp và xác minh sản phẩm.",
-      "Thử nghiệm trực tiếp các kịch bản hỏi đáp thực tế trên AI thay vì dựa hoàn toàn vào bảng báo cáo dung lượng prompt.",
-      "Tối ưu hóa các điểm thông tin trên website để cung cấp luận điểm và bằng chứng rõ ràng cho AI trích dẫn."
-    ],
-    "id": "real-2026-12-23-dung-chay-theo-dung-5b8fb2",
-    "publishedAt": "23/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/stop-chasing.webp",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
