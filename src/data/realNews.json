@@ -1,5 +1,127 @@
 [
   {
+    "category": "AI Marketing",
+    "platformIcon": "Sparkles",
+    "title": "Chỉ số hiển thị trên AI là ảo: Cách đo lường doanh thu thực tế thay vì đếm lượt nhắc tên",
+    "isHot": false,
+    "illustration": "zero-click",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "AI Search",
+      "Đo lường chuyển đổi",
+      "Phân bổ dữ liệu",
+      "Báo cáo marketing"
+    ],
+    "summary": "Nhiều doanh nghiệp đang mải mê theo dõi số lần thương hiệu được AI nhắc tên hay tần suất trích dẫn mà không chứng minh được doanh thu thực tế. Thực tế cho thấy các mô hình quy kết hiện tại đang ghi nhận sai lệch nguồn khách hàng từ AI sang các kênh quảng cáo trả phí hoặc hồ sơ doanh nghiệp.",
+    "keyNumbers": [
+      {
+        "value": "40 đến 100",
+        "label": "độ dài từ trung bình của một câu lệnh tìm kiếm trên AI so với 2 đến 4 từ ở tìm kiếm truyền thống"
+      },
+      {
+        "value": "1/8",
+        "label": "tỷ lệ khách hàng tìm qua AI nhưng bị hệ thống tính nhầm công cho kênh quảng cáo trả phí (PPC)"
+      },
+      {
+        "value": "39.000",
+        "label": "doanh nghiệp được CallRail phân tích dữ liệu phân bổ hành trình khách hàng"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Bẫy số liệu ảo từ các bảng đo lường hiển thị AI",
+        "body": "Khi lượng click vào website sụt giảm, thị trường vội vã chạy theo các chỉ số mới như tỷ lệ xuất hiện trong câu trả lời AI (AI visibility) hay số lượt trích dẫn. Bản chất sự dịch chuyển này tương tự giai đoạn xuất hiện Universal Search vào năm 2007 và tìm kiếm trên di động. Việc chăm chú nhìn vào số lượt hiển thị mà không quy đổi ra doanh số bán lẻ cũng vô nghĩa như việc đo đạc mức độ nhận biết qua số mẩu tin báo chí nhiều thập kỷ trước. Nếu dữ liệu báo cáo không thể gửi vào tài khoản ngân hàng, đó đơn thuần là số liệu phù phiếm."
+      },
+      {
+        "heading": "Độ dài câu lệnh AI mở ra bức tranh chi tiết về ý định mua hàng",
+        "body": "Trước đây, hành vi tìm kiếm chỉ dừng lại ở các cụm từ ngắn gọn từ 2 đến 4 từ, trong đó từ thứ tư thường gợi mở ý định mua sắm. Hiện nay, các câu lệnh trên công cụ AI kéo dài từ 40 đến 100 từ theo ghi nhận từ HubSpot. Độ dài này cung cấp ngữ cảnh cực kỳ phong phú và bộc lộ chính xác vấn đề người mua muốn giải quyết. Điểm thách thức là các nền tảng AI không cấp sẵn dữ liệu câu lệnh thô, buộc người làm tiếp thị phải tự xây dựng cơ chế thu thập dữ liệu giá trị cao thay vì phụ thuộc báo cáo mặc định."
+      },
+      {
+        "heading": "Sai lệch phân bổ: AI Search bị gán nhầm cho quảng cáo trả phí",
+        "body": "Dữ liệu từ 39.000 doanh nghiệp trên nền tảng CallRail cho thấy công cụ phân bổ tự động đang đọc sai hành trình khách hàng. Khi người dùng tìm kiếm thông tin bằng AI rồi liên hệ, số điện thoại họ bấm gọi thường được lấy từ Google Business Profile hoặc Gemini tích hợp sẵn. Đáng chú ý, có 1/8 số khách hàng đến từ công cụ AI lại bị phần mềm ghi nhận công chuyển đổi cho quảng cáo trả phí (PPC). Sai số này khiến các kênh nội dung hữu cơ bị đánh giá thấp, trong khi ngân sách quảng cáo trả phí có thể đang nhận vơ thành tích."
+      },
+      {
+        "heading": "Khôi phục dữ liệu thực bằng phân bổ tự khai báo và CRM",
+        "body": "Để xác minh nguồn doanh thu thực sự, doanh nghiệp cần kết hợp khảo sát trực tiếp và dữ liệu từ phần mềm quản lý quan hệ khách hàng. Đặt câu hỏi khảo sát nguồn biết đến thương hiệu ngay trên biểu mẫu đăng ký hoặc qua kịch bản cuộc gọi tư vấn là cách thức trực diện nhất. Khi khảo sát, việc liệt kê rõ ràng tên các nền tảng sẽ giúp khách hàng nhớ lại chính xác hơn, do phần lớn người dùng không phân biệt được Gemini với Google Search thông thường. Đội ngũ tiếp thị nên lập hồ sơ nhóm khách hàng tốt nhất rồi truy ngược hành trình để tìm bằng chứng doanh thu thay vì chỉ đếm số nhấp chuột."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing sẽ tránh được việc phân bổ ngân sách sai lầm vào các chiến dịch PPC đang nhận vơ kết quả từ AI Search. Đồng thời, bạn sẽ bảo vệ được hiệu quả của ngân sách nội dung hữu cơ trước ban giám đốc bằng cách liên kết lượt chuyển đổi thực tế trong CRM thay vì báo cáo chỉ số hiển thị vô giá trị.",
+    "ifIgnored": "Doanh nghiệp sẽ tiếp tục chi tiền cho các kênh quảng cáo trả phí kém hiệu quả do số liệu quy kết bị phồng ảo, trong khi các khoản đầu tư cho nội dung và tối ưu AI không chứng minh được đóng góp vào dòng tiền doanh nghiệp.",
+    "actionChecklist": [
+      "Thêm câu hỏi khảo sát nguồn tiếp cận khách hàng trên mọi biểu mẫu đăng ký và cuộc gọi bán hàng.",
+      "Liệt kê chi tiết tên các nền tảng AI cụ thể trong bảng khảo sát để khách hàng tích chọn chính xác.",
+      "Đối soát lại tệp chuyển đổi từ kênh quảng cáo trả phí xem có lẫn khách hàng từ tìm kiếm tự nhiên và AI hay không.",
+      "Trích xuất danh sách khách hàng mang lại doanh thu cao nhất từ CRM để vẽ ngược lại các điểm chạm thực tế."
+    ],
+    "id": "real-2026-12-29-chi-so-hien-thi-ca7718",
+    "publishedAt": "29/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/session-3-event-1.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
+    "title": "Google công bố thuật toán phân loại truy vấn mua sắm mới dựa trên mô hình ngôn ngữ lớn",
+    "isHot": false,
+    "illustration": "data-signal",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google SEO",
+      "Google Shopping",
+      "Thuật toán Google",
+      "AI Search"
+    ],
+    "summary": "Google vừa giới thiệu phương pháp mới giúp hiểu ngữ cảnh truy vấn bằng ngôn ngữ tự nhiên của người dùng thông qua mô hình LLM thay vì phụ thuộc vào vector embedding. Thuật toán này hiện được ứng dụng cho tính năng AI Insights trong Google Merchant Center để phân loại các truy vấn tìm kiếm mua sắm. Thay vì chỉ phân tích từ ngữ hiển thị bề nổi, hệ thống tập trung vào lý do và ngữ cảnh đằng sau hành vi tìm kiếm.",
+    "keyNumbers": [
+      {
+        "value": "2",
+        "label": "hạn chế lớn của vector embedding truyền thống được chỉ ra"
+      },
+      {
+        "value": "3",
+        "label": "giai đoạn trong quy trình khám phá chủ đề tự động"
+      }
+    ],
+    "content": [
+      {
+        "heading": "Hạn chế của phương pháp vector embedding truyền thống",
+        "body": "Các công cụ tìm kiếm lâu nay sử dụng vector embedding để chuyển đổi từ ngữ và nội dung web thành biểu diễn toán học. Tuy nhiên, Google đã chỉ ra 2 nhược điểm lớn của phương pháp này khi xử lý các truy vấn tìm kiếm bằng AI. Việc nén văn bản đa chiều thành một điểm trong không gian vector làm mất đi các sắc thái ngữ nghĩa tinh tế và tạo ra các nhãn phân loại mơ hồ. Ngoài ra, các mô hình nhúng cố định không thể phân loại chính xác những chủ đề, sản phẩm hoặc xu hướng mới xuất hiện."
+      },
+      {
+        "heading": "Cơ chế hoạt động của thuật toán khám phá chủ đề mới",
+        "body": "Thay vì chiếu văn bản thành các điểm hình học, thuật toán mới thực hiện toàn bộ quá trình phân loại thông qua các thao tác LLM rời rạc. Quy trình gồm 3 giai đoạn chính bao gồm Abstraction (trích xuất ngữ nghĩa cốt lõi hoặc tình huống), Synthesis (đề xuất sơ đồ phân loại) và Assignment (xếp loại tài liệu vào danh mục). Những truy vấn không phù hợp sẽ được chuyển vào nhóm Uncovered để xử lý riêng. Cách làm này giúp công cụ tìm kiếm tự động xây dựng cây phân cấp chủ đề linh hoạt theo dữ liệu thực tế."
+      },
+      {
+        "heading": "Ứng dụng mô hình LLM thu nhỏ để tối ưu chi phí và tốc độ",
+        "body": "Hệ thống Calliope hiện đang hỗ trợ tính năng AI Insights cho người bán trên Google Merchant Center. Do chi phí xử lý của các LLM lớn rất đắt đỏ, Google đã nghiên cứu huấn luyện các mô hình phân loại chắt lọc có kích thước nhỏ hơn. Phương pháp hybrid này kết hợp độ sâu ngữ nghĩa của LLM với tốc độ xử lý nhanh và chi phí thấp. Nhờ đó, hệ thống đạt khả năng mở rộng để phân loại toàn bộ lượng truy vấn tìm kiếm trên quy mô lớn."
+      },
+      {
+        "heading": "Chuyển dịch chiến lược tối ưu nội dung cho thương mại điện tử",
+        "body": "Nghiên cứu mới mang lại góc nhìn quan trọng cho các nhà quản lý website và chuyên gia tối ưu hóa tìm kiếm. Người làm marketing cần chuyển từ việc chỉ tập trung vào đối tượng được tìm kiếm sang việc phân tích lý do người dùng tìm kiếm. Việc bổ sung các ngữ cảnh sử dụng, tình huống mua hàng và yêu cầu thực tế vào nội dung sản phẩm sẽ giúp tăng khả năng tương thích với thuật toán AI. Dù vậy, việc bóp hẹp ngữ cảnh quá mức cũng cần cân nhắc để tránh làm giảm phạm vi hiển thị tự nhiên."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing cần thay đổi tư duy làm SEO và dữ liệu sản phẩm (product feed) trên Google Merchant Center, chuyển từ tối ưu từ khóa mô tả sản phẩm đơn thuần sang tối ưu hóa theo tình huống sử dụng và lý do mua hàng của người tiêu dùng.",
+    "ifIgnored": "Nếu tiếp tục chỉ nhồi nhét từ khóa tên sản phẩm mà bỏ qua ngữ cảnh tìm kiếm của người dùng, sản phẩm của bạn sẽ mất lợi thế hiển thị trong các câu trả lời AI Overviews và báo cáo AI Insights trên Google Shopping.",
+    "actionChecklist": [
+      "Rà soát và bổ sung thông tin về tình huống sử dụng vào dữ liệu sản phẩm trên Google Merchant Center.",
+      "Cập nhật nội dung mô tả sản phẩm trên website tập trung giải quyết lý do mua hàng cụ thể của khách.",
+      "Phân tích lại danh mục từ khóa tìm kiếm dựa trên mục đích và ngữ cảnh thay vì chỉ nhóm theo từ khóa thô.",
+      "Theo dõi định kỳ báo cáo AI Insights trong Merchant Center để phát hiện các chủ đề tìm kiếm mới nổi."
+    ],
+    "id": "real-2026-12-28-google-cong-bo-thuat-9e0eec",
+    "publishedAt": "28/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Cảnh báo dữ liệu Demand Gen của Google Ads chỉ dựa trên 21 mô hình thử nghiệm",
@@ -63,65 +185,6 @@
     }
   },
   {
-    "category": "AI Marketing",
-    "platformIcon": "Sparkles",
-    "title": "AI Agent gặp 5 sự cố kỹ thuật khi thử đăng ký tư vấn trên website",
-    "isHot": false,
-    "illustration": "crm-automation",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "AI Agent",
-      "Tối ưu chuyển đổi",
-      "Lead Generation",
-      "Biểu mẫu website"
-    ],
-    "summary": "Nhiều website đạt chuẩn SEO và kiểm tra kỹ thuật truyền thống nhưng vẫn khiến các công cụ AI agent thất bại khi thực hiện đăng ký dịch vụ. Việc sử dụng bẫy chống spam honeypot và mã kịch bản script đang vô tình chặn đứng các cơ hội kinh doanh từ người dùng sử dụng trợ lý AI.",
-    "keyNumbers": [
-      {
-        "value": "1.700%",
-        "label": "mức tăng trưởng yêu cầu hàng ngày từ AI agent trên mạng lưới Cloudflare"
-      },
-      {
-        "value": "89,3%",
-        "label": "tỷ lệ hoàn thành tác vụ của agent trên các website thiết kế tối ưu riêng"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Bẫy chống spam vô tình chặn nhầm AI agent của khách hàng",
-        "body": "Các plugin biểu mẫu phổ biến thường tạo ra các ô nhập liệu ẩn chứa nhãn giả để bẫy bot gửi spam tự động. Khi AI agent đọc mã nguồn chưa qua xử lý của trang web, nó coi ô ẩn này là trường hợp lệ và điền dữ liệu vào. Máy chủ nhận biểu mẫu chứa bẫy sẽ loại bỏ tin nhắn nhưng vẫn trả về mã thành công. Kết quả là tin nhắn đăng ký của khách hàng không bao giờ tới được hộp thư của doanh nghiệp."
-      },
-      {
-        "heading": "Lỗi hiển thị giao diện đặt lịch do phụ thuộc mã script",
-        "body": "Nhiều dịch vụ đặt lịch hẹn bên thứ ba chỉ hiển thị giao diện thông qua việc chạy mã kịch bản script sau khi tải trang. Khi AI agent truy cập ở chế độ tải mã nguồn thuần túy mà không kích hoạt script, trang đặt lịch sẽ hoàn toàn trống rỗng mà không có ngày giờ hay biểu mẫu. Điều này khiến agent không thể truyền thông tin lịch hẹn về cho người dùng. Website bị mất khả năng tương tác ngay ở bước chuyển đổi quan trọng nhất."
-      },
-      {
-        "heading": "Thông tin mâu thuẫn trên trang và việc ẩn giá dịch vụ",
-        "body": "Nội dung không nhất quán giữa các trang con làm AI agent bối rối khi tổng hợp thông tin cho người dùng. Việc trang chủ ghi 30 năm kinh nghiệm trong khi trang dịch vụ ghi 2 thập kỷ khiến agent phải trả về hai câu trả lời khác nhau. Bên cạnh đó, việc không công khai giá tư vấn làm agent không thể đánh giá khoảng chi phí và phải báo lại trạng thái không xác định cho khách hàng."
-      },
-      {
-        "heading": "Lưu lượng AI agent bùng nổ và nhu cầu kiểm thử thực tế",
-        "body": "Cloudflare ghi nhận lưu lượng yêu cầu từ AI agent tăng hơn 1.700% trong một năm. Ngày 4 tháng 11, Microsoft Clarity đã ra mắt tính năng mô phỏng gửi agent thực hiện quy trình mua hàng để đánh giá khả năng hoàn thành tác vụ. Một nghiên cứu vào tháng 7 cho thấy dạng website tối ưu riêng cho agent giúp hoàn thành 134 trên 150 lần thử nghiệm. Doanh nghiệp cần chuyển từ bảng kiểm tra crawler tĩnh sang kiểm thử khả năng thực thi tác vụ thực tế của agent."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing đối mặt với rủi ro thất thoát lead chất lượng cao khi người dùng tiềm năng ủy quyền cho trợ lý AI tìm kiếm và đặt dịch vụ nhưng bị các công cụ kỹ thuật trên website chặn lại.",
-    "ifIgnored": "Doanh nghiệp sẽ lãng phí ngân sách tiếp thị thu hút lưu lượng truy cập nhưng không thể chuyển đổi nhóm khách hàng sử dụng AI agent, đồng thời vô tình gửi tín hiệu dịch vụ hoạt động không tốt tới các trợ lý tìm kiếm thế hệ mới.",
-    "actionChecklist": [
-      "Kiểm tra plugin biểu mẫu để đảm bảo bẫy honeypot ẩn không làm rối AI agent khi đọc mã HTML.",
-      "Rà soát các tiện ích đặt lịch để đảm bảo hiển thị thông tin cơ bản ngay cả khi không chạy JavaScript.",
-      "Thống nhất toàn bộ số liệu kinh nghiệm, tên dịch vụ và thông tin chi phí trên tất cả các trang nội dung.",
-      "Sử dụng các AI agent như Claude hoặc công cụ mô phỏng từ Microsoft Clarity để chạy thử quy trình đăng ký trên website."
-    ],
-    "id": "real-2026-12-24-ai-agent-gap-5-b1cbcc",
-    "publishedAt": "24/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/duane-forrester-decodes-1-724.png",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
     "title": "Google Ads cho phép ứng dụng Gemini thay đổi ngân sách hàng ngày và tạm dừng chiến dịch",
@@ -177,66 +240,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google yêu cầu cấp phép đối với AI Agent sử dụng trên Display & Video 360",
-    "isHot": true,
-    "illustration": "account-security",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google Ads",
-      "AI Agent",
-      "DV360",
-      "Chính sách quảng cáo"
-    ],
-    "summary": "Google dự kiến cập nhật chính sách vào tháng 1 nhằm bắt buộc các AI Agent và trình duyệt tích hợp AI phải có sự cấp phép trước khi truy cập Display & Video 360 cùng các nền tảng enterprise khác. Quy định áp dụng cho cả công cụ thu thập dữ liệu lẫn các hệ thống tự động chỉnh sửa chiến dịch qua giao diện web. Doanh nghiệp vi phạm có thể đối mặt với nguy cơ bị đình chỉ hoặc chấm dứt tài khoản quảng cáo vĩnh viễn.",
-    "keyNumbers": [
-      {
-        "value": "6",
-        "label": "sản phẩm enterprise chịu tác động trực tiếp"
-      },
-      {
-        "value": "Tháng 1",
-        "label": "thời điểm bắt đầu áp dụng chính sách mới"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Chính sách mới thắt chặt quyền truy cập của AI Agent",
-        "body": "Google dự kiến ra mắt bản cập nhật chính sách mới vào tháng 1 nhằm kiểm soát hoạt động của các AI Agent trên nền tảng Display & Video 360. Theo thông tin từ đội ngũ sản phẩm, không công cụ AI nào được phép tự động thu thập, truy cập hoặc chỉnh sửa dữ liệu tài khoản nếu chưa được Google cho phép. Quy tắc này bao gồm cả các trợ lý AI chỉ đọc dữ liệu lẫn các hệ thống thực hiện thay đổi chiến dịch. Mục tiêu của Google là bảo vệ tính toàn vẹn của hệ sinh thái quảng cáo cùng độ an toàn và ổn định cho nền tảng."
-      },
-      {
-        "heading": "Danh sách 6 nền tảng enterprise nằm trong phạm vi ảnh hưởng",
-        "body": "Chính sách mới xác định rõ 6 sản phẩm bị ảnh hưởng gồm Display & Video 360, Search Ads 360, Campaign Manager 360, Google Ad Manager, Google Ad Manager 360 và Authorized Buyers. Dù Google Ads không nằm trực tiếp trong danh sách này, đại diện Google khẳng định điều khoản dịch vụ của Google Ads cũng có các hạn chế tương tự. Mọi quy trình hiện sử dụng AI Agent bên thứ ba, máy ảo đám mây hoặc kịch bản tùy chỉnh tác động vào giao diện web đều phải chuyển ra khỏi giao diện đó. Doanh nghiệp cố tình vi phạm quy định có thể bị đình chỉ hoặc chấm dứt tài khoản."
-      },
-      {
-        "heading": "Giới hạn kỹ thuật và thách thức chuyển đổi sang API",
-        "body": "Google khuyến khích người dùng chuyển các quy trình làm việc sang hệ thống Google Marketing Platform API hoặc Google Ad Manager API. Tuy nhiên, việc chuyển đổi gặp rào cản do một số tính năng chưa hỗ trợ đầy đủ qua cổng API. Ví dụ, API của Display & Video 360 không hỗ trợ thêm hoặc sửa một số loại dòng mục như các định dạng YouTube và đối tác. Ngoài ra, API báo cáo của Search Ads 360 hiện chỉ hỗ trợ đọc dữ liệu, khiến các AI Agent không thể thực hiện chỉnh sửa chiến dịch thông qua đường API này."
-      },
-      {
-        "heading": "Các phương án thay thế khả thi cho nhà quảng cáo",
-        "body": "Đối với các tác vụ điều chỉnh chiến dịch trên Search Ads 360, doanh nghiệp buộc phải tìm giải pháp thay thế như tải lên tệp hàng loạt. Người dùng có thể chuẩn bị sẵn bảng tính và thiết lập thời gian tải lên tự động để thay đổi giá thầu hoặc ngân sách. Các quy tắc tự động hóa nội bộ của Google vẫn được phép vận hành để thực hiện điều chỉnh theo lịch trình. Nhà quảng cáo cần làm việc ngay với các đơn vị cung cấp công cụ AI bên thứ ba để xác định rõ hệ thống của họ kết nối qua giao diện web hay qua kết nối API hợp lệ."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần làm việc ngay với đội ngũ kỹ thuật và đối tác Agency để rà soát toàn bộ công cụ AI và script tự động hóa đang kết nối với DV360 và SA360. Việc sử dụng bot truy cập trực tiếp qua giao diện web sẽ khiến hệ thống quản trị quảng cáo bị đứt gãy đột ngột ngay khi Google thắt chặt kiểm soát.",
-    "ifIgnored": "Tài khoản Display & Video 360 hoặc Search Ads 360 bị đình chỉ hoặc khóa vĩnh viễn, làm gián đoạn toàn bộ các chiến dịch programmatic media scale lớn và tổn thất ngân sách do đứt gãy công cụ vận hành tự động.",
-    "actionChecklist": [
-      "Rà soát tất cả script và công cụ AI bên thứ ba đang can thiệp vào giao diện web của DV360 và SA360",
-      "Yêu cầu đối tác công nghệ xác nhận phương thức kết nối đạt chuẩn API hay đang dùng cơ chế tự động hóa giao diện",
-      "Chuyển dịch các tác vụ trích xuất báo cáo sang cổng kết nối Google Marketing Platform API chính thức",
-      "Xây dựng phương án dự phòng bằng tính năng tải tệp hàng loạt hoặc tự động hóa nội bộ cho các tính năng API chưa hỗ trợ"
-    ],
-    "deadline": "Tháng 1",
-    "id": "real-2026-12-23-google-yeu-cau-cap-39c6fa",
-    "publishedAt": "23/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-dv360-ai-agent-access.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
