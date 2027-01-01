@@ -2,6 +2,66 @@
   {
     "category": "Google Ads & SEO",
     "platformIcon": "Search",
+    "title": "Những thay đổi cốt lõi trên Google Ads cần rà soát lại trước hạn chót đầu năm 2027",
+    "isHot": true,
+    "illustration": "ai-budget",
+    "readTime": "4 phút đọc",
+    "tags": [
+      "Google Ads",
+      "AI Max",
+      "Đấu thầu tự động",
+      "Tối ưu ngân sách"
+    ],
+    "summary": "Google Ads áp dụng cơ chế đấu thầu mới cho các chiến dịch bị giới hạn ngân sách và đưa AI Max thành cấu hình mặc định cho chiến dịch Tìm kiếm. Các tính năng kiểm soát phân bổ ngân sách kênh và chuyển đổi tự động từ Dynamic Search Ads sẽ đồng loạt có hiệu lực vào đầu năm 2027.",
+    "keyNumbers": [
+      {
+        "value": "27/8",
+        "label": "ngày hoàn tất đổi thuật toán đấu thầu chiến dịch kịch trần ngân sách"
+      },
+      {
+        "value": "50%",
+        "label": "mức trần ngân sách Google khuyến nghị cho Display khi xếp ưu tiên thấp"
+      }
+    ],
+    "content": [
+      {
+        "heading": "AI Max trở thành mặc định và lộ trình chuyển đổi DSA",
+        "body": "AI Max cho chiến dịch Tìm kiếm đã trở thành cấu hình mặc định đối với các chiến dịch tạo mới, đồng thời Google bắt đầu tự động di chuyển các chiến dịch dùng so khớp rộng hoặc nội dung tự tạo sang cơ chế này từ tháng 9. Các chiến dịch Quảng cáo tìm kiếm động (DSA) được dời mốc chuyển đổi tự động sang tháng 2/2027 nhằm cho nhà quảng cáo thêm thời gian đối chiếu dữ liệu. Doanh nghiệp cần chủ động so sánh hiệu quả tìm kiếm và chất lượng khách hàng tiềm năng giữa DSA và AI Max thay vì chỉ nhìn vào tổng số lượt chuyển đổi của toàn chiến dịch. Google cũng bổ sung các công cụ hỗ trợ như AI Brief, Experiments và nhãn miễn trừ trách nhiệm (disclaimers) để doanh nghiệp kiểm soát thông điệp khi bật mở rộng URL cuối trang."
+      },
+      {
+        "heading": "Thuật toán thay đổi cách đặt giá thầu khi chiến dịch cạn ngân sách",
+        "body": "Từ ngày 27/8, các chiến dịch đặt giá thầu theo CPA mục tiêu (Target CPA) hoặc ROAS mục tiêu (Target ROAS) khi bị kịch trần ngân sách sẽ đấu thầu sát hơn với mục tiêu đã cài đặt thay vì tối ưu vượt mức như trước. Điều này khiến các chiến dịch từng đem lại CPA rất thấp hoặc ROAS rất cao có xu hướng suy giảm hiệu suất hiển thị trong báo cáo dù mục tiêu vẫn đạt ngưỡng quy định. Lịch sử thay đổi tài khoản sẽ không hiển thị bất kỳ chỉnh sửa nào do đây là cập nhật thuật toán từ hệ thống. Nếu đội ngũ quyết định tăng thêm ngân sách, chi phí trên mỗi lượt chuyển đổi trong quá khứ sẽ không còn là thước đo tin cậy để dự báo số lượng chuyển đổi tăng thêm."
+      },
+      {
+        "heading": "Phân cấp ưu tiên kênh và giới hạn ngân sách hiển thị",
+        "body": "Google bổ sung tính năng Channel Prioritization để chọn kênh ưu tiên rót tiền và Budget Allocation để áp tỷ lệ phần trăm tối đa cho các mạng hiển thị phụ. Cài đặt giới hạn này hoạt động theo cơ chế nỗ lực tối đa nên chi tiêu thực tế có thể chênh lệch nhẹ so với tỷ lệ cấu hình. Đến tháng 2/2027, tính năng mặc định ưu tiên Mạng tìm kiếm hơn Mạng hiển thị (Display) sẽ chính thức bị gỡ bỏ hoàn toàn. Để duy trì mức phân bổ tương đương hiện tại, Google khuyến nghị doanh nghiệp đặt Display ở mức ưu tiên thấp kèm tỷ lệ giới hạn ngân sách là 50%."
+      },
+      {
+        "heading": "Tính năng tổng ngân sách chiến dịch và định dạng quảng cáo AI Mode",
+        "body": "Định dạng ngân sách tổng chiến dịch (Campaign Total Budgets) đã được áp dụng dưới dạng beta mở cho Tìm kiếm, Mua sắm tiêu chuẩn và Performance Max với ngày bắt đầu và kết thúc cố định. Hệ thống tự động điều tiết tốc độ tiêu tiền trong toàn bộ thời gian chạy và bù trừ số tiền chưa tiêu hết vào các ngày tiếp theo. Tuy nhiên, các chiến dịch đang chạy theo ngân sách hàng ngày không thể chuyển đổi trực tiếp sang dạng ngân sách tổng mà phải tạo mới riêng biệt. Bên cạnh đó, quảng cáo trong AI Mode tiếp tục được mở rộng sang nhiều quốc gia và cho phép các chiến dịch Tìm kiếm thông thường, Shopping hoặc Performance Max tham gia phân phối."
+      }
+    ],
+    "impact": "Trưởng phòng Marketing sẽ thấy chỉ số CPA tăng hoặc ROAS giảm trên các chiến dịch bị giới hạn ngân sách mà không rõ nguyên nhân từ nội bộ. Việc gỡ bỏ cài đặt ưu tiên Tìm kiếm vào tháng 2/2027 có thể khiến ngân sách bị hút sang Mạng hiển thị nếu không chủ động thiết lập lại hạn mức.",
+    "ifIgnored": "Doanh nghiệp sẽ bị động khi các chiến dịch DSA tự động chuyển đổi sang AI Max, làm mất quyền kiểm soát trang đích và thất thoát ngân sách sang mạng đối tác hoặc mạng hiển thị kém chất lượng.",
+    "actionChecklist": [
+      "So sánh hiệu quả tìm kiếm và chất lượng lead giữa chiến dịch DSA hiện tại với AI Max trước đợt tự động chuyển đổi",
+      "Kiểm tra lại các chiến dịch gắn nhãn 'Bị giới hạn bởi ngân sách' để điều chỉnh lại kỳ vọng CPA và ROAS thực tế",
+      "Thiết lập Channel Prioritization đưa Mạng hiển thị về mức thấp và đặt Budget Allocation trần 50% trước tháng 2/2027",
+      "Tạo chiến dịch riêng có ngày kết thúc cố định để thử nghiệm Campaign Total Budgets cho các đợt khuyến mãi ngắn hạn"
+    ],
+    "deadline": "Tháng 02/2027",
+    "id": "real-2026-12-31-nhung-thay-doi-cot-0a7c41",
+    "publishedAt": "31/12/2026",
+    "sourceUrl": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+    "source": "Search Engine Journal",
+    "image": {
+      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-update.webp",
+      "credit": "Ảnh: Search Engine Journal"
+    }
+  },
+  {
+    "category": "Google Ads & SEO",
+    "platformIcon": "Search",
     "title": "Cảnh báo lệch tự động hóa Google Ads: Cách phát hiện ROAS ảo tránh lãng phí ngân sách",
     "isHot": false,
     "illustration": "ai-budget",
@@ -122,65 +182,6 @@
     "source": "Search Engine Journal",
     "image": {
       "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/session-3-event-1.webp",
-      "credit": "Ảnh: Search Engine Journal"
-    }
-  },
-  {
-    "category": "Google Ads & SEO",
-    "platformIcon": "Search",
-    "title": "Google công bố thuật toán phân loại truy vấn mua sắm mới dựa trên mô hình ngôn ngữ lớn",
-    "isHot": false,
-    "illustration": "data-signal",
-    "readTime": "4 phút đọc",
-    "tags": [
-      "Google SEO",
-      "Google Shopping",
-      "Thuật toán Google",
-      "AI Search"
-    ],
-    "summary": "Google vừa giới thiệu phương pháp mới giúp hiểu ngữ cảnh truy vấn bằng ngôn ngữ tự nhiên của người dùng thông qua mô hình LLM thay vì phụ thuộc vào vector embedding. Thuật toán này hiện được ứng dụng cho tính năng AI Insights trong Google Merchant Center để phân loại các truy vấn tìm kiếm mua sắm. Thay vì chỉ phân tích từ ngữ hiển thị bề nổi, hệ thống tập trung vào lý do và ngữ cảnh đằng sau hành vi tìm kiếm.",
-    "keyNumbers": [
-      {
-        "value": "2",
-        "label": "hạn chế lớn của vector embedding truyền thống được chỉ ra"
-      },
-      {
-        "value": "3",
-        "label": "giai đoạn trong quy trình khám phá chủ đề tự động"
-      }
-    ],
-    "content": [
-      {
-        "heading": "Hạn chế của phương pháp vector embedding truyền thống",
-        "body": "Các công cụ tìm kiếm lâu nay sử dụng vector embedding để chuyển đổi từ ngữ và nội dung web thành biểu diễn toán học. Tuy nhiên, Google đã chỉ ra 2 nhược điểm lớn của phương pháp này khi xử lý các truy vấn tìm kiếm bằng AI. Việc nén văn bản đa chiều thành một điểm trong không gian vector làm mất đi các sắc thái ngữ nghĩa tinh tế và tạo ra các nhãn phân loại mơ hồ. Ngoài ra, các mô hình nhúng cố định không thể phân loại chính xác những chủ đề, sản phẩm hoặc xu hướng mới xuất hiện."
-      },
-      {
-        "heading": "Cơ chế hoạt động của thuật toán khám phá chủ đề mới",
-        "body": "Thay vì chiếu văn bản thành các điểm hình học, thuật toán mới thực hiện toàn bộ quá trình phân loại thông qua các thao tác LLM rời rạc. Quy trình gồm 3 giai đoạn chính bao gồm Abstraction (trích xuất ngữ nghĩa cốt lõi hoặc tình huống), Synthesis (đề xuất sơ đồ phân loại) và Assignment (xếp loại tài liệu vào danh mục). Những truy vấn không phù hợp sẽ được chuyển vào nhóm Uncovered để xử lý riêng. Cách làm này giúp công cụ tìm kiếm tự động xây dựng cây phân cấp chủ đề linh hoạt theo dữ liệu thực tế."
-      },
-      {
-        "heading": "Ứng dụng mô hình LLM thu nhỏ để tối ưu chi phí và tốc độ",
-        "body": "Hệ thống Calliope hiện đang hỗ trợ tính năng AI Insights cho người bán trên Google Merchant Center. Do chi phí xử lý của các LLM lớn rất đắt đỏ, Google đã nghiên cứu huấn luyện các mô hình phân loại chắt lọc có kích thước nhỏ hơn. Phương pháp hybrid này kết hợp độ sâu ngữ nghĩa của LLM với tốc độ xử lý nhanh và chi phí thấp. Nhờ đó, hệ thống đạt khả năng mở rộng để phân loại toàn bộ lượng truy vấn tìm kiếm trên quy mô lớn."
-      },
-      {
-        "heading": "Chuyển dịch chiến lược tối ưu nội dung cho thương mại điện tử",
-        "body": "Nghiên cứu mới mang lại góc nhìn quan trọng cho các nhà quản lý website và chuyên gia tối ưu hóa tìm kiếm. Người làm marketing cần chuyển từ việc chỉ tập trung vào đối tượng được tìm kiếm sang việc phân tích lý do người dùng tìm kiếm. Việc bổ sung các ngữ cảnh sử dụng, tình huống mua hàng và yêu cầu thực tế vào nội dung sản phẩm sẽ giúp tăng khả năng tương thích với thuật toán AI. Dù vậy, việc bóp hẹp ngữ cảnh quá mức cũng cần cân nhắc để tránh làm giảm phạm vi hiển thị tự nhiên."
-      }
-    ],
-    "impact": "Trưởng phòng Marketing cần thay đổi tư duy làm SEO và dữ liệu sản phẩm (product feed) trên Google Merchant Center, chuyển từ tối ưu từ khóa mô tả sản phẩm đơn thuần sang tối ưu hóa theo tình huống sử dụng và lý do mua hàng của người tiêu dùng.",
-    "ifIgnored": "Nếu tiếp tục chỉ nhồi nhét từ khóa tên sản phẩm mà bỏ qua ngữ cảnh tìm kiếm của người dùng, sản phẩm của bạn sẽ mất lợi thế hiển thị trong các câu trả lời AI Overviews và báo cáo AI Insights trên Google Shopping.",
-    "actionChecklist": [
-      "Rà soát và bổ sung thông tin về tình huống sử dụng vào dữ liệu sản phẩm trên Google Merchant Center.",
-      "Cập nhật nội dung mô tả sản phẩm trên website tập trung giải quyết lý do mua hàng cụ thể của khách.",
-      "Phân tích lại danh mục từ khóa tìm kiếm dựa trên mục đích và ngữ cảnh thay vì chỉ nhóm theo từ khóa thô.",
-      "Theo dõi định kỳ báo cáo AI Insights trong Merchant Center để phát hiện các chủ đề tìm kiếm mới nổi."
-    ],
-    "id": "real-2026-12-28-google-cong-bo-thuat-9e0eec",
-    "publishedAt": "28/12/2026",
-    "sourceUrl": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
-    "source": "Search Engine Journal",
-    "image": {
-      "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-topic-classsificatio-459.jpg",
       "credit": "Ảnh: Search Engine Journal"
     }
   },
